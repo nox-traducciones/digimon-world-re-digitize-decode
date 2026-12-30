@@ -1,0 +1,103 @@
+{
+ "updated": "2026-12-29",
+ "status": "preparation",
+ "stage": "Decisiones",
+ "version": null,
+ "lines": 52400,
+ "done": 0,
+ "sections": [
+  {
+   "name": "Interfaz",
+   "lines": 4041,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Objetos y equipo",
+   "lines": 1858,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Criaturas",
+   "lines": 2476,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Historia",
+   "lines": 39874,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Secundarias",
+   "lines": 1965,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Torneos y combates",
+   "lines": 2186,
+   "done": 0,
+   "common": false
+  }
+ ],
+ "phases": [
+  {
+   "n": 0,
+   "name": "Decisiones",
+   "state": "in_progress",
+   "note": null
+  },
+  {
+   "n": 1,
+   "name": "Prueba técnica",
+   "state": "in_progress",
+   "note": null
+  },
+  {
+   "n": 2,
+   "name": "Inventario y costo",
+   "state": "pending",
+   "note": "52.400 líneas"
+  },
+  {
+   "n": 3,
+   "name": "Glosario y fichas",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 4,
+   "name": "Set de oro",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 5,
+   "name": "Piloto",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 6,
+   "name": "Traducción",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 7,
+   "name": "Prueba en el juego",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 8,
+   "name": "Entrega",
+   "state": "pending",
+   "note": null
+  }
+ ],
+ "changes": []
+}

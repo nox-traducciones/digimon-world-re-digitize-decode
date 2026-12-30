@@ -1,0 +1,83 @@
+{
+  "name": "Digimon World Re:Digitize Decode",
+  "source_language": "en",
+  "target_language": "es",
+  "source": "../local/digimon-world-re-digitize-decode/source.jsonl",
+  "translation": "translation",
+  "work": "build/work/batches",
+  "sections": [
+    {
+      "name": "Interfaz",
+      "prefixes": [
+        "keep/system",
+        "keep/personalities",
+        "keep/menus",
+        "keep/character_names",
+        "keep/npc_names",
+        "keep/medal_",
+        "keep/glossary_",
+        "keep/messages",
+        "battle/",
+        "map/battleTutorial",
+        "map/finisherTutorial"
+      ]
+    },
+    {
+      "name": "Objetos y equipo",
+      "prefixes": [
+        "keep/item_",
+        "keep/key_item_",
+        "keep/accessory_",
+        "keep/finisher_",
+        "keep/skill_"
+      ]
+    },
+    {
+      "name": "Criaturas",
+      "prefixes": [
+        "keep/digimon_names",
+        "keep/digivolution_hints",
+        "keep/library_",
+        "keep/card_set_"
+      ]
+    },
+    {
+      "name": "Secundarias",
+      "prefixes": [
+        "keep/mail_",
+        "keep/news_",
+        "map/are_npc"
+      ]
+    },
+    {
+      "name": "Historia",
+      "prefixes": [
+        "map/"
+      ]
+    },
+    {
+      "name": "Torneos y combates",
+      "prefixes": [
+        "keep/tournament_",
+        "keep/battle_",
+        "keep/comments"
+      ]
+    }
+  ],
+  "excluded": [
+    "keep/passwords#"
+  ],
+  "codes": [
+    "<[a-zA-Z]\\d*>",
+    "\\{\\|\\}",
+    "%[-+0-9.]*[sdifxXu]"
+  ],
+  "fixed_break": null,
+  "encoding": "utf-16-le",
+  "spanish_checks": true,
+  "hooks": "tools/hooks.py",
+  "support": {
+    "file": "../local/digimon-world-re-digitize-decode/support.jsonl",
+    "field": "ja"
+  }
+}
