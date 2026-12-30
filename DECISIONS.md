@@ -34,3 +34,10 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** Personalidad *Strategist*: «Estratega» (70 píxeles), en vez del oficial «Estratégico» (83), que no cabe.
 - **2026-12-30** Chistes de `keep/messages#224`, `#230`, `#253` y `#254`: quedan como están. La pareja de `#253` es `#312`: «¡Pica como Togemon! ¡Y además, pica como Togemon!».
 - **2026-12-30** Pedido del usuario: seis lotes seguidos (`interfaz-002` a `interfaz-007`), en una rama y un solo pull request.
+- **2026-12-30** Indicador *Poop* (のろい): «Maldición», como en japonés; «Mald.» solo donde no cabe (`keep/system#31`). «Popó» queda para el popó de verdad (ウンチ, 野グソ).
+- **2026-12-30** *Host* y *Guest* de las salas: «CREA» y «ENTRA», para no marcar el género del jugador.
+- **2026-12-30** Frases de Digimon escritas enteras en katakana (voz de máquina o rara): todas en mayúsculas, aunque el parche no lo haga.
+- **2026-12-30** «Maestro» (マスター): así llama Sashenka a Niko.
+- **2026-12-30** Entrega sobre la ROM japonesa, no sobre la del parche en inglés (TECH T-10).
+- **2026-12-30** Ningún texto se sale de su cuadro (TECH T-3): donde no cabe la forma completa, va una más corta. Cambia lo decidido el 2026-12-29 sobre dejarla completa con aviso. Por eso hay etiquetas que no siguen el glosario al pie de la letra («Carácter» por *Personalidad*, «Nivel de decod.», «Ganancia»), y las subzonas usan el nombre corto de su lugar («Pantano de Huesos (Nido)»).
+- **2026-12-30** Chistes aprobados: «Gochuhielo», «Ratón Galletito», «Blanquinegruasán» y «¡ESTO... ES... BICHIDO!».

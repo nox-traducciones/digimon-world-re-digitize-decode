@@ -38,8 +38,8 @@ BOXES = (
 NAMES = (
     ("keep/item_names#", 250), ("keep/key_item_names#", 186), ("keep/accessory_names#", 157),
     ("keep/finisher_names#", 142), ("keep/skill_names#", 183), ("keep/digimon_names#", 212),
-    ("keep/character_names#", 153), ("keep/npc_names#", 245), ("keep/personalities#", 72),
-    ("keep/medal_names#", 165), ("keep/mail_senders#", 142), ("keep/mail_subjects#", 247),
+    ("keep/character_names#", 153), ("keep/npc_names#", 242), ("keep/personalities#", 72),
+    ("keep/medal_names#", 180), ("keep/mail_senders#", 142), ("keep/mail_subjects#", 247),
     ("keep/news_titles#", 257), ("keep/glossary_names#", 232), ("keep/library_names", 194),
     ("keep/card_set_names#", 196), ("keep/tournament_titles#", 260), ("keep/tournament_rules#", 161),
 )
@@ -48,13 +48,40 @@ NOTICE = 500
 # etiquetas de la ficha, del mapa y de la barra de botones: no hay lugar libre al lado,
 # así que el límite de cada una es lo que ocupa la inglesa
 LABELS = re.compile(r"keep/system#(?:[1-6]?\d|271[01]|28\d\d)$|keep/menus#1009[12]$")
+# anchos vistos en el juego (Azahar, 2026-12-30), en píxeles de la fuente de los diálogos
+MEASURED = {
+    27: 85, 48: 90, 161: 80, 200: 141, 201: 165, 202: 165, 203: 165, 204: 190, 205: 190, 206: 190,
+    300: 142, 301: 142, 302: 142, 303: 142, 304: 142, 305: 142, 306: 142, 602: 76, 603: 46, 630: 155,
+    1213: 90, 1922: 64, 2802: 55, 3510: 135, 3511: 135,
+}
+# lo que se vio con la fuente chica: opciones, combate y leyenda del mapa, en píxeles de esa fuente
+SMALL = {**dict.fromkeys(range(210, 220), 50), 310: 32, 1130: 40, **dict.fromkeys(range(7100, 7108), 44)}
 CODE = re.compile(r"<([a-zA-Z])\d*>|%[-+0-9.]*[sdifxXu]")
 
 
 @lru_cache(None)
 def dialogue_font():
-    data = (LOCAL / "arcv" / font.FILE).read_bytes()
+    data = (LOCAL / "jp" / "arcv" / font.FILE).read_bytes()
     return font.fonts(font.add_spanish(data))[0]
+
+
+@lru_cache(None)
+def small_font():
+    data = (LOCAL / "jp" / "arcv" / font.FILE).read_bytes()
+    return font.fonts(font.add_spanish(data))[1]
+
+
+def small_width(line):
+    """El ancho en la fuente chica, o None si le falta una letra (el juego la borra sin avisar)."""
+    f = small_font()
+    if any(f.index(c) == font.NONE for c in line if c != " "):
+        return None
+    return sum(3 if c == " " else f.glyph(f.index(c))["advance"] for c in line)
+
+
+def menu_number(key):
+    n = key.removeprefix("keep/system#")
+    return int(n) if n != key and n.isdigit() else None
 
 
 @lru_cache(None)
@@ -119,9 +146,16 @@ def label_limit(key, original):
     """El ancho de un texto de menú; None si no se midió (los largos, que bajan o se desplazan)."""
     if not key.startswith(("keep/system#", "keep/menus#")):
         return None
+    n = menu_number(key)
+    if n in MEASURED:
+        return MEASURED[n]
+    if n is not None and 5000 <= n < 6600:  # la lista de registros, alineada a la derecha
+        return 200
     widest = max(width(x) for x in original.split("\n"))
     if LABELS.match(key):
         return widest
+    if widest <= 200 and "\n" not in original and not re.search(r"[.?!]$|<", original):
+        return max(70, round(widest * 1.35))  # etiqueta suelta: el recuadro deja algo más que el inglés
     return NOTICE if widest <= NOTICE else None
 
 
@@ -138,6 +172,15 @@ def problems(key, text, original=""):
             wide = max(width(x) for x in lines)
             if wide > limit:
                 out.append(f"parte {i}: una palabra ocupa {wide} px y entran {limit}")
+        return out
+    small = SMALL.get(menu_number(key))
+    if small:
+        for x in text.split("\n"):
+            wide = small_width(x)
+            if wide is None:
+                out.append(f"«{x}»: la fuente chica solo tiene mayúsculas, cifras y dos puntos")
+            elif wide > small:
+                out.append(f"ocupa {wide} px de la fuente chica y entran {small}")
         return out
     limit = label_limit(key, original)
     if limit:

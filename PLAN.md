@@ -8,7 +8,8 @@ Se cierran en la fase 0, porque son caras de cambiar después.
 - **Original:** el inglés del parche de fans, sobre la versión japonesa (`CTR-P-ADJJ`). Lo poco que quedó en japonés se traduce del japonés.
 - **Otra versión de apoyo:** la japonesa sin parche (`support` en `loc.json`, campo `ja`). Coincide con la inglesa clave por clave.
 - **Terminología oficial:** *Digimon Story: Time Stranger*, en su español de Latinoamérica (G-1). Los nombres de los Digimon quedan en inglés.
-- **Pruebas:** Azahar, con los dos archivos del contenedor (`ARCVINFO.BIN` y `ARCV0.BIN`) como mod.
+- **Base de la entrega:** la ROM japonesa sin parche (TECH T-10).
+- **Pruebas:** Azahar, con la ROM japonesa y los dos archivos del contenedor (`ARCVINFO.BIN` y `ARCV0.BIN`) como mod.
 - **Sin spoilers:** los documentos, los commits y el chat nombran zonas o archivos, nunca hechos de la historia.
 - **Contenido del repo:** solo la traducción y las herramientas propias; nunca archivos del juego.
 
@@ -31,7 +32,8 @@ Antes de esto no se decide nada más.
 - [x] Ida y vuelta idéntica: exportar e importar sin cambios da los mismos archivos.
 - [x] Caracteres: letras españolas dibujadas en la fuente de los diálogos y en la de los títulos (T-5), vistas en el juego.
 - [x] Límites: ancho y renglones de cada tipo de texto medidos sobre el inglés, con sus chequeos en `hooks` (T-3, T-4). Confirmados en el juego los diálogos, los avisos y las etiquetas; los demás tipos se miran en la fase 7.
-- [x] Pseudolocalización (`tools/adapter.py pseudo`): todo el texto más largo y con letras españolas. Probada en Azahar desde el título hasta el campo abierto, con un combate, los tutoriales y el Digivice: carga, no se cuelga y no faltan letras. No se probó guardar y volver a cargar, ni en una consola.
+- [x] Pseudolocalización (`tools/adapter.py pseudo`): todo el texto más largo y con letras españolas. Probada en Azahar desde el título hasta el campo abierto, con un combate, los tutoriales y el Digivice: carga, no se cuelga y no faltan letras. Guardar y volver a cargar, probado el 2026-12-30. Falta una consola.
+- [ ] Base japonesa: ajustes propios del programa (posición y separación de las etiquetas) e iconos del menú (TECH T-10). Las fuentes, los textos y cargar la partida ya funcionan (2026-12-30).
 - [x] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
 
 ### Fase 2. Inventario y costo

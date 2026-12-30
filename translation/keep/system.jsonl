@@ -24,11 +24,11 @@
 {"key": "keep/system#24", "es": "Peso"}
 {"key": "keep/system#25", "es": "g"}
 {"key": "keep/system#26", "es": "Invocar"}
-{"key": "keep/system#27", "es": "Personalidad"}
+{"key": "keep/system#27", "es": "Carácter"}
 {"key": "keep/system#28", "es": "Vida"}
 {"key": "keep/system#29", "es": "Felic."}
 {"key": "keep/system#30", "es": "Disc."}
-{"key": "keep/system#31", "es": "popó"}
+{"key": "keep/system#31", "es": "Mald."}
 {"key": "keep/system#33", "es": "Digim."}
 {"key": "keep/system#35", "es": "VACÍO"}
 {"key": "keep/system#36", "es": "u."}
@@ -40,7 +40,7 @@
 {"key": "keep/system#45", "es": "Nada"}
 {"key": "keep/system#46", "es": "Felicidad"}
 {"key": "keep/system#47", "es": "Disciplina"}
-{"key": "keep/system#48", "es": "popó"}
+{"key": "keep/system#48", "es": "Maldición"}
 {"key": "keep/system#49", "es": "VIDA"}
 {"key": "keep/system#50", "es": "Datos"}
 {"key": "keep/system#51", "es": "Vacuna"}
@@ -52,10 +52,10 @@
 {"key": "keep/system#59", "es": "R"}
 {"key": "keep/system#60", "es": "MB"}
 {"key": "keep/system#61", "es": "N."}
-{"key": "keep/system#62", "es": "SEDE"}
+{"key": "keep/system#62", "es": "CREA"}
 {"key": "keep/system#63", "es": "INSCR."}
-{"key": "keep/system#64", "es": "SEDE"}
-{"key": "keep/system#65", "es": "VISITA"}
+{"key": "keep/system#64", "es": "CREA"}
+{"key": "keep/system#65", "es": "ENTRA"}
 {"key": "keep/system#66", "es": "Pto."}
 {"key": "keep/system#67", "es": "PC"}
 {"key": "keep/system#68", "es": "Vict."}
@@ -74,22 +74,22 @@
 {"key": "keep/system#138", "es": "Aquí puedes guardar, cargar y cambiar las opciones."}
 {"key": "keep/system#150", "es": "DIGITTER"}
 {"key": "keep/system#160", "es": "MAPA DE ZONA"}
-{"key": "keep/system#161", "es": "Ubicación actual"}
-{"key": "keep/system#200", "es": "Velocidad de los mensajes"}
+{"key": "keep/system#161", "es": "Lugar"}
+{"key": "keep/system#200", "es": "Velocidad de texto"}
 {"key": "keep/system#201", "es": "Avance automático"}
 {"key": "keep/system#202", "es": "Volumen de música"}
-{"key": "keep/system#203", "es": "Volumen de efectos de sonido"}
+{"key": "keep/system#203", "es": "Volumen de efectos"}
 {"key": "keep/system#204", "es": "Comandos de combate"}
-{"key": "keep/system#205", "es": "Movimiento vertical de la cámara"}
-{"key": "keep/system#206", "es": "Movimiento horizontal de la cámara"}
+{"key": "keep/system#205", "es": "Cámara vertical"}
+{"key": "keep/system#206", "es": "Cámara horizontal"}
 {"key": "keep/system#210", "es": "LENTO"}
 {"key": "keep/system#211", "es": "RÁPIDO"}
 {"key": "keep/system#212", "es": "SÍ"}
 {"key": "keep/system#213", "es": "NO"}
-{"key": "keep/system#214", "es": "MÁX."}
-{"key": "keep/system#215", "es": "MÍN."}
+{"key": "keep/system#214", "es": "MÁX"}
+{"key": "keep/system#215", "es": "MÍN"}
 {"key": "keep/system#216", "es": "NORMAL"}
-{"key": "keep/system#217", "es": "INVERTIDO"}
+{"key": "keep/system#217", "es": "INVERSO"}
 {"key": "keep/system#218", "es": "RÁPIDO"}
 {"key": "keep/system#219", "es": "MANTENER"}
 {"key": "keep/system#220", "es": "Cambia la velocidad a la que aparecen los diálogos."}
@@ -99,14 +99,14 @@
 {"key": "keep/system#224", "es": "Cambia cómo se manejan los comandos de combate con la cruz de control. Con “Rápido”, vuelve al centro automáticamente."}
 {"key": "keep/system#225", "es": "Cambia el control vertical de la cámara."}
 {"key": "keep/system#226", "es": "Cambia el control horizontal de la cámara."}
-{"key": "keep/system#300", "es": "Nivel de decodificación"}
-{"key": "keep/system#301", "es": "Compañeros criados"}
+{"key": "keep/system#300", "es": "Nivel de decod."}
+{"key": "keep/system#301", "es": "Digimon criados"}
 {"key": "keep/system#302", "es": "Digievoluciones"}
-{"key": "keep/system#303", "es": "Medallas obtenidas"}
-{"key": "keep/system#304", "es": "Misiones cumplidas"}
+{"key": "keep/system#303", "es": "Medallas ganadas"}
+{"key": "keep/system#304", "es": "Misiones hechas"}
 {"key": "keep/system#305", "es": "Tu dinero"}
 {"key": "keep/system#306", "es": "Tiempo jugado"}
-{"key": "keep/system#310", "es": "SIGUIENTE"}
+{"key": "keep/system#310", "es": "FALTA"}
 {"key": "keep/system#320", "es": "Medallas"}
 {"key": "keep/system#321", "es": "Registros"}
 {"key": "keep/system#330", "es": "Muestra las medallas obtenidas."}
@@ -124,12 +124,12 @@
 {"key": "keep/system#600", "es": "Poder"}
 {"key": "keep/system#601", "es": "PM"}
 {"key": "keep/system#602", "es": "ALCANCE"}
-{"key": "keep/system#603", "es": "AGREGAR"}
+{"key": "keep/system#603", "es": "EFEC."}
 {"key": "keep/system#610", "es": "No hay habilidades equipadas."}
 {"key": "keep/system#620", "es": "Esta habilidad aún no está dominada."}
 {"key": "keep/system#621", "es": "Equipa una habilidad de ataque."}
 {"key": "keep/system#622", "es": "Tu compañero actual no puede aprender esta habilidad."}
-{"key": "keep/system#630", "es": "MOVIMIENTO ESPECIAL"}
+{"key": "keep/system#630", "es": "MOV. ESPECIAL"}
 {"key": "keep/system#640", "es": "Elige la habilidad de la ranura 1."}
 {"key": "keep/system#641", "es": "Elige la habilidad de la ranura 2."}
 {"key": "keep/system#642", "es": "Elige la habilidad de la ranura 3."}
@@ -141,19 +141,19 @@
 {"key": "keep/system#802", "es": "Vender"}
 {"key": "keep/system#803", "es": "Tienes"}
 {"key": "keep/system#804", "es": "Total"}
-{"key": "keep/system#805", "es": "Máquina expendedora"}
+{"key": "keep/system#805", "es": "Expendedora"}
 {"key": "keep/system#806", "es": "En el almacén"}
-{"key": "keep/system#807", "es": "Cantidad para comprar"}
-{"key": "keep/system#808", "es": "Cantidad para vender"}
-{"key": "keep/system#809", "es": "Cantidad para negociar"}
+{"key": "keep/system#807", "es": "Cantidad"}
+{"key": "keep/system#808", "es": "Cantidad"}
+{"key": "keep/system#809", "es": "Cantidad"}
 {"key": "keep/system#810", "es": "Elige cuántos quieres comprar."}
 {"key": "keep/system#811", "es": "Elige cuántos quieres vender."}
 {"key": "keep/system#820", "es": ", ¿correcto?"}
 {"key": "keep/system#821", "es": "Sí"}
 {"key": "keep/system#822", "es": "No"}
-{"key": "keep/system#830", "es": "Mercado de futuros de carne\n"}
+{"key": "keep/system#830", "es": "Futuros de carne/"}
 {"key": "keep/system#831", "es": "Precio de hoy"}
-{"key": "keep/system#832", "es": "Límite de transacciones"}
+{"key": "keep/system#832", "es": "Cantidad máxima"}
 {"key": "keep/system#833", "es": "Elige cuántos quieres negociar."}
 {"key": "keep/system#900", "es": "Depositar"}
 {"key": "keep/system#901", "es": "Retirar"}
@@ -168,10 +168,10 @@
 {"key": "keep/system#1009", "es": "Elige cuántos quieres retirar"}
 {"key": "keep/system#1010", "es": "Espacio libre del almacén"}
 {"key": "keep/system#1011", "es": "Almacén"}
-{"key": "keep/system#1012", "es": "Objetos que llevas:"}
+{"key": "keep/system#1012", "es": "Llevas:"}
 {"key": "keep/system#1013", "es": "En el almacén:"}
-{"key": "keep/system#1014", "es": "Cantidad para depositar"}
-{"key": "keep/system#1015", "es": "Cantidad para retirar"}
+{"key": "keep/system#1014", "es": "Cantidad"}
+{"key": "keep/system#1015", "es": "Cantidad"}
 {"key": "keep/system#1100", "es": "Tú decides"}
 {"key": "keep/system#1101", "es": "Objeto"}
 {"key": "keep/system#1102", "es": "Moverse"}
@@ -181,9 +181,9 @@
 {"key": "keep/system#1106", "es": "A fondo"}
 {"key": "keep/system#1107", "es": "Con calma"}
 {"key": "keep/system#1108", "es": "Aléjate"}
-{"key": "keep/system#1109", "es": "Habilidad 1"}
-{"key": "keep/system#1110", "es": "Habilidad 2"}
-{"key": "keep/system#1111", "es": "Habilidad 3"}
+{"key": "keep/system#1109", "es": "Hab. 1"}
+{"key": "keep/system#1110", "es": "Hab. 2"}
+{"key": "keep/system#1111", "es": "Hab. 3"}
 {"key": "keep/system#1120", "es": "Deja el control del combate en manos de tu Digimon compañero."}
 {"key": "keep/system#1121", "es": "Elige un objeto para apoyar a tu compañero."}
 {"key": "keep/system#1122", "es": "Ordena a tu compañero moverse a un lugar indicado."}
@@ -204,10 +204,10 @@
 {"key": "keep/system#1210", "es": "Estadísticas"}
 {"key": "keep/system#1211", "es": "Habilidad aprendida"}
 {"key": "keep/system#1212", "es": "Objetos obtenidos"}
-{"key": "keep/system#1213", "es": "Dinero obtenido"}
+{"key": "keep/system#1213", "es": "Ganancia"}
 {"key": "keep/system#1214", "es": "¡<n2001> dominó <x0>!"}
-{"key": "keep/system#1300", "es": "MENÚ DE ENTRENAMIENTO"}
-{"key": "keep/system#1301", "es": "Efecto del entrenamiento"}
+{"key": "keep/system#1300", "es": "ENTRENAMIENTO"}
+{"key": "keep/system#1301", "es": "Efecto"}
 {"key": "keep/system#1305", "es": "¡Oportunidad de golpe crítico!"}
 {"key": "keep/system#1306", "es": "¡Oportunidad de subir la guardia!"}
 {"key": "keep/system#1307", "es": "¡Oportunidad de subir la asistencia!"}
@@ -223,9 +223,9 @@
 {"key": "keep/system#1320", "es": "ALTO"}
 {"key": "keep/system#1325", "es": "ALTO"}
 {"key": "keep/system#1330", "es": "GUARDIA"}
-{"key": "keep/system#1335", "es": "IZQUIERDA"}
+{"key": "keep/system#1335", "es": "IZQ."}
 {"key": "keep/system#1336", "es": "CENTRO"}
-{"key": "keep/system#1337", "es": "DERECHA"}
+{"key": "keep/system#1337", "es": "DER."}
 {"key": "keep/system#1345", "es": "Uno"}
 {"key": "keep/system#1346", "es": "Dos"}
 {"key": "keep/system#1347", "es": "Tres"}
@@ -233,7 +233,7 @@
 {"key": "keep/system#1355", "es": "¡ALTO!"}
 {"key": "keep/system#1360", "es": "¡ALTO!"}
 {"key": "keep/system#1400", "es": "TOTAL"}
-{"key": "keep/system#1401", "es": "Porcentaje completado"}
+{"key": "keep/system#1401", "es": "Completado"}
 {"key": "keep/system#1500", "es": "Guardar"}
 {"key": "keep/system#1501", "es": "Cargar"}
 {"key": "keep/system#1502", "es": "Opciones"}
@@ -267,7 +267,7 @@
 {"key": "keep/system#1651", "es": "Sí"}
 {"key": "keep/system#1652", "es": "No"}
 {"key": "keep/system#1660", "es": "¡No se pueden transferir Digirrecuerdos de otros entrenadores!"}
-{"key": "keep/system#1700", "es": "LISTA DE OBJETOS"}
+{"key": "keep/system#1700", "es": "OBJETOS"}
 {"key": "keep/system#1710", "es": "¿Qué harás con <x0>?"}
 {"key": "keep/system#1711", "es": "Usar"}
 {"key": "keep/system#1712", "es": "Cambiar"}
@@ -290,7 +290,7 @@
 {"key": "keep/system#1901", "es": "DE"}
 {"key": "keep/system#1920", "es": "Total:"}
 {"key": "keep/system#1921", "es": "Sin leer:"}
-{"key": "keep/system#1922", "es": "Resueltos:"}
+{"key": "keep/system#1922", "es": "Hechos:"}
 {"key": "keep/system#1930", "es": "¿Quieres abrir el archivo adjunto?"}
 {"key": "keep/system#1931", "es": "Sí"}
 {"key": "keep/system#1932", "es": "No"}
@@ -307,10 +307,10 @@
 {"key": "keep/system#2401", "es": "MENÚ"}
 {"key": "keep/system#2402", "es": "Efecto"}
 {"key": "keep/system#2403", "es": "Calorías"}
-{"key": "keep/system#2500", "es": "Requisitos de participación"}
+{"key": "keep/system#2500", "es": "Requisitos"}
 {"key": "keep/system#2501", "es": "Participantes"}
 {"key": "keep/system#2502", "es": "Descripción"}
-{"key": "keep/system#2510", "es": "LISTA DE COMBATES"}
+{"key": "keep/system#2510", "es": "COMBATES"}
 {"key": "keep/system#2600", "es": "PRESIONA CUALQUIER BOTÓN"}
 {"key": "keep/system#2610", "es": "Nueva partida"}
 {"key": "keep/system#2611", "es": "Continuar"}
@@ -331,7 +331,7 @@
 {"key": "keep/system#2730", "es": "Modo Digivice"}
 {"key": "keep/system#2800", "es": "Elegir"}
 {"key": "keep/system#2801", "es": "Atrás"}
-{"key": "keep/system#2802", "es": "Elige"}
+{"key": "keep/system#2802", "es": "Mover"}
 {"key": "keep/system#2803", "es": "Orden"}
 {"key": "keep/system#2804", "es": "Mov."}
 {"key": "keep/system#2805", "es": "Ver"}
@@ -348,9 +348,9 @@
 {"key": "keep/system#2816", "es": "Mov."}
 {"key": "keep/system#2817", "es": "Cerrar"}
 {"key": "keep/system#2818", "es": "Adjunto"}
-{"key": "keep/system#2819", "es": "Colección de cartas"}
+{"key": "keep/system#2819", "es": "Colección"}
 {"key": "keep/system#2820", "es": "Anular"}
-{"key": "keep/system#2821", "es": "Estadísticas"}
+{"key": "keep/system#2821", "es": "Datos"}
 {"key": "keep/system#2822", "es": "Regla"}
 {"key": "keep/system#2823", "es": "Regla"}
 {"key": "keep/system#2824", "es": "Camb. equipo"}
@@ -361,7 +361,7 @@
 {"key": "keep/system#2829", "es": "Rango"}
 {"key": "keep/system#2830", "es": "Mapa"}
 {"key": "keep/system#2831", "es": "Borrar"}
-{"key": "keep/system#2900", "es": "LISTA DE CARNADAS"}
+{"key": "keep/system#2900", "es": "CARNADAS"}
 {"key": "keep/system#2910", "es": "Pescar sin carnada"}
 {"key": "keep/system#2911", "es": "Pesca sin usar carnada."}
 {"key": "keep/system#2920", "es": "Caña"}
@@ -371,7 +371,7 @@
 {"key": "keep/system#3010", "es": "CARTA OBTENIDA"}
 {"key": "keep/system#3011", "es": "Tienes"}
 {"key": "keep/system#3012", "es": "AGOTADO"}
-{"key": "keep/system#3013", "es": "Cantidad para vender"}
+{"key": "keep/system#3013", "es": "Cantidad"}
 {"key": "keep/system#3100", "es": "Lista de noticias"}
 {"key": "keep/system#3101", "es": "Envíos"}
 {"key": "keep/system#3200", "es": "RÉCORD DE PESCA"}
@@ -395,19 +395,19 @@
 {"key": "keep/system#3401", "es": "MIEMBRO"}
 {"key": "keep/system#3402", "es": "EQUIPO"}
 {"key": "keep/system#3403", "es": "A LUCHAR"}
-{"key": "keep/system#3404", "es": "REGLAS DE COMBATE"}
-{"key": "keep/system#3410", "es": "Entrenadores"}
-{"key": "keep/system#3411", "es": "Límite de tiempo"}
-{"key": "keep/system#3412", "es": "Aparición de objetos"}
+{"key": "keep/system#3404", "es": "REGLAS"}
+{"key": "keep/system#3410", "es": "Entrenador"}
+{"key": "keep/system#3411", "es": "Tiempo"}
+{"key": "keep/system#3412", "es": "Objetos"}
 {"key": "keep/system#3420", "es": "SÍ"}
 {"key": "keep/system#3421", "es": "NO"}
 {"key": "keep/system#3430", "es": "Reglas"}
 {"key": "keep/system#3431", "es": "Equipos"}
 {"key": "keep/system#3432", "es": "Cerrar"}
-{"key": "keep/system#3433", "es": "Confirmación del combate"}
+{"key": "keep/system#3433", "es": "Confirmar combate"}
 {"key": "keep/system#3500", "es": "Guía de controles"}
-{"key": "keep/system#3510", "es": "Reproducir animación"}
-{"key": "keep/system#3511", "es": "Cambiar animación"}
+{"key": "keep/system#3510", "es": "Ver animación"}
+{"key": "keep/system#3511", "es": "Elegir animación"}
 {"key": "keep/system#3512", "es": "Rotar / Mover"}
 {"key": "keep/system#3513", "es": "Zoom"}
 {"key": "keep/system#3514", "es": "Reiniciar"}
@@ -427,7 +427,7 @@
 {"key": "keep/system#3702", "es": "Borrar"}
 {"key": "keep/system#3705", "es": "Modo normal"}
 {"key": "keep/system#3706", "es": "Modo difícil"}
-{"key": "keep/system#3710", "es": "COMPLETADO"}
+{"key": "keep/system#3710", "es": "FIN"}
 {"key": "keep/system#3711", "es": "Vuelta:"}
 {"key": "keep/system#3712", "es": "Lugar"}
 {"key": "keep/system#3713", "es": "Datos dañados."}
@@ -469,8 +469,8 @@
 {"key": "keep/system#4043", "es": "RANGO A"}
 {"key": "keep/system#4044", "es": "RANGO S"}
 {"key": "keep/system#4045", "es": "RANGO SS"}
-{"key": "keep/system#4100", "es": "Colección de cartas"}
-{"key": "keep/system#4101", "es": "Porcentaje completado"}
+{"key": "keep/system#4100", "es": "Colección"}
+{"key": "keep/system#4101", "es": "Completado"}
 {"key": "keep/system#4102", "es": "Premio"}
 {"key": "keep/system#4200", "es": "TODO"}
 {"key": "keep/system#4201", "es": "C"}
@@ -487,12 +487,12 @@
 {"key": "keep/system#4225", "es": "¿Quieres enviar estas cartas?"}
 {"key": "keep/system#4226", "es": "Sí"}
 {"key": "keep/system#4227", "es": "No"}
-{"key": "keep/system#4230", "es": "Cartas para intercambiar"}
+{"key": "keep/system#4230", "es": "Cartas a cambiar"}
 {"key": "keep/system#4231", "es": "Puntos totales"}
 {"key": "keep/system#4232", "es": "Puntos necesarios"}
 {"key": "keep/system#4233", "es": "Cancelar"}
 {"key": "keep/system#4234", "es": "Objeto a recibir"}
-{"key": "keep/system#4240", "es": "Sin límite de rango"}
+{"key": "keep/system#4240", "es": "Cualquier rango"}
 {"key": "keep/system#4241", "es": "Solo rango C"}
 {"key": "keep/system#4242", "es": "Solo rango B"}
 {"key": "keep/system#4243", "es": "Solo rango A"}
@@ -504,19 +504,19 @@
 {"key": "keep/system#4302", "es": "Crea esta sala y espera a que entre un rival."}
 {"key": "keep/system#4303", "es": "Busca una sala abierta y, si hay lugar, conéctate a ella."}
 {"key": "keep/system#4310", "es": "Lista de salas"}
-{"key": "keep/system#4311", "es": "Clasificación de amigos"}
+{"key": "keep/system#4311", "es": "Entre amigos"}
 {"key": "keep/system#4312", "es": "Clasificación"}
 {"key": "keep/system#4313", "es": "ÍNDICE DE SALAS"}
-{"key": "keep/system#4400", "es": "Combate de clasificación"}
+{"key": "keep/system#4400", "es": "Clasificatorio"}
 {"key": "keep/system#4401", "es": "Combate de torneo"}
-{"key": "keep/system#4402", "es": "Ver los 100 primeros puestos."}
-{"key": "keep/system#4405", "es": "Buscar por clasificación"}
-{"key": "keep/system#4406", "es": "Buscar entre amigos"}
-{"key": "keep/system#4410", "es": "DATOS DE JUGADOR"}
-{"key": "keep/system#4411", "es": "Clasificación mundial"}
+{"key": "keep/system#4402", "es": "Ver los 100 mejores"}
+{"key": "keep/system#4405", "es": "Por clasificación"}
+{"key": "keep/system#4406", "es": "Entre amigos"}
+{"key": "keep/system#4410", "es": "JUGADOR"}
+{"key": "keep/system#4411", "es": "Mundial"}
 {"key": "keep/system#4412", "es": "Participantes del torneo"}
-{"key": "keep/system#4420", "es": "Clasificación"}
-{"key": "keep/system#4421", "es": "Puntos de clasificación"}
+{"key": "keep/system#4420", "es": "Puesto"}
+{"key": "keep/system#4421", "es": "Puntos"}
 {"key": "keep/system#4422", "es": "Victorias"}
 {"key": "keep/system#4430", "es": "¿Quieres ver su información?\n"}
 {"key": "keep/system#4431", "es": "Sí"}
@@ -543,9 +543,9 @@
 {"key": "keep/system#4610", "es": "Piso 3"}
 {"key": "keep/system#4611", "es": "Piso 2"}
 {"key": "keep/system#4612", "es": "Piso 1"}
-{"key": "keep/system#4700", "es": "Registrar compañero"}
-{"key": "keep/system#4701", "es": "Cargar datos de compañero"}
-{"key": "keep/system#4702", "es": "Tarjeta de almacenamiento"}
+{"key": "keep/system#4700", "es": "Guardar compañero"}
+{"key": "keep/system#4701", "es": "Cargar compañero"}
+{"key": "keep/system#4702", "es": "Tarjeta de alm."}
 {"key": "keep/system#4703", "es": "Opciones de comunicación StreetPass"}
 {"key": "keep/system#4710", "es": "Guarda los datos de tu Digimon compañero actual en el Digialmacén."}
 {"key": "keep/system#4711", "es": "Carga los datos de un Digimon guardado en el Digialmacén."}
@@ -555,9 +555,9 @@
 {"key": "keep/system#4801", "es": "Elige la ranura de la que cargar los datos."}
 {"key": "keep/system#4802", "es": "Elige el Digialmacén que usarás para StreetPass."}
 {"key": "keep/system#4803", "es": "Digialmacén"}
-{"key": "keep/system#4805", "es": "Compañero"}
-{"key": "keep/system#4806", "es": "Tarjeta de almacenamiento"}
-{"key": "keep/system#4810", "es": "Datos de compañero cargados"}
+{"key": "keep/system#4805", "es": "Digimon"}
+{"key": "keep/system#4806", "es": "Tarjeta de alm."}
+{"key": "keep/system#4810", "es": "Compañero cargado"}
 {"key": "keep/system#4811", "es": "Digimon de StreetPass"}
 {"key": "keep/system#4820", "es": "¿Quieres cargar estos datos?"}
 {"key": "keep/system#4821", "es": "Sí"}
@@ -575,7 +575,7 @@
 {"key": "keep/system#4861", "es": "Sí"}
 {"key": "keep/system#4862", "es": "No"}
 {"key": "keep/system#4900", "es": "Seleccionar"}
-{"key": "keep/system#4901", "es": "Estadísticas"}
+{"key": "keep/system#4901", "es": "Datos"}
 {"key": "keep/system#4902", "es": "Confirmación de inscripción"}
 {"key": "keep/system#5000", "es": "Lugar de encuentro"}
 {"key": "keep/system#5001", "es": "Zona habitual"}
@@ -595,38 +595,38 @@
 {"key": "keep/system#5210", "es": "Coliseo"}
 {"key": "keep/system#5211", "es": "Juego con StreetPass"}
 {"key": "keep/system#5300", "es": "Distancia total recorrida"}
-{"key": "keep/system#5301", "es": "Veces que abriste el Digivice"}
+{"key": "keep/system#5301", "es": "Usos del Digivice"}
 {"key": "keep/system#5302", "es": "Veces que guardaste"}
-{"key": "keep/system#5303", "es": "Porcentaje de medallas completado"}
-{"key": "keep/system#5304", "es": "Porcentaje de Digievoluciones completado"}
-{"key": "keep/system#5305", "es": "Porcentaje de la lista de cartas completado"}
-{"key": "keep/system#5306", "es": "Total de Bits ganados hasta ahora"}
-{"key": "keep/system#5307", "es": "Total de Bits ganados en combate"}
-{"key": "keep/system#5308", "es": "Total de Bits por vender objetos"}
-{"key": "keep/system#5309", "es": "Total de Bits por vender cartas"}
-{"key": "keep/system#5310", "es": "Veces que completaste el juego"}
-{"key": "keep/system#5400", "es": "Veces que elegiste el Digihuevo amarillo"}
-{"key": "keep/system#5401", "es": "Veces que elegiste el Digihuevo celeste"}
-{"key": "keep/system#5402", "es": "Veces que elegiste el Digihuevo rojo"}
-{"key": "keep/system#5403", "es": "Veces que elegiste el Digihuevo verde"}
-{"key": "keep/system#5404", "es": "Veces que elegiste el Digihuevo morado"}
-{"key": "keep/system#5405", "es": "Veces que elegiste el Digihuevo rosa"}
-{"key": "keep/system#5406", "es": "Veces que elegiste el Digihuevo gris"}
-{"key": "keep/system#5407", "es": "Novato que más digievolucionaste"}
-{"key": "keep/system#5408", "es": "Campeón que más digievolucionaste"}
-{"key": "keep/system#5409", "es": "Definitivo que más digievolucionaste"}
-{"key": "keep/system#5410", "es": "Mega que más digievolucionaste"}
-{"key": "keep/system#5411", "es": "Veces que se volvió Sukamon"}
+{"key": "keep/system#5303", "es": "Medallas completadas"}
+{"key": "keep/system#5304", "es": "Digievoluciones completas"}
+{"key": "keep/system#5305", "es": "Lista de cartas completa"}
+{"key": "keep/system#5306", "es": "Total de Bits ganados"}
+{"key": "keep/system#5307", "es": "Bits ganados en combate"}
+{"key": "keep/system#5308", "es": "Bits por vender objetos"}
+{"key": "keep/system#5309", "es": "Bits por vender cartas"}
+{"key": "keep/system#5310", "es": "Juego completado"}
+{"key": "keep/system#5400", "es": "Digihuevo amarillo elegido"}
+{"key": "keep/system#5401", "es": "Digihuevo celeste elegido"}
+{"key": "keep/system#5402", "es": "Digihuevo rojo elegido"}
+{"key": "keep/system#5403", "es": "Digihuevo verde elegido"}
+{"key": "keep/system#5404", "es": "Digihuevo morado elegido"}
+{"key": "keep/system#5405", "es": "Digihuevo rosa elegido"}
+{"key": "keep/system#5406", "es": "Digihuevo gris elegido"}
+{"key": "keep/system#5407", "es": "Novato más obtenido"}
+{"key": "keep/system#5408", "es": "Campeón más obtenido"}
+{"key": "keep/system#5409", "es": "Definitivo más obtenido"}
+{"key": "keep/system#5410", "es": "Mega más obtenido"}
+{"key": "keep/system#5411", "es": "Cambios a Sukamon"}
 {"key": "keep/system#5500", "es": "Cantidad de combates"}
 {"key": "keep/system#5501", "es": "Combates ganados"}
 {"key": "keep/system#5502", "es": "Victorias sin recibir daño"}
-{"key": "keep/system#5503", "es": "Veces que huiste de combates"}
-{"key": "keep/system#5504", "es": "Veces que usaste el movimiento especial"}
+{"key": "keep/system#5503", "es": "Huidas de combate"}
+{"key": "keep/system#5504", "es": "Usos del mov. especial"}
 {"key": "keep/system#5505", "es": "Potenciaciones logradas"}
-{"key": "keep/system#5506", "es": "Subidas de guardia logradas"}
-{"key": "keep/system#5507", "es": "Subidas de asistencia logradas"}
-{"key": "keep/system#5508", "es": "Veces que usaste invocaciones"}
-{"key": "keep/system#5509", "es": "Digimon con corona derrotados"}
+{"key": "keep/system#5506", "es": "Subidas de guardia"}
+{"key": "keep/system#5507", "es": "Subidas de asistencia"}
+{"key": "keep/system#5508", "es": "Invocaciones usadas"}
+{"key": "keep/system#5509", "es": "Coronados vencidos"}
 {"key": "keep/system#5510", "es": "Daño máximo causado"}
 {"key": "keep/system#5600", "es": "Órdenes más usadas"}
 {"key": "keep/system#5601", "es": "Tú decides"}
@@ -642,83 +642,83 @@
 {"key": "keep/system#5611", "es": "Habilidades de Naturaleza"}
 {"key": "keep/system#5612", "es": "Habilidades de Aire"}
 {"key": "keep/system#5613", "es": "Habilidades de Lucha"}
-{"key": "keep/system#5614", "es": "Habilidades de Luz y Oscuridad"}
+{"key": "keep/system#5614", "es": "Hab. de Luz y Oscuridad"}
 {"key": "keep/system#5615", "es": "Habilidades de Máquina"}
 {"key": "keep/system#5616", "es": "Habilidades de Suciedad"}
 {"key": "keep/system#5700", "es": "Veces que diste comida"}
 {"key": "keep/system#5701", "es": "Veces que elogiaste"}
 {"key": "keep/system#5702", "es": "Veces que regañaste"}
 {"key": "keep/system#5703", "es": "Veces que hiciste dormir"}
-{"key": "keep/system#5704", "es": "Veces que usó un baño público"}
-{"key": "keep/system#5705", "es": "Veces que hizo popó en el suelo"}
+{"key": "keep/system#5704", "es": "Usos de baños públicos"}
+{"key": "keep/system#5705", "es": "Popós en el suelo"}
 {"key": "keep/system#5706", "es": "Veces que se lastimó"}
 {"key": "keep/system#5707", "es": "Veces que se enfermó"}
-{"key": "keep/system#5708", "es": "Cantidad de Digievoluciones"}
-{"key": "keep/system#5709", "es": "Veces que reencarnó tu compañero"}
+{"key": "keep/system#5708", "es": "Total de Digievoluciones"}
+{"key": "keep/system#5709", "es": "Reencarnaciones"}
 {"key": "keep/system#5800", "es": "Total de entrenamientos"}
-{"key": "keep/system#5801", "es": "Entrenamientos en el Gimnasio"}
-{"key": "keep/system#5802", "es": "Entrenamientos en el Coliseo"}
-{"key": "keep/system#5803", "es": "Entrenamientos fuera de la ciudad"}
+{"key": "keep/system#5801", "es": "Entrenar en el Gimnasio"}
+{"key": "keep/system#5802", "es": "Entrenar en el Coliseo"}
+{"key": "keep/system#5803", "es": "Entrenar en el exterior"}
 {"key": "keep/system#5804", "es": "Rompetroncos - Básico"}
-{"key": "keep/system#5805", "es": "Rompetroncos - Intermedio"}
+{"key": "keep/system#5805", "es": "Rompetroncos - Medio"}
 {"key": "keep/system#5806", "es": "Rompetroncos - Avanzado"}
 {"key": "keep/system#5807", "es": "Ruleta gigante - Básico"}
-{"key": "keep/system#5808", "es": "Ruleta gigante - Intermedio"}
+{"key": "keep/system#5808", "es": "Ruleta gigante - Medio"}
 {"key": "keep/system#5809", "es": "Ruleta gigante - Avanzado"}
-{"key": "keep/system#5810", "es": "Bloqueo de golpes - Básico"}
-{"key": "keep/system#5811", "es": "Bloqueo de golpes - Intermedio"}
-{"key": "keep/system#5812", "es": "Bloqueo de golpes - Avanzado"}
+{"key": "keep/system#5810", "es": "Bloqueo - Básico"}
+{"key": "keep/system#5811", "es": "Bloqueo - Medio"}
+{"key": "keep/system#5812", "es": "Bloqueo - Avanzado"}
 {"key": "keep/system#5813", "es": "Esquivabombas - Básico"}
-{"key": "keep/system#5814", "es": "Esquivabombas - Intermedio"}
+{"key": "keep/system#5814", "es": "Esquivabombas - Medio"}
 {"key": "keep/system#5815", "es": "Esquivabombas - Avanzado"}
 {"key": "keep/system#5816", "es": "Escalera 3D - Básico"}
-{"key": "keep/system#5817", "es": "Escalera 3D - Intermedio"}
+{"key": "keep/system#5817", "es": "Escalera 3D - Medio"}
 {"key": "keep/system#5818", "es": "Escalera 3D - Avanzado"}
 {"key": "keep/system#5819", "es": "Dados iguales - Básico"}
-{"key": "keep/system#5820", "es": "Dados iguales - Intermedio"}
+{"key": "keep/system#5820", "es": "Dados iguales - Medio"}
 {"key": "keep/system#5821", "es": "Dados iguales - Avanzado"}
-{"key": "keep/system#5900", "es": "Veces que descansaste en la Casa de Jijimon"}
-{"key": "keep/system#5901", "es": "Veces que recibiste carne del Campo de carne"}
-{"key": "keep/system#5902", "es": "Veces que negociaste futuros de carne"}
-{"key": "keep/system#5903", "es": "Veces que descansaste en la Clínica Ángel"}
-{"key": "keep/system#5904", "es": "Veces que comiste en el restaurante"}
-{"key": "keep/system#5905", "es": "Veces que usaste Transportes Birdra"}
-{"key": "keep/system#5906", "es": "Veces que compraste 3 cartas en la tienda"}
-{"key": "keep/system#5907", "es": "Veces que compraste 10 cartas en la tienda"}
-{"key": "keep/system#5908", "es": "Veces que contrataste al buscatesoros Airdramon"}
-{"key": "keep/system#5909", "es": "Veces que contrataste al buscatesoros Garudamon"}
-{"key": "keep/system#5910", "es": "Veces que consultaste al adivino"}
-{"key": "keep/system#5911", "es": "Veces que usaste la farmacia"}
+{"key": "keep/system#5900", "es": "Descansos con Jijimon"}
+{"key": "keep/system#5901", "es": "Carne del Campo de carne"}
+{"key": "keep/system#5902", "es": "Tratos de futuros de carne"}
+{"key": "keep/system#5903", "es": "Descansos en Clínica Ángel"}
+{"key": "keep/system#5904", "es": "Comidas en el restaurante"}
+{"key": "keep/system#5905", "es": "Viajes con Birdra"}
+{"key": "keep/system#5906", "es": "Compras de 3 cartas"}
+{"key": "keep/system#5907", "es": "Compras de 10 cartas"}
+{"key": "keep/system#5908", "es": "Contratos con Airdramon"}
+{"key": "keep/system#5909", "es": "Contratos con Garudamon"}
+{"key": "keep/system#5910", "es": "Consultas al adivino"}
+{"key": "keep/system#5911", "es": "Usos de la farmacia"}
 {"key": "keep/system#6000", "es": "Veces que pescaste"}
-{"key": "keep/system#6001", "es": "Veces que pescaste un pez grande"}
+{"key": "keep/system#6001", "es": "Peces grandes pescados"}
 {"key": "keep/system#6002", "es": "Veces que usaste carnada"}
-{"key": "keep/system#6003", "es": "Veces que te quitaron la carnada"}
+{"key": "keep/system#6003", "es": "Carnadas perdidas"}
 {"key": "keep/system#6004", "es": "Veces que usaste señuelo"}
-{"key": "keep/system#6005", "es": "Veces que te quitaron el señuelo"}
-{"key": "keep/system#6006", "es": "Veces que pescaste botas de lluvia"}
-{"key": "keep/system#6007", "es": "Veces que pescaste con la caña gastada"}
-{"key": "keep/system#6008", "es": "Veces que pescaste con la caña común"}
-{"key": "keep/system#6009", "es": "Veces que pescaste con la caña increíble"}
-{"key": "keep/system#6100", "es": "Sueldo recibido hasta ahora"}
-{"key": "keep/system#6101", "es": "Veces que recibiste el sueldo"}
-{"key": "keep/system#6102", "es": "Veces que atendiste pedidos de residentes"}
+{"key": "keep/system#6005", "es": "Señuelos perdidos"}
+{"key": "keep/system#6006", "es": "Botas de lluvia pescadas"}
+{"key": "keep/system#6007", "es": "Pesca con caña gastada"}
+{"key": "keep/system#6008", "es": "Pesca con caña común"}
+{"key": "keep/system#6009", "es": "Pesca con caña increíble"}
+{"key": "keep/system#6100", "es": "Total de sueldo recibido"}
+{"key": "keep/system#6101", "es": "Sueldos recibidos"}
+{"key": "keep/system#6102", "es": "Pedidos atendidos"}
 {"key": "keep/system#6103", "es": "Habitación 101"}
 {"key": "keep/system#6104", "es": "Habitación 201"}
 {"key": "keep/system#6105", "es": "Habitación 202"}
 {"key": "keep/system#6106", "es": "Habitación 301"}
 {"key": "keep/system#6107", "es": "Habitación 302"}
-{"key": "keep/system#6108", "es": "Veces que encontraste a Nanimon en el baño"}
-{"key": "keep/system#6109", "es": "Cantidad de basura dada a Garbagemon"}
-{"key": "keep/system#6200", "es": "Distancia total en la Montaña Infinita"}
-{"key": "keep/system#6201", "es": "Tiempo dentro de la Montaña Infinita"}
+{"key": "keep/system#6108", "es": "Nanimon en el baño"}
+{"key": "keep/system#6109", "es": "Basura para Garbagemon"}
+{"key": "keep/system#6200", "es": "Recorrido en la Montaña"}
+{"key": "keep/system#6201", "es": "Tiempo en la Montaña"}
 {"key": "keep/system#6202", "es": "Piso más alto alcanzado"}
 {"key": "keep/system#6203", "es": "MB obtenidos"}
 {"key": "keep/system#6204", "es": "Cantidad de intentos"}
-{"key": "keep/system#6205", "es": "Veces que te regresaron al vestíbulo"}
-{"key": "keep/system#6206", "es": "Veces que usaste el Piloto infinito"}
-{"key": "keep/system#6207", "es": "Veces que se volvió gigante"}
-{"key": "keep/system#6208", "es": "Veces que llegaste al piso 100"}
-{"key": "keep/system#6209", "es": "Menor tiempo para completar el juego"}
+{"key": "keep/system#6205", "es": "Regresos al vestíbulo"}
+{"key": "keep/system#6206", "es": "Usos del Piloto infinito"}
+{"key": "keep/system#6207", "es": "Veces en tamaño gigante"}
+{"key": "keep/system#6208", "es": "Llegadas al piso 100"}
+{"key": "keep/system#6209", "es": "Tiempo récord del juego"}
 {"key": "keep/system#6300", "es": "Combates libres ganados"}
 {"key": "keep/system#6301", "es": "Torneos ganados"}
 {"key": "keep/system#6302", "es": "Victorias en el piso 1"}
@@ -726,15 +726,15 @@
 {"key": "keep/system#6304", "es": "Victorias en el piso 20"}
 {"key": "keep/system#6305", "es": "Victorias en el piso 30"}
 {"key": "keep/system#6306", "es": "Victorias en el piso 40"}
-{"key": "keep/system#6307", "es": "Veces que derrotaste a Niko"}
+{"key": "keep/system#6307", "es": "Victorias contra Niko"}
 {"key": "keep/system#6400", "es": "Partidas locales de duelo"}
-{"key": "keep/system#6401", "es": "Partidas locales cooperativas"}
-{"key": "keep/system#6402", "es": "Transferencias de Digirrecuerdos"}
+{"key": "keep/system#6401", "es": "Cooperación local"}
+{"key": "keep/system#6402", "es": "Digirrecuerdos enviados"}
 {"key": "keep/system#6403", "es": "Transferencias de cartas"}
 {"key": "keep/system#6404", "es": "Combates por StreetPass"}
 {"key": "keep/system#6405", "es": "Conexiones a la red"}
-{"key": "keep/system#6406", "es": "Máximo de puntos de clasificación"}
-{"key": "keep/system#6407", "es": "Combates de clasificación ganados"}
+{"key": "keep/system#6406", "es": "Récord de puntos"}
+{"key": "keep/system#6407", "es": "Clasificatorios ganados"}
 {"key": "keep/system#6408", "es": "Combates con amigos"}
 {"key": "keep/system#6500", "es": "Registros de jugador"}
 {"key": "keep/system#6510", "es": "Distancia total recorrida"}
@@ -742,25 +742,25 @@
 {"key": "keep/system#6512", "es": "Veces que guardaste"}
 {"key": "keep/system#6513", "es": "Total de entrenamientos"}
 {"key": "keep/system#6514", "es": "Veces que pescaste"}
-{"key": "keep/system#6515", "es": "Veces que reencarnó tu compañero"}
-{"key": "keep/system#6516", "es": "Porcentaje de Digievoluciones completado"}
-{"key": "keep/system#6517", "es": "Porcentaje de la lista de cartas completado"}
-{"key": "keep/system#6518", "es": "Digimon con corona derrotados"}
-{"key": "keep/system#6519", "es": "Veces que completaste el juego"}
+{"key": "keep/system#6515", "es": "Reencarnaciones"}
+{"key": "keep/system#6516", "es": "Digievoluciones completas"}
+{"key": "keep/system#6517", "es": "Lista de cartas completa"}
+{"key": "keep/system#6518", "es": "Coronados vencidos"}
+{"key": "keep/system#6519", "es": "Juego completado"}
 {"key": "keep/system#7000", "es": "Digicomercio"}
-{"key": "keep/system#7001", "es": "OBJETO A CAMBIAR"}
-{"key": "keep/system#7002", "es": "INTERCAMBIANDO"}
-{"key": "keep/system#7003", "es": "Cantidad para negociar"}
-{"key": "keep/system#7010", "es": "Intercambios actuales"}
-{"key": "keep/system#7011", "es": "Máx. de intercambios"}
+{"key": "keep/system#7001", "es": "CAMBIO"}
+{"key": "keep/system#7002", "es": "EN CURSO"}
+{"key": "keep/system#7003", "es": "Cantidad"}
+{"key": "keep/system#7010", "es": "Negocios"}
+{"key": "keep/system#7011", "es": "Máximo"}
 {"key": "keep/system#7100", "es": "SALIDA"}
 {"key": "keep/system#7101", "es": "BAÑO"}
-{"key": "keep/system#7102", "es": "EXPENDEDORA"}
+{"key": "keep/system#7102", "es": "MÁQUINA"}
 {"key": "keep/system#7103", "es": "PESCA"}
-{"key": "keep/system#7104", "es": "INSTALACIÓN"}
+{"key": "keep/system#7104", "es": "LOCAL"}
 {"key": "keep/system#7105", "es": "EVENTO"}
-{"key": "keep/system#7106", "es": "ENTRENAMIENTO"}
-{"key": "keep/system#7107", "es": "ESTELA\n CONMEMORATIVA"}
+{"key": "keep/system#7106", "es": "ENTRENA"}
+{"key": "keep/system#7107", "es": "ESTELA"}
 {"key": "keep/system#7200", "es": "Espera un momento."}
 {"key": "keep/system#7209", "es": "Se registrará la comunicación “StreetPass” de Digimon World Re:Digitize Decode en tu Nintendo 3DS. Después del registro, podrás intercambiar información de jugador y datos de Digimon compañero cuando te cruces con otros usuarios que hayan registrado este software en StreetPass. Puedes registrar hasta 3 compañeros para intercambiar, y puedes compartirlos entre tus datos guardados."}
 {"key": "keep/system#7210", "es": "¿Quieres registrar la comunicación StreetPass?"}
@@ -821,7 +821,7 @@
 {"key": "keep/system#7528", "es": "Maestría infinita"}
 {"key": "keep/system#7529", "es": "Decodificación"}
 {"key": "keep/system#7530", "es": "∞ Decodificación"}
-{"key": "keep/system#7600", "es": "El mapa del mundo"}
+{"key": "keep/system#7600", "es": "Mapa del mundo"}
 {"key": "keep/system#7601", "es": "Archivo D"}
 {"key": "keep/system#7610", "es": "Muestra el mapa completo de la isla File."}
 {"key": "keep/system#7611", "es": "Consulta la información de los Digimon encontrados en cada zona."}

@@ -206,12 +206,13 @@ def translation():
 
 def build(es, dest):
     """Los dos archivos del juego con los textos partidos a su caja y las letras españolas."""
-    a = Archive(LOCAL / "romfs")
+    a = Archive(LOCAL / "jp" / "romfs")  # la entrega va sobre la versión japonesa
     es = {k: layout.fit(k, s) for k, s in es.items() if k not in NAME_LETTERS}
+    used = "".join(set("".join(es.values())))
     letters = next(s for k, s, _ in rows(a) if k == NAME_LETTERS[0])
     es[NAME_LETTERS[0]] = letters + "".join(c for c in font.SPANISH if c not in letters)
     files = apply(a, es)
-    files[font.FILE] = font.add_spanish(a.read(font.FILE), "".join(set("".join(es.values()))))
+    files[font.FILE] = font.add_spanish(a.read(font.FILE), used)
     info, data = a.build(files)
     dest = Path(dest)
     dest.mkdir(parents=True, exist_ok=True)
