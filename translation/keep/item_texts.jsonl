@@ -1,23 +1,422 @@
 {"key": "keep/item_texts#0", "es": "Nada"}
+{"key": "keep/item_texts#1", "es": "Recupera 500 PS."}
+{"key": "keep/item_texts#2", "es": "Recupera 1500 PS."}
+{"key": "keep/item_texts#3", "es": "Recupera 5000 PS."}
+{"key": "keep/item_texts#4", "es": "Recupera todos los PS."}
+{"key": "keep/item_texts#5", "es": "Recupera 500 PM."}
+{"key": "keep/item_texts#6", "es": "Recupera 1500 PM."}
+{"key": "keep/item_texts#7", "es": "Recupera 5000 PM."}
+{"key": "keep/item_texts#8", "es": "Recupera 1500 PS y PM."}
+{"key": "keep/item_texts#9", "es": "Solo se usa en combate. Cura los estados anómalos."}
+{"key": "keep/item_texts#10", "es": "Solo se usa en combate. Cura los estados anómalos y recupera 1500 PS y PM."}
+{"key": "keep/item_texts#11", "es": "Aumenta la resistencia a los estados anómalos."}
+{"key": "keep/item_texts#12", "es": "Usado antes de que la cuenta regresiva llegue a 0, reanima a tu compañero y recupera 1500 PS y PM."}
+{"key": "keep/item_texts#13", "es": "Usado antes de que la cuenta regresiva llegue a 0, reanima a tu compañero y recupera todos sus PS y PM."}
+{"key": "keep/item_texts#14", "es": "Cura heridas y, a veces, también enfermedades."}
+{"key": "keep/item_texts#15", "es": "¡Una curita increíble que siempre cura heridas y enfermedades!"}
+{"key": "keep/item_texts#16", "es": "Sube un poco el ATQ por un tiempo."}
+{"key": "keep/item_texts#17", "es": "Sube un poco la DEF por un tiempo."}
+{"key": "keep/item_texts#18", "es": "Sube un poco la VEL por un tiempo."}
+{"key": "keep/item_texts#19", "es": "Suben un poco el ATQ, la DEF y la VEL por un tiempo."}
+{"key": "keep/item_texts#20", "es": "Sube mucho el ATQ por un tiempo."}
+{"key": "keep/item_texts#21", "es": "Sube mucho la DEF por un tiempo."}
+{"key": "keep/item_texts#22", "es": "Sube mucho la VEL por un tiempo."}
+{"key": "keep/item_texts#23", "es": "Permite regresar rápido a <n3001>."}
+{"key": "keep/item_texts#24", "es": "Un chip especial que aumenta el Ataque de tu Digimon."}
+{"key": "keep/item_texts#25", "es": "Un chip especial que aumenta la Defensa de tu Digimon."}
+{"key": "keep/item_texts#26", "es": "Un chip especial que aumenta la Inteligencia de tu Digimon."}
+{"key": "keep/item_texts#27", "es": "Un chip especial que aumenta la Velocidad de tu Digimon."}
+{"key": "keep/item_texts#28", "es": "Un chip especial que aumenta los PS máximos de tu Digimon."}
+{"key": "keep/item_texts#29", "es": "Un chip especial que aumenta los PM máximos de tu Digimon."}
+{"key": "keep/item_texts#30", "es": "Un chip de aspecto maligno que aumenta mucho el Ataque y la Inteligencia de tu Digimon. Pero..."}
+{"key": "keep/item_texts#31", "es": "Un chip de aspecto maligno que aumenta mucho la Defensa y la Velocidad de tu Digimon. Pero..."}
+{"key": "keep/item_texts#32", "es": "Un chip de aspecto maligno que aumenta mucho los PS y PM máximos de tu Digimon. Pero..."}
+{"key": "keep/item_texts#33", "es": "Un baño que se puede llevar a todas partes. No es muy cómodo."}
+{"key": "keep/item_texts#34", "es": "Un manual que explica cómo entrenar con eficiencia. Hace efecto con solo tenerlo."}
+{"key": "keep/item_texts#35", "es": "Una almohada esponjosa que mejora la recuperación de tu compañero mientras duerme."}
+{"key": "keep/item_texts#36", "es": "Un amuleto con un olor que los Digimon hostiles prefieren evitar. Se anula si tienes a la vez un objeto de efecto contrario."}
+{"key": "keep/item_texts#37", "es": "Un aparato que emite una señal que atrae a los Digimon hostiles. Se anula si tienes a la vez un objeto de efecto contrario."}
+{"key": "keep/item_texts#38", "es": "Si caminas despacio, tu compañero se recupera de la fatiga."}
+{"key": "keep/item_texts#39", "es": "Se cosecha en el huerto. A muchos Digimon les encanta."}
+{"key": "keep/item_texts#40", "es": "Para cuando solo quieres comer y comer: una carne enorme que sacia ese antojo."}
+{"key": "keep/item_texts#41", "es": "Una carne de calidad que te roba el corazón con solo verla."}
+{"key": "keep/item_texts#42", "es": "Dicen que es una zanahoria, pero no se sabe de qué clase. Al comerla, mejora el entrenamiento de PM, Ataque e Inteligencia."}
+{"key": "keep/item_texts#43", "es": "Un rábano especial que se da en una isla tropical. Es muy nutritivo y mejora el entrenamiento de PS, Defensa y Velocidad."}
+{"key": "keep/item_texts#44", "es": "Una hierba que crece en el Mundo Digital. Alivia la fatiga."}
+{"key": "keep/item_texts#45", "es": "Un hongo que crece en el Mundo Digital. Llena un poco el estómago."}
+{"key": "keep/item_texts#46", "es": "Un hongo que crece con fuerza hasta bajo la nieve. Dicen que el Digimon que lo come se vuelve más disciplinado."}
+{"key": "keep/item_texts#47", "es": "Un hongo de lujo que aumenta todas las capacidades de tu Digimon."}
+{"key": "keep/item_texts#48", "es": "Una piña en forma de paraguas, repleta de componentes que mejoran todo el entrenamiento."}
+{"key": "keep/item_texts#49", "es": "Una manzana tan rica que te saca una sonrisa. Ideal para los momentos de mal humor."}
+{"key": "keep/item_texts#50", "es": "Un limón bañado en ondas electromagnéticas. Está repleto de componentes buenos para los Digimon."}
+{"key": "keep/item_texts#51", "es": "Una bellota de oro. Se puede comer o vender a buen precio en las tiendas."}
+{"key": "keep/item_texts#52", "es": "Una fresa gigante que encanta a los Digimon de peso pesado. Con una sola queda el estómago lleno."}
+{"key": "keep/item_texts#53", "es": "Una castaña muy dulce. Su dulzura, que se derrite en la boca, recupera todos los PS."}
+{"key": "keep/item_texts#54", "es": "Una planta legendaria con forma de Digimon. No grita ni nada, y recupera todos los PM."}
+{"key": "keep/item_texts#55", "es": "Un cactus comestible que quita el hambre, pero hace bajar de Peso."}
+{"key": "keep/item_texts#56", "es": "Una misteriosa naranja-plátano. Recupera bien los PS y PM."}
+{"key": "keep/item_texts#57", "es": "Dicen que comer este fruto da fuerza. Aumenta un poco el Ataque de tu Digimon."}
+{"key": "keep/item_texts#58", "es": "Dicen que comer este fruto fortalece el cuerpo. Aumenta un poco la Defensa de tu Digimon."}
+{"key": "keep/item_texts#59", "es": "Dicen que comer este fruto hace veloces los pies. Aumenta un poco la Velocidad de tu Digimon."}
+{"key": "keep/item_texts#60", "es": "Dicen que comer este fruto da sabiduría. Aumenta un poco la Inteligencia de tu Digimon."}
+{"key": "keep/item_texts#61", "es": "Dicen que comer este fruto da muchísimo vigor. Aumenta un poco los PS máximos de tu Digimon."}
+{"key": "keep/item_texts#62", "es": "Dicen que comer este fruto fortalece el espíritu. Aumenta un poco los PM máximos de tu Digimon."}
+{"key": "keep/item_texts#63", "es": "Un pececito que hay en todas partes. Llena un poco el estómago. También sirve de cebo."}
+{"key": "keep/item_texts#64", "es": "Un pez fácil de pescar. Llena el estómago. Dicen que tiene un sabor normal."}
+{"key": "keep/item_texts#65", "es": "Un pez alargado cuyas huevas, según dicen, son exquisitas. Llena el estómago y además mejora la Disciplina."}
+{"key": "keep/item_texts#66", "es": "Un pez temible que se come a otros peces. Dicen que al comerlo se saborean los peces que tenía en el estómago."}
+{"key": "keep/item_texts#67", "es": "Un pez de boca grande y bigotes imponentes. Cuando hay un terremoto, por alguna razón le echan la culpa al Digibagre."}
+{"key": "keep/item_texts#68", "es": "El dios de los peces, que dicen que solo existe en las leyendas. Según cuentan, quien lo come ni envejece ni muere."}
+{"key": "keep/item_texts#69", "es": "Un pececito que vive en cardumen. Llena un poco el estómago. También sirve de cebo."}
+{"key": "keep/item_texts#70", "es": "Un pez raro. Suele usarse de adorno, pero claro que también se puede comer. Dicen que a cierto pez le encanta..."}
+{"key": "keep/item_texts#71", "es": "Se parece al Digicarpín, pero es más grande. Llena el estómago."}
+{"key": "keep/item_texts#72", "es": "Un pez muy fuerte. Llena el estómago y, al parecer, también aumenta la fuerza de tu Digimon."}
+{"key": "keep/item_texts#73", "es": "Un pez algo raro. Llena el estómago y además pone de buen humor a tu Digimon."}
+{"key": "keep/item_texts#74", "es": "Un pez que vive en zonas frías. Es muy sabroso y pone contento al Digimon que lo come."}
+{"key": "keep/item_texts#75", "es": "Un pececito con bigotes. Dicen que es sabroso. Además, mejora mucho la Disciplina."}
+{"key": "keep/item_texts#76", "es": "Un pez largo y delgado, todo resbaloso. Dicen que los Digimon lo comen en las fiestas. Es muy rico."}
+{"key": "keep/item_texts#77", "es": "Un pez antiguo de colores vivos. Es muy rico y dicen que el Digimon que lo come se hace fuerte."}
+{"key": "keep/item_texts#78", "es": "Uno de los peces más grandes de la isla File."}
+{"key": "keep/item_texts#79", "es": "Una carne con un aspecto tan malo que parece que enfermará a tu Digimon si la come."}
+{"key": "keep/item_texts#80", "es": "Un hongo peligroso. Nadie sabe qué puede pasar."}
+{"key": "keep/item_texts#81", "es": "Un melón legendario: no está caducado, sino encadenado. Dicen que quien lo come vive muchos años."}
 {"key": "keep/item_texts#82", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#83", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#84", "es": "La estrella de mar que busca MarineAngemon, a quien le encanta lo lindo. ¿Linda...?"}
+{"key": "keep/item_texts#85", "es": "La estrella de mar que busca MarineAngemon, a quien le encanta lo lindo. ¿Linda...?"}
+{"key": "keep/item_texts#86", "es": "La estrella de mar que busca MarineAngemon, a quien le encanta lo lindo. ¿Linda...?"}
+{"key": "keep/item_texts#87", "es": "La estrella de mar que busca MarineAngemon, a quien le encanta lo lindo. ¿Linda...?"}
+{"key": "keep/item_texts#88", "es": "La estrella de mar que busca MarineAngemon, a quien le encanta lo lindo. ¿Linda...?"}
+{"key": "keep/item_texts#89", "es": "La estrella de mar que busca MarineAngemon, a quien le encanta lo lindo. ¿Linda...?"}
+{"key": "keep/item_texts#90", "es": "Un gran mineral metálico que da gusto tallar."}
+{"key": "keep/item_texts#91", "es": "Un guijarro común y corriente, sin nada especial."}
+{"key": "keep/item_texts#92", "es": "Un Digihongo verde. Dicen que es más rico que el Digihongo, pero tan poco que a muchos Digimon les da igual."}
+{"key": "keep/item_texts#93", "es": "Una porquería tan sucia que ni se puede describir con palabras."}
+{"key": "keep/item_texts#94", "es": "Recupera PS poco a poco durante 30 segundos."}
 {"key": "keep/item_texts#95", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#96", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#97", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#98", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#99", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#100", "es": "Obliga a un Digimon Novato a digievolucionar a Greymon."}
+{"key": "keep/item_texts#101", "es": "Obliga a un Digimon Novato a digievolucionar a Meramon."}
+{"key": "keep/item_texts#102", "es": "Obliga a un Digimon Novato a digievolucionar a Birdramon."}
+{"key": "keep/item_texts#103", "es": "Obliga a un Digimon Novato a digievolucionar a Devimon."}
+{"key": "keep/item_texts#104", "es": "Obliga a un Digimon Novato a digievolucionar a Leomon."}
+{"key": "keep/item_texts#105", "es": "Obliga a un Digimon Novato a digievolucionar a Angemon."}
+{"key": "keep/item_texts#106", "es": "Obliga a un Digimon Novato a digievolucionar a Airdramon."}
+{"key": "keep/item_texts#107", "es": "Obliga a un Digimon Novato a digievolucionar a Kabuterimon."}
+{"key": "keep/item_texts#108", "es": "Obliga a un Digimon Novato a digievolucionar a Seadramon."}
+{"key": "keep/item_texts#109", "es": "Obliga a un Digimon Novato a digievolucionar a Garurumon."}
+{"key": "keep/item_texts#110", "es": "Obliga a un Digimon Novato a digievolucionar a GeoGreymon."}
+{"key": "keep/item_texts#111", "es": "Obliga a un Digimon Novato a digievolucionar a Sunflowmon."}
+{"key": "keep/item_texts#112", "es": "Obliga a un Digimon Novato a digievolucionar a Gaogamon."}
+{"key": "keep/item_texts#113", "es": "Obliga a un Digimon Novato a digievolucionar a Growlmon."}
+{"key": "keep/item_texts#114", "es": "Obliga a un Digimon Novato a digievolucionar a Gatomon."}
+{"key": "keep/item_texts#115", "es": "Obliga a un Digimon Novato a digievolucionar a Guardromon."}
+{"key": "keep/item_texts#116", "es": "Obliga a un Digimon Novato a digievolucionar a Ikkakumon."}
+{"key": "keep/item_texts#117", "es": "Obliga a un Digimon Campeón a digievolucionar a MetalGreymon."}
+{"key": "keep/item_texts#118", "es": "Obliga a un Digimon Campeón a digievolucionar a Andromon."}
+{"key": "keep/item_texts#119", "es": "Obliga a un Digimon Campeón a digievolucionar a Megadramon."}
+{"key": "keep/item_texts#120", "es": "Parece un simple peluche, pero si cierto Digimon le hace un hechizo, recupera su verdadero poder y permite que todo Digimon Campeón digievolucione a un Digimon adorable."}
+{"key": "keep/item_texts#121", "es": "Obliga a un Digimon Campeón a digievolucionar a Etemon."}
+{"key": "keep/item_texts#122", "es": "Obliga a un Digimon Definitivo a digievolucionar a Phoenixmon."}
+{"key": "keep/item_texts#123", "es": "Obliga a un Digimon Definitivo a digievolucionar a HerculesKabuterimon."}
+{"key": "keep/item_texts#124", "es": "Obliga a un Digimon Campeón a digievolucionar a MegaSeadramon."}
+{"key": "keep/item_texts#125", "es": "Obliga a un Digimon Definitivo a digievolucionar a MetalEtemon."}
+{"key": "keep/item_texts#126", "es": "Estas alas no son de ángel ni de demonio. Dicen que, si un gran entrenador que no teme ni el poder de un Señor Demonio se las da a cierto Digimon Novato, descenderá el supremo Digimon de tipo Señor Demonio, que reúne los poderes de la Luz y la Oscuridad."}
+{"key": "keep/item_texts#127", "es": "Obliga a un Digimon Campeón a digievolucionar a RizeGreymon."}
+{"key": "keep/item_texts#128", "es": "Obliga a un Digimon Campeón a digievolucionar a Lilamon."}
+{"key": "keep/item_texts#129", "es": "Obliga a un Digimon Campeón a digievolucionar a MachGaogamon."}
+{"key": "keep/item_texts#130", "es": "Obliga a un Digimon Campeón a digievolucionar a Myotismon."}
+{"key": "keep/item_texts#131", "es": "Obliga a un Digimon Campeón a digievolucionar a MagnaAngemon."}
+{"key": "keep/item_texts#132", "es": "Obliga a un Digimon Campeón a digievolucionar a LadyDevimon."}
+{"key": "keep/item_texts#133", "es": "Obliga a un Digimon Campeón a digievolucionar a WarGrowlmon."}
+{"key": "keep/item_texts#134", "es": "Obliga a un Digimon Campeón a digievolucionar a WereGarurumon."}
+{"key": "keep/item_texts#135", "es": "Obliga a un Digimon Campeón a digievolucionar a Angewomon."}
+{"key": "keep/item_texts#136", "es": "Obliga a un Digimon Campeón a digievolucionar a BlueMeramon."}
+{"key": "keep/item_texts#137", "es": "Obliga a un Digimon Campeón a digievolucionar a MegaKabuterimon."}
+{"key": "keep/item_texts#138", "es": "Estas alas encierran el poder de cierto Digimon ave. Dicen que, cuando se reconozca tu amor por tu Digimon, harán que cualquier Digimon Campeón digievolucione a uno que surca el cielo."}
+{"key": "keep/item_texts#139", "es": "Obliga a un Digimon Campeón a digievolucionar a Zudomon."}
+{"key": "keep/item_texts#140", "es": "Obliga a un Digimon Definitivo a digievolucionar a MarineAngemon."}
+{"key": "keep/item_texts#141", "es": "Esta prueba del valor encierra el poder de cierto Digimon guerrero dragón. Dicen que, cuando se reconozca tu valor, hará que un Digimon Definitivo digievolucione a un héroe."}
+{"key": "keep/item_texts#142", "es": "Una horquilla que tenía cierta Digimon de tipo Señor Demonio. Dicen que solo da el poder de digievolucionar a quien domine su seducción."}
+{"key": "keep/item_texts#143", "es": "Dos pistolas gemelas que tenía cierto Digimon de tipo Señor Demonio solitario. Dicen que solo dan el poder de digievolucionar a quien domine la fuerza de ese demonio."}
+{"key": "keep/item_texts#144", "es": "Obliga a un Digimon Definitivo a digievolucionar a Chaosmon."}
+{"key": "keep/item_texts#145", "es": "Obliga a un Digimon Definitivo a digievolucionar a Darkdramon."}
+{"key": "keep/item_texts#146", "es": "Obliga a un Digimon Definitivo a digievolucionar a BanchoLeomon."}
+{"key": "keep/item_texts#147", "es": "Obliga a un Digimon Definitivo a digievolucionar a Rosemon."}
+{"key": "keep/item_texts#148", "es": "Obliga a un Digimon Definitivo a digievolucionar a Omegamon."}
+{"key": "keep/item_texts#149", "es": "Obliga a un Digimon Definitivo a digievolucionar a ShineGreymon."}
+{"key": "keep/item_texts#150", "es": "Obliga a un Digimon Definitivo a digievolucionar a MirageGaogamon."}
+{"key": "keep/item_texts#151", "es": "Datos de anticuerpo misteriosos que solo puede usar cierto Digimon. Despiertan su instinto y, con la Digievolución X, le dan un poder muy superior al de antes."}
+{"key": "keep/item_texts#152", "es": "Una lanza sagrada con el poder de cierto Digimon caballero. Dicen que solo a quien controle su fuerza arrolladora le da el poder de digievolucionar a un Digimon caballero sagrado de nivel Mega."}
+{"key": "keep/item_texts#153", "es": "Un mineral con el poder de cierto Digimon bestia. Dicen que, cuando se reconozca tu amistad con tu Digimon, dará el poder de digievolucionar a un Digimon bestia de nivel Mega, todo de metal."}
+{"key": "keep/item_texts#154", "es": "Obliga a un Digimon Definitivo a digievolucionar a ZeedGarurumon."}
+{"key": "keep/item_texts#155", "es": "Obliga a un Digimon Definitivo a digievolucionar a VictoryGreymon."}
+{"key": "keep/item_texts#156", "es": "Una lanza gigante con el poder de un legendario Digimon emperador dragón. Con ella, cualquier Digimon Mega puede digievolucionar aún más."}
+{"key": "keep/item_texts#157", "es": "Obliga a un Digimon Definitivo a digievolucionar a Seraphimon."}
+{"key": "keep/item_texts#158", "es": "Obliga a un Digimon Definitivo a digievolucionar a Vikemon."}
+{"key": "keep/item_texts#159", "es": "Un misterioso diginúcleo sin datos. Si de algún modo se le pudieran meter los datos de un Digimon..."}
+{"key": "keep/item_texts#160", "es": "Agua purificada con datos digitales de la isla File. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#161", "es": "Solo se usa en combate. Aumenta por un tiempo la resistencia al retroceso al recibir ataques."}
+{"key": "keep/item_texts#162", "es": "Solo se usa en combate. Una versión mejorada del disco RE."}
+{"key": "keep/item_texts#163", "es": "Solo se usa en combate. Aumenta por un tiempo el poder del movimiento especial."}
+{"key": "keep/item_texts#164", "es": "Solo se usa en combate. Impide por un tiempo que tu compañero desobedezca órdenes, pero también reduce el poder de su movimiento especial."}
+{"key": "keep/item_texts#165", "es": "Solo se usa en combate. Sube el ATQ por un tiempo, pero baja la DEF."}
+{"key": "keep/item_texts#166", "es": "Solo se usa en combate. Sube la VEL por un tiempo, pero baja la DEF."}
+{"key": "keep/item_texts#167", "es": "Un señuelo de pesca con forma de carne. No se puede comer."}
+{"key": "keep/item_texts#168", "es": "Un señuelo de pesca con forma de carne gigante. No se puede comer."}
+{"key": "keep/item_texts#169", "es": "Un señuelo de pesca con forma de carne suprema. No se puede comer."}
 {"key": "keep/item_texts#170", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#171", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#172", "es": "Un refresco con gas de las máquinas expendedoras de la Llanura del Ferrocarril. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#173", "es": "Un té negro de aroma suave de las máquinas expendedoras del Bosque de las Señales. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#174", "es": "Según dicen, este té lo preparó un maestro del té del Mundo Digital. Se vende en las máquinas de la Capital Sumergida. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#175", "es": "Un café de las máquinas expendedoras del Pantano de Huesos Antiguos. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#176", "es": "Un té de las máquinas expendedoras del Laberinto de Alcantarillas. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#177", "es": "Un té de las máquinas expendedoras de la Cueva Fluorescente. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#178", "es": "Una bebida sospechosa de las máquinas expendedoras del Cañón Nocturno. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#179", "es": "Un refresco con gas de las máquinas expendedoras del Páramo de Grava. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#180", "es": "Un té de las máquinas expendedoras del Acantilado Nevado. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#181", "es": "Un jugo frío de las máquinas expendedoras del Volcán Bonkeno. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#182", "es": "Un refresco con gas de las máquinas expendedoras del Castillo Binario. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#183", "es": "Una bebida misteriosa de las máquinas expendedoras de la Montaña Infinita. Alivia la fatiga y recupera 500 PM."}
+{"key": "keep/item_texts#184", "es": "Un molusco de nada menos que diez brazos. Actúa de noche y, al parecer, se esconde de día. También sirve de cebo."}
+{"key": "keep/item_texts#185", "es": "Dicen que, por su tamaño, cuesta mucho pescarlo. ¡Atrapar uno es señal de maestría en la pesca!"}
+{"key": "keep/item_texts#186", "es": "El rey del invierno presume de caparazón duro y dos pinzas. En el Mundo Digital es popular en los guisos. Comerlo quizá suba la Defensa."}
+{"key": "keep/item_texts#187", "es": "El amo del mar: gigantesco, pesadísimo y glotón. Comerlo hace subir muchísimo el Peso."}
+{"key": "keep/item_texts#188", "es": "El rey de los pececitos que hay en todas partes. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#189", "es": "El rey de los peces fáciles de pescar. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#190", "es": "El rey de los peces alargados. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#191", "es": "El rey de los temibles peces que se comen a otros. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#192", "es": "El rey de los peces de boca grande y bigotes imponentes. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#193", "es": "El dios supremo de los peces, que dicen que solo existe en las leyendas. Comerlo tiene un efecto legendario."}
+{"key": "keep/item_texts#194", "es": "El príncipe de los pececitos que viven en cardumen. Comerlo tiene un efecto digno de un príncipe."}
+{"key": "keep/item_texts#195", "es": "El rey de los peces raros. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#196", "es": "El rey de los peces parecidos al Digicarpín, pero más grandes. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#197", "es": "El rey de los peces muy fuertes. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#198", "es": "El rey de los peces algo raros. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#199", "es": "El rey de los peces que viven en zonas frías. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#200", "es": "El rey de los pececitos con bigotes. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#201", "es": "El rey de los peces largos y resbalosos. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#202", "es": "El rey de los peces antiguos de colores vivos. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#203", "es": "El rey de los peces más grandes de la isla File. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#204", "es": "El rey de los moluscos de diez brazos. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#205", "es": "El rey de los peces que, por su tamaño, cuesta pescar. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#206", "es": "El rey del invierno, de caparazón duro y dos pinzas, en tamaño rey. Comerlo tiene un efecto digno de un rey."}
+{"key": "keep/item_texts#207", "es": "El legendario gran dios de los amos del mar: gigantesco, pesadísimo y glotón. Comerlo tiene un efecto digno de un gran dios."}
 {"key": "keep/item_texts#208", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#209", "es": "Obliga a un Digimon Novato a digievolucionar a Togemon."}
+{"key": "keep/item_texts#210", "es": "Obliga a un Digimon Campeón a digievolucionar a Lillymon."}
+{"key": "keep/item_texts#211", "es": "Obliga a un Digimon Novato a digievolucionar a Tyrannomon."}
+{"key": "keep/item_texts#212", "es": "Obliga a un Digimon Campeón a digievolucionar a MetalTyrannomon."}
+{"key": "keep/item_texts#213", "es": "Obliga a un Digimon Definitivo a digievolucionar a RustTyrannomon."}
 {"key": "keep/item_texts#214", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#215", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#216", "es": "Datos de anticuerpo misteriosos que solo puede usar cierto Digimon. Despiertan su instinto y, con la Digievolución X, le dan un poder muy superior al de antes."}
+{"key": "keep/item_texts#217", "es": "Datos de anticuerpo misteriosos que solo puede usar cierto Digimon. Despiertan su instinto y, con la Digievolución X, le dan un poder muy superior al de antes."}
+{"key": "keep/item_texts#218", "es": "Datos de anticuerpo misteriosos que solo puede usar cierto Digimon. Despiertan su instinto y, con la Digievolución X, le dan un poder muy superior al de antes."}
+{"key": "keep/item_texts#219", "es": "Carne bien dorada y jugosa. Tiene el punto de cocción de un maestro."}
 {"key": "keep/item_texts#220", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#221", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#222", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#223", "es": "Obliga a un Digimon Novato a digievolucionar a ExVeemon."}
+{"key": "keep/item_texts#224", "es": "Solo quien tenga el poder de la armadura dorada del milagro puede lograr la Digievolución a Magnamon. Dicen que cierto entrenador legendario tiene ese poder..."}
+{"key": "keep/item_texts#225", "es": "Una bola de nieve apretada. Como no es una nieve cualquiera, solo se consigue en cierto lugar."}
+{"key": "keep/item_texts#226", "es": "Datos Basura que dejaron a tu cargo los residentes de la Mansión DoReMiFa. ¡Llévaselos a Garbagemon!"}
+{"key": "keep/item_texts#227", "es": "Recupera 1500 PS."}
+{"key": "keep/item_texts#228", "es": "Recupera 3000 PS."}
+{"key": "keep/item_texts#229", "es": "Recupera 9000 PS."}
+{"key": "keep/item_texts#230", "es": "Recupera todos los PS."}
+{"key": "keep/item_texts#231", "es": "Recupera 1500 PM."}
+{"key": "keep/item_texts#232", "es": "Recupera 3000 PM."}
+{"key": "keep/item_texts#233", "es": "Recupera 9000 PM."}
+{"key": "keep/item_texts#234", "es": "Recupera 3000 PS y PM."}
+{"key": "keep/item_texts#235", "es": "Solo se usa en combate. Cura los estados anómalos."}
+{"key": "keep/item_texts#236", "es": "Recupera PS poco a poco durante 30 segundos."}
+{"key": "keep/item_texts#237", "es": "Solo se usa en combate. Cura los estados anómalos y recupera 3000 PS y PM."}
+{"key": "keep/item_texts#238", "es": "Aumenta la resistencia a los estados anómalos."}
+{"key": "keep/item_texts#239", "es": "Usado antes de que la cuenta regresiva llegue a 0, reanima a tu compañero y recupera 3000 PS y PM."}
+{"key": "keep/item_texts#240", "es": "Usado antes de que la cuenta regresiva llegue a 0, reanima a tu compañero y recupera todos sus PS y PM."}
+{"key": "keep/item_texts#241", "es": "Cura heridas y, a veces, también enfermedades."}
+{"key": "keep/item_texts#242", "es": "¡Una venda increíble que siempre cura heridas y enfermedades!"}
+{"key": "keep/item_texts#243", "es": "En combate, sube un poco el ATQ."}
+{"key": "keep/item_texts#244", "es": "En combate, sube un poco la DEF."}
+{"key": "keep/item_texts#245", "es": "En combate, sube un poco la VEL."}
+{"key": "keep/item_texts#246", "es": "En combate, suben un poco el ATQ, la DEF y la VEL."}
+{"key": "keep/item_texts#247", "es": "En combate, sube mucho el ATQ."}
+{"key": "keep/item_texts#248", "es": "En combate, sube mucho la DEF."}
+{"key": "keep/item_texts#249", "es": "En combate, sube mucho la VEL."}
+{"key": "keep/item_texts#250", "es": "Un baño que se puede llevar a todas partes. No es muy cómodo."}
+{"key": "keep/item_texts#251", "es": "Permite regresar rápido al vestíbulo."}
+{"key": "keep/item_texts#252", "es": "Dásela a tu compañero para alargar 3 horas su límite de actividad en la Montaña Infinita."}
+{"key": "keep/item_texts#253", "es": "Dásela a tu compañero para alargar 6 horas su límite de actividad en la Montaña Infinita."}
+{"key": "keep/item_texts#254", "es": "Dásela a tu compañero para alargar 12 horas su límite de actividad en la Montaña Infinita."}
+{"key": "keep/item_texts#255", "es": "Dásela a tu compañero para alargar 24 horas su límite de actividad en la Montaña Infinita."}
+{"key": "keep/item_texts#256", "es": "Carne de la Montaña Infinita. Tiene un poco más de calorías que la carne normal."}
+{"key": "keep/item_texts#257", "es": "Carne muy calórica de la Montaña Infinita. Llena un poco más que la megacarne."}
+{"key": "keep/item_texts#258", "es": "La mejor carne de la Montaña Infinita. Dicen que sus calorías superan lo giga: ¡son de nivel tera!"}
+{"key": "keep/item_texts#259", "es": "Un hongo que crece en la Montaña Infinita. Llena un poco el estómago y alivia la fatiga."}
+{"key": "keep/item_texts#260", "es": "Solo se usa en combate. Una versión mejorada del disquete RE."}
+{"key": "keep/item_texts#261", "es": "Solo se usa en combate. Aumenta por un tiempo el poder del movimiento especial, pero solo sirve una vez por combate."}
+{"key": "keep/item_texts#262", "es": "Solo se usa en combate. Impide por un tiempo que tu compañero desobedezca órdenes, pero también reduce el poder de su movimiento especial."}
+{"key": "keep/item_texts#263", "es": "Sube el ATQ por un tiempo, pero baja la DEF."}
+{"key": "keep/item_texts#264", "es": "Sube la VEL por un tiempo, pero baja la DEF."}
+{"key": "keep/item_texts#265", "es": "Aumenta por un tiempo la resistencia al retroceso al recibir ataques."}
+{"key": "keep/item_texts#266", "es": "Una hierba que crece en la Montaña Infinita. Alivia toda la fatiga."}
 {"key": "keep/item_texts#267", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#268", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#269", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#270", "es": "Objeto sin usar"}
 {"key": "keep/item_texts#271", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#272", "es": "Un fragmento en el que se siente un poder oculto. Dicen que, si se lo das a Agumon X, puede convertirlo en un objeto especial..."}
+{"key": "keep/item_texts#273", "es": "Un fragmento en el que se siente un poder oculto. Dicen que, si se lo das a Agumon X, puede convertirlo en un objeto especial..."}
+{"key": "keep/item_texts#274", "es": "Un fragmento en el que se siente un poder oculto. Dicen que, si se lo das a Agumon X, puede convertirlo en un objeto especial..."}
+{"key": "keep/item_texts#275", "es": "Un fragmento en el que se siente un poder oculto. Dicen que, si se lo das a Agumon X, puede convertirlo en un objeto especial..."}
 {"key": "keep/item_texts#276", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#277", "es": "Al comerla, recupera 500 PS y PM. También sirve de cebo."}
+{"key": "keep/item_texts#278", "es": "Al comerlo, suben 100 los PM máximos y recupera 1000 PS y PM. También sirve de cebo."}
+{"key": "keep/item_texts#279", "es": "Al comerla, suben 150 los PM máximos y recupera 1500 PS y PM."}
+{"key": "keep/item_texts#280", "es": "Al comerlo, sube 50 la Defensa y recupera 3000 PS y PM."}
+{"key": "keep/item_texts#281", "es": "Al comerla, alarga 6 horas el tiempo de actividad y recupera todos los PS y PM."}
+{"key": "keep/item_texts#282", "es": "Al comerlo, recupera 750 PS y PM. También sirve de cebo."}
+{"key": "keep/item_texts#283", "es": "Al comerlo, sube 25 la Inteligencia y recupera 2500 PS y PM."}
+{"key": "keep/item_texts#284", "es": "Al comerla, sube 10 la Defensa y recupera 2000 PS y PM."}
+{"key": "keep/item_texts#285", "es": "Al comerla, sube 15 el Ataque y recupera 3000 PS y PM."}
+{"key": "keep/item_texts#286", "es": "Al comerlo, sube 25 la Inteligencia y recupera 2500 PS y PM."}
+{"key": "keep/item_texts#287", "es": "Al comerlo, suben 100 los PS máximos y recupera 3000 PS y PM."}
+{"key": "keep/item_texts#288", "es": "Al comerla, sube 25 la Velocidad y recupera 2000 PS y PM."}
+{"key": "keep/item_texts#289", "es": "Al comerla, sube 50 la Velocidad y recupera 4000 PS y PM."}
+{"key": "keep/item_texts#290", "es": "Al comerla, sube 25 el Ataque y recupera 5000 PS y PM."}
+{"key": "keep/item_texts#291", "es": "Al comerlo, suben 250 los PS máximos y recupera 5000 PS y PM."}
+{"key": "keep/item_texts#292", "es": "Al comerlo, suben 100 los PM máximos y recupera 1000 PS y PM. También sirve de cebo."}
+{"key": "keep/item_texts#293", "es": "Al comerlo, sube 50 el Ataque y recupera 8000 PS y PM."}
+{"key": "keep/item_texts#294", "es": "Al comerlo, sube 10 la Defensa y recupera 1500 PS y PM."}
+{"key": "keep/item_texts#295", "es": "Al comerla, suben 1000 los PS máximos y recupera todos los PS y PM. El Peso también sube bastante."}
+{"key": "keep/item_texts#296", "es": "Al comerlo, sube 50 la Inteligencia y recupera 2000 PS y PM."}
+{"key": "keep/item_texts#297", "es": "Al comerlo, suben 400 los PM máximos y recupera 4000 PS y PM."}
+{"key": "keep/item_texts#298", "es": "Al comerlo, suben 600 los PM máximos y recupera 6000 PS y PM."}
+{"key": "keep/item_texts#299", "es": "Al comerlo, sube 200 la Defensa y recupera 12000 PS y PM."}
+{"key": "keep/item_texts#300", "es": "Al comerlo, alarga 24 horas el tiempo de actividad y recupera todos los PS y PM."}
+{"key": "keep/item_texts#301", "es": "Al comerlo, sube 50 la Velocidad y recupera 3000 PS y PM."}
+{"key": "keep/item_texts#302", "es": "Al comerlo, sube 100 la Inteligencia y recupera 10000 PS y PM."}
+{"key": "keep/item_texts#303", "es": "Al comerlo, sube 40 la Defensa y recupera 8000 PS y PM."}
+{"key": "keep/item_texts#304", "es": "Al comerlo, sube 60 el Ataque y recupera 12000 PS y PM."}
+{"key": "keep/item_texts#305", "es": "Al comerlo, sube 100 la Inteligencia y recupera 10000 PS y PM."}
+{"key": "keep/item_texts#306", "es": "Al comerlo, suben 400 los PS máximos y recupera 12000 PS y PM."}
+{"key": "keep/item_texts#307", "es": "Al comerlo, sube 100 la Velocidad y recupera 8000 PS y PM."}
+{"key": "keep/item_texts#308", "es": "Al comerlo, sube 200 la Velocidad y recupera 12000 PS y PM."}
+{"key": "keep/item_texts#309", "es": "Al comerlo, sube 100 el Ataque y recupera 20000 PS y PM."}
+{"key": "keep/item_texts#310", "es": "Al comerlo, suben 1000 los PS máximos y recupera 20000 PS y PM."}
+{"key": "keep/item_texts#311", "es": "Al comerlo, suben 400 los PM máximos y recupera 4000 PS y PM."}
+{"key": "keep/item_texts#312", "es": "Al comerlo, sube 200 el Ataque y recupera 32000 PS y PM."}
+{"key": "keep/item_texts#313", "es": "Al comerlo, sube 40 la Defensa y recupera 6000 PS y PM."}
+{"key": "keep/item_texts#314", "es": "Al comerlo, suben 4000 los PS máximos y recupera todos los PS y PM. El Peso también sube bastante."}
+{"key": "keep/item_texts#315", "es": "Obliga a un Digimon Novato a digievolucionar a Ogremon."}
+{"key": "keep/item_texts#316", "es": "Obliga a un Digimon Novato a digievolucionar a Kyubimon."}
+{"key": "keep/item_texts#317", "es": "Obliga a un Digimon Novato a digievolucionar a Veedramon."}
+{"key": "keep/item_texts#318", "es": "Obliga a un Digimon Novato a digievolucionar a Stingmon."}
+{"key": "keep/item_texts#319", "es": "Obliga a un Digimon Novato a digievolucionar a Dorugamon."}
+{"key": "keep/item_texts#320", "es": "Obliga a un Digimon Novato a digievolucionar a Kuwagamon."}
+{"key": "keep/item_texts#321", "es": "Obliga a un Digimon Novato a digievolucionar a Vegiemon."}
+{"key": "keep/item_texts#322", "es": "Obliga a un Digimon Novato a digievolucionar a Woodmon."}
+{"key": "keep/item_texts#323", "es": "Obliga a un Digimon Novato a digievolucionar a Centarumon."}
+{"key": "keep/item_texts#324", "es": "Obliga a un Digimon Novato a digievolucionar a Bakemon."}
+{"key": "keep/item_texts#325", "es": "Obliga a un Digimon Campeón a digievolucionar a Mamemon."}
+{"key": "keep/item_texts#326", "es": "Obliga a un Digimon Campeón a digievolucionar a MetalMamemon."}
+{"key": "keep/item_texts#327", "es": "Obliga a un Digimon Campeón a digievolucionar a Taomon."}
+{"key": "keep/item_texts#328", "es": "Obliga a un Digimon Campeón a digievolucionar a Paildramon."}
+{"key": "keep/item_texts#329", "es": "Obliga a un Digimon Campeón a digievolucionar a AeroVeedramon."}
+{"key": "keep/item_texts#330", "es": "Obliga a un Digimon Campeón a digievolucionar a DoruGreymon."}
+{"key": "keep/item_texts#331", "es": "Obliga a un Digimon Campeón a digievolucionar a Okuwamon."}
+{"key": "keep/item_texts#332", "es": "Obliga a un Digimon Campeón a digievolucionar a SkullGreymon."}
+{"key": "keep/item_texts#333", "es": "Obliga a un Digimon Campeón a digievolucionar a Cherrymon."}
+{"key": "keep/item_texts#334", "es": "Obliga a un Digimon Campeón a digievolucionar a Gigadramon."}
+{"key": "keep/item_texts#335", "es": "Obliga a un Digimon Campeón a digievolucionar a Piximon."}
+{"key": "keep/item_texts#336", "es": "Obliga a un Digimon Campeón a digievolucionar a Vademon."}
+{"key": "keep/item_texts#337", "es": "Obliga a un Digimon Campeón a digievolucionar a Digitamamon."}
+{"key": "keep/item_texts#338", "es": "Obliga a un Digimon Campeón a digievolucionar a SkullMeramon."}
+{"key": "keep/item_texts#339", "es": "Obliga a un Digimon Campeón a digievolucionar a GrapLeomon."}
+{"key": "keep/item_texts#340", "es": "Obliga a un Digimon Campeón a digievolucionar a IceLeomon."}
+{"key": "keep/item_texts#341", "es": "Obliga a un Digimon Campeón a digievolucionar a WaruMonzaemon."}
+{"key": "keep/item_texts#342", "es": "Obliga a un Digimon Definitivo a digievolucionar a PrinceMamemon."}
+{"key": "keep/item_texts#343", "es": "Obliga a un Digimon Definitivo a digievolucionar a Sakuyamon."}
+{"key": "keep/item_texts#344", "es": "Obliga a un Digimon Definitivo a digievolucionar a Imperialdramon FM."}
+{"key": "keep/item_texts#345", "es": "La espada sagrada heredada de Omegamon, la Espada Omega. Solo existe un Digimon en este mundo capaz de manejarla, y hasta su existencia es una leyenda."}
+{"key": "keep/item_texts#346", "es": "Un antiguo círculo mágico que posee el poder del origen y solo existe en la tradición. Para liberar ese poder, hay que poner fin al triste combate."}
+{"key": "keep/item_texts#347", "es": "Obliga a un Digimon Definitivo a digievolucionar a UlforceVeedramon."}
+{"key": "keep/item_texts#348", "es": "Obliga a un Digimon Definitivo a digievolucionar a GranKuwagamon."}
+{"key": "keep/item_texts#349", "es": "Un mineral misterioso con un poder infinito. Para absorberlo, hay que vencer a cierto Digimon que posee energía infinita."}
+{"key": "keep/item_texts#350", "es": "Obliga a un Digimon Definitivo a digievolucionar a MetalSeadramon."}
+{"key": "keep/item_texts#351", "es": "Obliga a un Digimon Definitivo a digievolucionar a Piedmon."}
+{"key": "keep/item_texts#352", "es": "Obliga a un Digimon Definitivo a digievolucionar a Puppetmon."}
+{"key": "keep/item_texts#353", "es": "Obliga a un Digimon Definitivo a digievolucionar a Hi-Andromon."}
+{"key": "keep/item_texts#354", "es": "Una vieja barba maldita que encierra el poder mágico de la codicia. Dicen que solo puede usarla quien haya aplastado por completo al Señor Demonio de la codicia."}
+{"key": "keep/item_texts#355", "es": "Obliga a un Digimon Definitivo a digievolucionar a Ophanimon."}
+{"key": "keep/item_texts#356", "es": "Obliga a un Digimon Definitivo a digievolucionar a Boltmon."}
+{"key": "keep/item_texts#357", "es": "Obliga a un Digimon Definitivo a digievolucionar a SaberLeomon."}
+{"key": "keep/item_texts#358", "es": "Obliga a un Digimon Definitivo a digievolucionar a PlatinumNumemon."}
+{"key": "keep/item_texts#359", "es": "Un mineral carmesí como la sangre que hace que Machinedramon digievolucione a una forma aún más feroz y destructiva."}
+{"key": "keep/item_texts#360", "es": "Datos de anticuerpo misteriosos que solo puede usar cierto Digimon. Despiertan el instinto de tu compañero y, con la Digievolución X, le dan un poder muy superior al de antes."}
+{"key": "keep/item_texts#361", "es": "Datos de anticuerpo misteriosos que solo puede usar cierto Digimon. Despiertan el instinto de tu compañero y, con la Digievolución X, le dan un poder muy superior al de antes."}
+{"key": "keep/item_texts#362", "es": "Datos de anticuerpo misteriosos que solo puede usar cierto Digimon. Despiertan el instinto de tu compañero y, con la Digievolución X, le dan un poder muy superior al de antes."}
 {"key": "keep/item_texts#363", "es": "Objeto sin usar"}
+{"key": "keep/item_texts#364", "es": "Un aparato que despliega un campo sencillo contra la erosión del Programa X. Hace efecto con solo tenerlo."}
+{"key": "keep/item_texts#365", "es": "Obliga a un Digimon a digievolucionar a Sukamon, aunque no quiera."}
+{"key": "keep/item_texts#366", "es": "Obliga a un Digimon Definitivo a digievolucionar a Titamon."}
+{"key": "keep/item_texts#367", "es": "Leña muy inflamable. Es muy apreciada, por ejemplo, para preparar medicinas al fuego."}
+{"key": "keep/item_texts#368", "es": "Un chip especial con el poder del Emblema del Valor. Aumenta mucho los PS y el Ataque."}
+{"key": "keep/item_texts#369", "es": "Un chip especial con el poder del Emblema de la Amistad. Aumenta mucho la Defensa y la Velocidad."}
+{"key": "keep/item_texts#370", "es": "Un chip especial con el poder del Emblema del Amor. Aumenta mucho la Defensa y la Velocidad."}
+{"key": "keep/item_texts#371", "es": "Un chip especial con el poder del Emblema del Conocimiento. Aumenta mucho los PM y la Inteligencia."}
+{"key": "keep/item_texts#372", "es": "Un chip especial con el poder del Emblema de la Sinceridad. Aumenta mucho los PM y la Defensa."}
+{"key": "keep/item_texts#373", "es": "Un chip especial con el poder del Emblema de la Confiabilidad. Aumenta mucho los PS y la Inteligencia."}
+{"key": "keep/item_texts#374", "es": "Un chip especial con el poder del Emblema de la Esperanza. Aumenta mucho la Velocidad y la Inteligencia."}
+{"key": "keep/item_texts#375", "es": "Un chip especial con el poder del Emblema de la Luz. Aumenta mucho los PS y PM."}
+{"key": "keep/item_texts#376", "es": "Un chip especial con una V dibujada. Aumenta mucho el Ataque y la Defensa."}
+{"key": "keep/item_texts#377", "es": "Un chip especial con el poder de los entrenadores de Digimon. Aumenta mucho los PS y el Ataque."}
+{"key": "keep/item_texts#378", "es": "Un chip especial con el poder del Digi-Soul. Aumenta mucho el Ataque y la Velocidad."}
+{"key": "keep/item_texts#379", "es": "Un libro secreto que, con solo tenerlo, permite el mejor entrenamiento. Parece que su autor se llama “Manuel Práctico”."}
+{"key": "keep/item_texts#380", "es": "Un fragmento en el que se siente un poder oculto. Dicen que, si se lo das a Agumon X, puede convertirlo en un objeto especial..."}
+{"key": "keep/item_texts#381", "es": "Un fragmento en el que se siente un poder oculto. Dicen que, si se lo das a Agumon X, puede convertirlo en un objeto especial..."}
+{"key": "keep/item_texts#382", "es": "Un fragmento en el que se siente un poder oculto. Dicen que, si se lo das a Agumon X, puede convertirlo en un objeto especial..."}
+{"key": "keep/item_texts#383", "es": "Un objeto de Digievolución especial de GIGO. Obliga a un Digimon Mega a digievolucionar a cierto Digimon, pero a ese Digimon azabache no lo puede manejar un entrenador cualquiera."}
+{"key": "keep/item_texts#384", "es": "Piezas perfectas a medias. ¿Habrá alguien que quiera algo así...?"}
+{"key": "keep/item_texts#385", "es": "Un programa legendario que, con solo tenerlo, sube al máximo el Ataque de tu compañero en combate. No se permite en combates oficiales."}
+{"key": "keep/item_texts#386", "es": "Un programa legendario que, con solo tenerlo, sube al máximo la Defensa de tu compañero en combate. No se permite en combates oficiales."}
+{"key": "keep/item_texts#387", "es": "Un programa legendario que, con solo tenerlo, sube al máximo la Velocidad de tu compañero en combate. No se permite en combates oficiales."}
+{"key": "keep/item_texts#388", "es": "Un programa legendario que, con solo tenerlo, sube al máximo la Inteligencia de tu compañero en combate. No se permite en combates oficiales."}
+{"key": "keep/item_texts#389", "es": "Un programa legendario que, con solo tenerlo, sube en 100 el poder de las habilidades normales de tu compañero en combate. No se permite en combates oficiales."}
+{"key": "keep/item_texts#390", "es": "Una escama llena de heridas que Seadramon X dejó al morir. Muéstrasela a Agumon X."}
+{"key": "keep/item_texts#391", "es": "Misteriosos datos de alta densidad que, según dicen, pueden salvar el alma de Lucemon. Usarlos en combate quizá contenga su poder maligno."}
+{"key": "keep/item_texts#392", "es": "El diginúcleo que dejó Dorumon. Está muy deteriorado, pero aún conserva un poco de calor. Muéstraselo a Agumon X."}
+{"key": "keep/item_texts#393", "es": "Datos misteriosos que dejó caer Yggdrasill. Parecen llevar su voluntad... Muéstraselos a Agumon X."}
+{"key": "keep/item_texts#394", "es": "Datos misteriosos que dejó caer Yggdrasill. Parecen llevar su voluntad... Muéstraselos a Agumon X."}
+{"key": "keep/item_texts#395", "es": "Datos misteriosos que dejó caer Yggdrasill. Parecen llevar su voluntad... Muéstraselos a Agumon X."}
+{"key": "keep/item_texts#396", "es": "Datos misteriosos que dejó caer Yggdrasill. Parecen llevar su voluntad... Muéstraselos a Agumon X."}
+{"key": "keep/item_texts#397", "es": "Datos misteriosos que dejó caer Yggdrasill. Parecen llevar su voluntad... Muéstraselos a Agumon X."}
+{"key": "keep/item_texts#400", "es": "Un potenciador especial de Famitsu. Aumenta todas las estadísticas y la Vida de tu Digimon."}
+{"key": "keep/item_texts#401", "es": "Una memoria USB especial de Famitsu. Aumenta los PS y PM de tu Digimon."}
+{"key": "keep/item_texts#402", "es": "Carne especial de Famitsu. Muy calórica: sube la Felicidad y la Disciplina, y además aumenta mucho el Peso."}
+{"key": "keep/item_texts#403", "es": "Un pez especial de Famitsu. Es tan raro que se vende a buen precio."}
+{"key": "keep/item_texts#404", "es": "Una carne estupenda que satisface a cualquier Digimon. Llena bastante y alivia la fatiga."}
+{"key": "keep/item_texts#405", "es": "Una carne que, no se sabe por qué, da mucho ánimo y mejora muchísimo el entrenamiento. Llena bastante."}
+{"key": "keep/item_texts#406", "es": "Un disco de oferta que recupera 1000 PS."}
+{"key": "keep/item_texts#407", "es": "Un disco con triple efecto: recupera 10000 PS y PM y además cura los estados anómalos."}
+{"key": "keep/item_texts#408", "es": "Reanima a tu compañero y le recupera de golpe al máximo el poder de su movimiento especial. ¡Un disco para dar un vuelco al combate!"}
+{"key": "keep/item_texts#409", "es": "Una bebida tan rica que te saca una sonrisa y te pone de buen humor. También alivia la fatiga."}
+{"key": "keep/item_texts#410", "es": "Una bebida muy amaaarga que sube la Disciplina. Su amargor alivia la fatiga."}
+{"key": "keep/item_texts#411", "es": "Un hongo adelgazante del Mundo Digital que hace bajar muchísimo de Peso. Se considera peligroso porque adelgaza demasiado."}
+{"key": "keep/item_texts#412", "es": "Un hongo legendario que, según dicen, da larga vida. ¿Será el secreto de la longevidad de Jijimon...?"}
+{"key": "keep/item_texts#413", "es": "Una ultracurita que no solo cura heridas y enfermedades, sino que también recupera PS y PM."}
+{"key": "keep/item_texts#414", "es": "Una planta legendaria con forma de Digimon femenino. Recupera todos los PM."}
+{"key": "keep/item_texts#415", "es": "Una bellota más rara que la bellota de oro. Véndela en la tienda para ganar dinero."}
+{"key": "keep/item_texts#416", "es": "Un limón especial de Dengeki Nintendo. Está tan rico que da calambres de gusto. Sube bastante la Vida, la Felicidad y la Disciplina."}
+{"key": "keep/item_texts#417", "es": "Una castaña que suele confundirse con el melón encadenado. Dicen que no alarga tanto la vida."}
+{"key": "keep/item_texts#418", "es": "Un complemento especial que, en combate, sube el ATQ y la DEF por un tiempo."}
+{"key": "keep/item_texts#419", "es": "Un complemento legendario que, en combate, sube el ATQ, la DEF y la VEL por un tiempo."}
+{"key": "keep/item_texts#420", "es": "El legendario Digibagre especial de Dengeki Nintendo. Aumenta bastante todas las estadísticas y también el Peso."}
+{"key": "keep/item_texts#421", "es": "Una enorme Digiballena blanca que dicen que solo existe en las leyendas. Al comerla, suben bastante los PS. ¡Cuentan que en la tienda la compran a un precio que te deja con los ojos como platos!"}
+{"key": "keep/item_texts#422", "es": "Un chip especial que aumenta los PS y PM máximos, la Defensa y la Inteligencia de tu Digimon."}
+{"key": "keep/item_texts#423", "es": "Un chip especial que aumenta los PS y PM máximos, el Ataque y la Velocidad de tu Digimon."}

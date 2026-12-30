@@ -136,3 +136,17 @@ keep/skill_names#128
 keep/skill_names#162
 keep/skill_names#184
 keep/skill_names#218
+keep/item_effects#4
+keep/mail_subjects#0
+keep/mail_subjects#1
+keep/mail_subjects#2
+keep/mail_subjects#3
+keep/mail_subjects#4
+keep/mail_subjects#5
+keep/mail_subjects#6
+keep/mail_subjects#7
+keep/mail_subjects#8
+keep/mail_subjects#9
+keep/mail_subjects#10
+keep/mail_subjects#11
+keep/mail_subjects#12
