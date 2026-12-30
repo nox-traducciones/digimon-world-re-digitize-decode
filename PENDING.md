@@ -8,16 +8,6 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 - [ ] Parche en inglés: identificar a sus autores para darles crédito en el README y ver si ponen condiciones de uso.
 - [ ] Créditos (`camp/EndrollPack.pack` y `map/fie14.res`): propuesta, dejarlos sin traducir. El adaptador no los exporta.
-
-### De las fichas
-
-- [ ] Errores del parche: cuando el inglés contradice al japonés (`map/fie04#21.1600` dice que no entiende un sentimiento; el japonés, que sí) → seguir al japonés solo en esos casos. E-1 hoy da prioridad al inglés, pero aquí el inglés es de un parche de fans.
-- [ ] Groserías: el parche sube el tono (`map/for04#13.200`, `map/tem04#0.1100`, `map/for05#30.300`) → la intensidad del japonés, que es más leve. E-22 pide igualar el original.
-- [ ] Género del jugador: puede ser Taiga o Rina, con el mismo texto → nunca se marca, ni en sus respuestas ni en lo que le dicen, aunque el japonés o el inglés lo traten de chico (`map/for05#17.100`, `map/are02#42.100`).
-- [ ] Trato (E-30): *tú* en las siete fichas, con una excepción: Mirei trata de *usted* al Dr. Petrov.
-- [ ] Ruso de Niko (`characters/niko.md`): recuperarlo donde lo trae el japonés, como «¡Jarashó!», «Spasiba» e «Izviniche»; el parche lo borró casi todo.
-- [ ] Francés de Lili (`characters/lili.md`): lo agregó el parche; el japonés no lo trae → conservarlo solo donde está en el inglés, y bien escrito.
-- [ ] Nombre completo de Lili: el parche alterna «Emilie» (`map/are02#138.900`) y «Emily» (`map/are_npc354#0.4`) → «Emilie de Rochefort».
 - [ ] Trato con el Dr. Petrov de Akiho, Yuuya y Jijimon: no hay líneas que lo muestren; se decide si aparece una.
 
 ## Para la prueba en el juego

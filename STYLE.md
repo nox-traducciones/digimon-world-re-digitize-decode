@@ -15,7 +15,7 @@ Aquí no se agrega ninguna regla sin fuente.
 
 ## Base
 
-- **E-1** Se traduce desde el original oficial que indica el PLAN, frase por frase y con el mismo sentido. Otra versión del juego (por ejemplo, la japonesa) solo resuelve género, sujeto omitido y trato. [THL] [IVA]
+- **E-1** Se traduce desde el original oficial que indica el PLAN, frase por frase y con el mismo sentido. Otra versión del juego (por ejemplo, la japonesa) solo resuelve género, sujeto omitido y trato. En este juego el inglés es de un parche de fans: si contradice al japonés, manda el japonés, y solo en esos casos. [THL] [IVA] [DECISIONS 2026-12-29]
 - **E-2** Naturalidad antes que literalidad. Fidelidad: no se añade ni se quita información. Calidad literaria: ritmo, sin repeticiones y sin sinónimos artificiales. [Encargo §1]
 - **E-3** No se agregan palabras que el original no dice. Si el original no lo dice y el español no lo necesita, no se añade. [THL]
 - **E-4** Se lee el contexto: quién habla, a quién y qué pasó antes. Si algo es ambiguo, se señala; nunca se inventa contexto. [Encargo §7]
@@ -85,7 +85,7 @@ Aquí no se agrega ninguna regla sin fuente.
 
 - **E-20** Modismos, juegos de palabras, humor, sarcasmo, referencias culturales e insultos llevan un equivalente natural; no se conserva lo literal por fidelidad a las palabras. *idiot*, *moron* → *idiota*, *imbécil*; *tonto* solo para un *silly* o *dumb* suave. [Encargo §2] [THL]
 - **E-21** Cada personaje habla como en el original: formalidad, vocabulario, humor, trato y peculiaridades. No todos hablan igual; tiene que sonar espontáneo, no a texto traducido ni demasiado formal. Lo de cada uno está en su ficha ([characters/](characters)). [Encargo §3]
-- **E-22** Los tics van según el original: cortes, tartamudeos, jerga, muletillas y groserías. Las groserías no se suavizan ni se intensifican: igualan la intensidad del original. [THL]
+- **E-22** Los tics van según el original: cortes, tartamudeos, jerga, muletillas y groserías. Las groserías no se suavizan ni se intensifican: igualan la intensidad del original. En este juego la intensidad es la del japonés, más leve que la del parche. [THL] [DECISIONS 2026-12-29]
 - **E-23** Frases delicadas (juegos de palabras, muletillas, referencias, acertijos): se traducen desde el original con una solución provisional y se anotan en [PENDING.md](PENDING.md). No se agregan datos que el original no tiene. [THL]
 
 ## Trato
@@ -101,7 +101,7 @@ Aquí no se agrega ninguna regla sin fuente.
   - Si hay duda, la línea queda pendiente.
 
   [Encargo §4]
-- **E-41** Si una misma línea la dicen personajes de distinto género, no puede marcar el género de quien habla: *¡Qué cansancio!*, no *Estoy cansado*. [IVA]
+- **E-41** Si una misma línea la dicen personajes de distinto género, no puede marcar el género de quien habla: *¡Qué cansancio!*, no *Estoy cansado*. El jugador puede ser Taiga o Rina con el mismo texto: su género nunca se marca, ni en sus respuestas ni en lo que le dicen, aunque el original lo trate de chico. [IVA] [DECISIONS 2026-12-29]
 - **E-42** Los nombres que el juego inserta (personaje, objeto, cantidad) van sin artículo ni participios con género, con fórmulas como *Obtienes: X*. [IVA]
 
 ## Gramática y formato

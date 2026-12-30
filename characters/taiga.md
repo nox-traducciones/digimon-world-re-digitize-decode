@@ -3,7 +3,7 @@
 Es uno de los dos protagonistas: al empezar se elige entre Taiga y Rina (`keep/menus#10130` a `#10138`). El elegido es `<n1001>`; el otro es `<n1101>` y sale como personaje con voz propia. Esta ficha es la de **Taiga cuando no lo lleva el jugador**; lo que dice el jugador va al final.
 
 - **Género:** masculino. Digimaru le dice 男なら («si eres hombre», `map/are48#30.2700`), Yuuya habla de él como 彼 (`map/are60#43.2600`), Akiho lo llama 君 donde a Rina la llama ちゃん (`map/are60#43.2900`, `map/are60#19.2900`) y el torneo lo presenta como ナゾの少年, «chico misterioso» (`keep/tournament_titles#327`). Habla de sí mismo con ぼく.
-- **Trato** (propuesta, por aprobar): *tú* a cada uno y *ustedes* a varios.
+- **Trato**: *tú* a cada uno y *ustedes* a varios.
   - **Jugador (`<n1001>`):** *tú* (キミ), también antes de conocerse (`keep/mail_texts#373`, `map/are_npc531#2.300`). Lo llama por su nombre (`map/are50#52.200`). Aquí el jugador es Rina: el inglés lo confirma con *she* (`map/are48#30.1100`).
   - **Jugador y su compañero juntos** (キミたち, きみ達): *ustedes* (`map/are_npc530#0.400`, `530#1.700`, `map/are_npc531#0.300`).
   - **Su Digimon, Digimaru:** *tú*, de igual a igual (`map/are_npc529#1.800`, `map/are50#44.300`).
@@ -31,5 +31,5 @@ Es uno de los dos protagonistas: al empezar se elige entre Taiga y Rina (`keep/m
 - **Cuando Taiga es el jugador:** no tiene líneas con su nombre, solo las opciones de respuesta, sin `speaker`.
   - **Son de voz compartida (E-41):** no se encontraron variantes para Rina, así que nunca marcan el género de quien habla. Tampoco cuando el japonés pone 僕 (`map/wat01#1.150`, `map/tow41#27.2400`, `map/gro03#4.900`).
   - **Tono:** breves, llanas y con *tú*, de sí o no, pregunta o broma seca (`map/wat01#9.400`, `9.500`, `map/vol06#4.400` a `4.700`). Con un adulto, el trato sigue pendiente.
-  - **Al hablarle al jugador**, el japonés a veces lo da por chico (少年: `map/for05#17.100`, `map/sea04#5.200`, `map/tow44#2.1`; お兄ちゃん: `map/are02#42.100`, `44.100`), y no se encontró otra versión para Rina. Propuesta: fórmulas sin género.
+  - **Al hablarle al jugador**, el japonés a veces lo da por chico (少年: `map/for05#17.100`, `map/sea04#5.200`, `map/tow44#2.1`; お兄ちゃん: `map/are02#42.100`, `44.100`), y no se encontró otra versión para Rina. Van fórmulas sin género [DECISIONS 2026-12-29].
 - **Fuente:** las 57 líneas de `Taiga-lines.jsonl` y las menciones de `Taiga-mentions.jsonl`, completas (inglés y japonés), y sus diez correos, `keep/mail_texts#373` a `#382`. Sin `speaker`, pero suyas por ぼく, por el nombre de su Digimon (`<n2025>`) o porque le responden como タイガ o `<n1101>`: `map/are48#17` a `31`, `map/are50#40` a `53`, `map/are60#42` a `45`, `map/dar02#19` a `29`, `map/are11#31` a `34`. Las escenas gemelas de Rina (あたし) no son suyas: `map/are48#1` a `15`, `map/dar02#0` a `14`, `map/are60#17` a `19`.

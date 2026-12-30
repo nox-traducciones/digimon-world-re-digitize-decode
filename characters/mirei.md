@@ -1,7 +1,7 @@
 # Mirei (Mirei Mikagura)
 
 - **Género:** femenino. El juego la nombra con 彼女 y *she* en su entrada del glosario interno (`keep/glossary_texts#17`), y Yuuya la llama あの女, «esa mujer» (`map/are10#13.100`, `map/gro03#7.430`).
-- **Trato** (propuesta, por aprobar):
+- **Trato**:
   - **Jugador (`<n1001>`):** *tú*, siempre. Usa あなた y formas llanas, también cuando le da las gracias o le pide un favor (`map/are07#1.1100`, `map/sea06#0.400`).
   - **Niko, Akiho y Yuuya:** *tú* a cada uno, también en plena pelea (`map/for04#14.700`, `map/tem04#0.1000`).
   - **Varios a la vez** (あなたたち): *ustedes* (`map/tow41#27.1000`, `map/sno05#3.600`). Cuando ella se incluye (私たち), *nosotros* (`map/wat06#6.200`).

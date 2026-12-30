@@ -3,7 +3,7 @@
 Las claves `are`, `fie`, `for`, `tow`, etc. son de `map/`; las demás llevan su archivo.
 
 - **Género:** femenino. Ella misma se cuenta entre las chicas (女の子, `fie02#3.500`) y Niko la llama 女 (`tow04#36.100`).
-- **Trato** (propuesta, por aprobar): *tú* con todos. En japonés habla siempre en forma llana; no usa です ni ます.
+- **Trato**: *tú* con todos. En japonés habla siempre en forma llana; no usa です ni ます.
   - **Jugador (`<n1001>`):** *tú*. Lo llama por su nombre o あなた (`are50#18.2200`, `are_npc459#6.800`).
   - **Niko, Yuuya y Mirei:** *tú*, por su nombre y sin honorífico (`are06#1.600`, `tem04#5.1200`, `are11#25.400`). Un あんた suelto, de enojo, a Niko (`tow04#36.700`): el enojo va en el tono, no en otro trato.
   - **Desconocidos y rivales:** *tú*, desde la primera frase (`tow01#13.310`, `tow04#36.110`).
@@ -32,7 +32,7 @@ Las claves `are`, `fie`, `for`, `tow`, etc. son de `map/`; las demás llevan su 
   - **En sus correos:** el mismo tono, saludo juguetón (にゃっほ～, con maullido, `keep/mail_texts#215`; candidata a E-23), algún ｗ de risa (`keep/mail_texts#247`) y despedida corta (`keep/mail_texts#218`).
 - **Groserías:** ninguna fuerte; insultos infantiles y amenazas de broma.
   - ばか o バカ (`are50#18.100`, `for05#11.310`), ガキ (`tow01#15.600`, `for05#12.330`) y la amenaza ぶっとばす (`for05#30.300`, `are90#24.100`).
-  - El parche en inglés sube el tono en algunas líneas: *kick your ass* (`for05#30.300`), *what the hell* (`for01#33.100`, `sea05#16.710`) y *Oh, my God* (`are_npc459#2.500`, `for05#36.200`). Propuesta: la intensidad leve del japonés.
+  - El parche en inglés sube el tono en algunas líneas: *kick your ass* (`for05#30.300`), *what the hell* (`for01#33.100`, `sea05#16.710`) y *Oh, my God* (`are_npc459#2.500`, `for05#36.200`). Va la intensidad leve del japonés [DECISIONS 2026-12-29].
 - **Ejemplos:** `tow02#3.1430` a `#3.1445` (enérgica y dispuesta), `for05#11.310` a `#11.380` (del enojo a la vergüenza), `for05#44.500` a `#44.1000` (disculpa a media voz), `tem04#5.1000` a `#5.1900` (seria).
 - **Al traducir:**
   - Sus わよ, かしら y わ son marcas de habla femenina sin equivalente en español: no se compensan con diminutivos ni palabras añadidas (E-3).

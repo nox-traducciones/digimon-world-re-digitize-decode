@@ -3,7 +3,7 @@
 Las claves `are`, `fie`, `for`, `tow`, etc. son de `map/`; las demás llevan su archivo.
 
 - **Género:** masculino. Akiho lo cuenta entre los chicos (男の子, `tow04#37.300`) y Jijimon lo llama 少年, «muchacho» (`tow41#26.430`). Habla de sí mismo con オレ.
-- **Trato** (propuesta, por aprobar): *tú* con todos y *ustedes* a varios. En japonés habla siempre en forma llana: no usa です ni ます en ninguna de sus líneas, ni con adultos ni con desconocidos.
+- **Trato**: *tú* con todos y *ustedes* a varios. En japonés habla siempre en forma llana: no usa です ni ます en ninguna de sus líneas, ni con adultos ni con desconocidos.
   - **Jugador (`<n1001>`):** *tú*, de amigo de toda la vida. Lo llama por su nombre u お前／おめー (`tow01#8.1120`, `are_npc458#2.900`).
   - **Akiho, Mirei y Yuuya:** *tú*, por su nombre y sin honorífico (`tow41#40.310`, `are07#0.500`, `can06#1.300`). Cuando se enfurece suelta てめえ a Yuuya (`for06#2.275`, `tow41#32.600`) y una vez a Mirei (`des06#19.500`): sigue en *tú*, con más dureza.
   - **Desconocidos:** *tú* desde la primera frase, a bocajarro (`tow01#11.400`).
@@ -20,7 +20,7 @@ Las claves `are`, `fie`, `for`, `tow`, etc. son de `map/`; las demás llevan su 
   - **Avergonzado:** se traba, lo niega y cambia de tema (`tow01#11.900`, `vol05#0.700`, `vol05#0.900`).
   - **Entusiasta de las máquinas:** se le escapa vocabulario técnico exacto, que se mantiene (`fie05#1.200`).
 - **Muletillas y tics:** según la línea, sin añadirlos donde el original no los trae.
-  - **Palabras en ruso:** ハラショー es su marca, con diez usos: alegría, aprobación, asombro, relleno para cortar una discusión y hasta despedida de un correo (`fie05#0.200`, `tow46#21.300`, `mgm00#214.200`, `tow02#4.600`, `keep/mail_texts#214`). También スパシーバ, «gracias» (`are31#57.100`, `keep/mail_subjects#354`), e イズヴィニーチェ, «perdón» (`fie05#1.400`). El inglés conserva los dos *Spasibo* y un solo *Harasho* (`for05#58.400`); cambia o borra el resto. Propuesta: recuperar el ruso donde lo trae el japonés, con una sola grafía para cada palabra. Falta que el usuario lo apruebe y elija la grafía.
+  - **Palabras en ruso:** ハラショー es su marca, con diez usos: alegría, aprobación, asombro, relleno para cortar una discusión y hasta despedida de un correo (`fie05#0.200`, `tow46#21.300`, `mgm00#214.200`, `tow02#4.600`, `keep/mail_texts#214`). También スパシーバ, «gracias» (`are31#57.100`, `keep/mail_subjects#354`), e イズヴィニーチェ, «perdón» (`fie05#1.400`). El inglés conserva los dos *Spasibo* y un solo *Harasho* (`for05#58.400`); cambia o borra el resto. El ruso se recupera donde lo trae el japonés: «¡Jarashó!», «Spasiba» e «Izviniche» [DECISIONS 2026-12-29].
   - **それじゃ y そんじゃ** (*Alright*, *Well then*): su arranque más repetido, para ponerse en marcha (`are90#13.100`, `for05#58.400`). Conviene variar: *bueno*, *entonces*, *vamos*.
   - **とにかく** y **ま、いいや** (*Anyway*, *Well, whatever*): corta lo que no entiende o no quiere explicar (`are41#66.1600`, `tow01#14.500`, `gro06#3.400`).
   - **なんだ y sus variantes** (*What the hell?*, *What's that?*): su reacción a cualquier sorpresa (`are07#14.100`, `are60#30.100`).
@@ -37,7 +37,7 @@ Las claves `are`, `fie`, `for`, `tow`, etc. son de `map/`; las demás llevan su 
   - **Insultos:** バカヤロー, ばか, ヤロー, くそ生意気 (`are03#2.130`, `are60#19.500`, `are90#20.100`, `gro06#3.500`): *idiota*, *imbécil*, *desgraciado*.
   - **Amenazas:** ぶっとばす, ぶったおす, ぼっこぼこ (`are50#14.500`, `for05#55.300`, `gro06#3.600`): *darle una paliza*, *hacerlo pedazos*.
   - **Desplantes a las chicas** (`tow04#36.100`, `tow04#37.410`): son machistas en el original y no se suavizan (E-22).
-  - **El inglés sube el tono:** *son of a bitch* (`tem04#0.1100`), *asshole* (`for04#45.500`, `tow41#32.610`), *Holy shit* (`are80#9.100`, `sno05#0.100`), *kick your ass* (`are50#14.500`). Ahí el japonés dice てめえ, «el peor carácter», «¿qué es esto?» o la amenaza de siempre. Propuesta: la intensidad del japonés.
+  - **El inglés sube el tono:** *son of a bitch* (`tem04#0.1100`), *asshole* (`for04#45.500`, `tow41#32.610`), *Holy shit* (`are80#9.100`, `sno05#0.100`), *kick your ass* (`are50#14.500`). Ahí el japonés dice てめえ, «el peor carácter», «¿qué es esto?» o la amenaza de siempre. Va la intensidad del japonés [DECISIONS 2026-12-29].
 - **Ejemplos:**
   - `fie05#8.100` a `#8.700`: fanfarrón que pide un favor a un amigo.
   - `tow02#4.600` a `#4.900`: pose de héroe y ruso de relleno.
