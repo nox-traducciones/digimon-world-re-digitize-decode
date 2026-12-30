@@ -7,7 +7,7 @@ Se cierran en la fase 0, porque son caras de cambiar después.
 - **Variante:** español neutro (*tú*/*ustedes*, sin regionalismos de ningún país).
 - **Original:** el inglés del parche de fans, sobre la versión japonesa (`CTR-P-ADJJ`). Lo poco que quedó en japonés se traduce del japonés.
 - **Otra versión de apoyo:** la japonesa sin parche (`support` en `loc.json`, campo `ja`). Coincide con la inglesa clave por clave.
-- **Terminología oficial:** *Digimon Story: Time Stranger*, si trae español (por comprobar). Los nombres de los Digimon quedan en inglés.
+- **Terminología oficial:** *Digimon Story: Time Stranger*, en su español de Latinoamérica (G-1). Los nombres de los Digimon quedan en inglés.
 - **Pruebas:** Azahar, con los dos archivos del contenedor (`ARCVINFO.BIN` y `ARCV0.BIN`) como mod.
 - **Sin spoilers:** los documentos, los commits y el chat nombran zonas o archivos, nunca hechos de la historia.
 - **Contenido del repo:** solo la traducción y las herramientas propias; nunca archivos del juego.
@@ -29,15 +29,29 @@ Antes de esto no se decide nada más.
 - [x] Extraer los archivos del juego, a una carpeta fuera del repo.
 - [x] Adaptador: exportar el texto al formato común (`source` de `loc.json`) e importarlo de vuelta.
 - [x] Ida y vuelta idéntica: exportar e importar sin cambios da los mismos archivos.
-- [ ] Caracteres: letras españolas dibujadas en la fuente de los diálogos y en la de los títulos (T-5). Falta verlas en el juego.
-- [ ] Límites: ancho y renglones de cada tipo de texto medidos sobre el inglés, con sus chequeos en `hooks` (T-3, T-4). Falta confirmarlos en el juego.
-- [ ] Pseudolocalización (`tools/adapter.py pseudo`, ya armada; falta probarla): todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan.
-- [ ] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
+- [x] Caracteres: letras españolas dibujadas en la fuente de los diálogos y en la de los títulos (T-5), vistas en el juego.
+- [x] Límites: ancho y renglones de cada tipo de texto medidos sobre el inglés, con sus chequeos en `hooks` (T-3, T-4). Confirmados en el juego los diálogos, los avisos y las etiquetas; los demás tipos se miran en la fase 7.
+- [x] Pseudolocalización (`tools/adapter.py pseudo`): todo el texto más largo y con letras españolas. Probada en Azahar desde el título hasta el campo abierto, con un combate, los tutoriales y el Digivice: carga, no se cuelga y no faltan letras. No se probó guardar y volver a cargar, ni en una consola.
+- [x] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
 
 ### Fase 2. Inventario y costo
 
-- [ ] Volumen por sección (`loc.py progress`).
-- [ ] Costo estimado por sección, antes de empezarla.
+- [x] Volumen por sección (`loc.py progress`).
+- [x] Costo estimado por sección, antes de empezarla.
+
+Estimación (2026-12-29, METHOD.md, «Uso»): lotes de 13.000 caracteres sin repetidos; unos 43.000 tokens por lote y agente, más 15.000 fijos de documentos, con tres agentes (traductor, revisor y corrector). No cuenta el editor, las delicadas, el glosario, las fichas ni el set de oro.
+
+| Sección | Textos | Únicos | Caracteres | Lotes | Tokens (aprox.) |
+|---|---:|---:|---:|---:|---:|
+| Interfaz | 4.040 | 3.556 | 141.404 | 11 | 1,9 M |
+| Objetos y equipo | 1.858 | 1.671 | 78.147 | 7 | 1,2 M |
+| Criaturas | 2.476 | 1.551 | 434.804 | 34 | 5,9 M |
+| Secundarias | 1.965 | 1.311 | 124.671 | 10 | 1,7 M |
+| Historia | 39.874 | 14.439 | 731.559 | 57 | 9,9 M |
+| Torneos y combates | 2.186 | 1.819 | 103.624 | 8 | 1,4 M |
+| **Total** | 52.399 | 24.347 | 1.614.209 | 127 | 22,1 M |
+
+En Criaturas, 269 de las 589 fichas (177.000 caracteres, unos 14 lotes) tienen en *Time Stranger* casi el mismo texto japonés, con su español oficial. Si se usan o no está en [PENDING.md](PENDING.md).
 
 ### Fase 3. Glosario y fichas
 

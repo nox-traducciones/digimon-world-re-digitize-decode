@@ -43,6 +43,11 @@ NAMES = (
     ("keep/news_titles#", 257), ("keep/glossary_names#", 232), ("keep/library_names", 194),
     ("keep/card_set_names#", 196), ("keep/tournament_titles#", 260), ("keep/tournament_rules#", 161),
 )
+# avisos y opciones del menú, vistos en el juego: el recuadro central deja unos 515
+NOTICE = 500
+# etiquetas de la ficha, del mapa y de la barra de botones: no hay lugar libre al lado,
+# así que el límite de cada una es lo que ocupa la inglesa
+LABELS = re.compile(r"keep/system#(?:[1-6]?\d|271[01]|28\d\d)$|keep/menus#1009[12]$")
 CODE = re.compile(r"<([a-zA-Z])\d*>|%[-+0-9.]*[sdifxXu]")
 
 
@@ -110,7 +115,17 @@ def fit(key, text):
     return "".join(out)
 
 
-def problems(key, text):
+def label_limit(key, original):
+    """El ancho de un texto de menú; None si no se midió (los largos, que bajan o se desplazan)."""
+    if not key.startswith(("keep/system#", "keep/menus#")):
+        return None
+    widest = max(width(x) for x in original.split("\n"))
+    if LABELS.match(key):
+        return widest
+    return NOTICE if widest <= NOTICE else None
+
+
+def problems(key, text, original=""):
     """Los avisos de caja de un texto ya traducido, después de partirlo."""
     out = []
     b = box(key)
@@ -123,6 +138,12 @@ def problems(key, text):
             wide = max(width(x) for x in lines)
             if wide > limit:
                 out.append(f"parte {i}: una palabra ocupa {wide} px y entran {limit}")
+        return out
+    limit = label_limit(key, original)
+    if limit:
+        wide = max(width(x) for x in text.split("\n"))
+        if wide > limit:
+            out.append(f"ocupa {wide} px y entran {limit}")
         return out
     limit = next((w for p, w in NAMES if key.startswith(p)), None)
     if limit and width(text) > limit:

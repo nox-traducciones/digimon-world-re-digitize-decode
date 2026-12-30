@@ -24,7 +24,7 @@ FILLER = (
 
 
 def excluded(key, item):
-    if key == "keep/menus#11":  # el silabario del teclado japonés
+    if key in ("keep/menus#10", "keep/menus#11"):  # las letras permitidas en los nombres: no es texto
         return True
     text = ((item or {}).get("en") or "").strip()
     return any(key.startswith(prefix) and rx.fullmatch(text) for prefix, rx in FILLER)
@@ -35,4 +35,4 @@ def missing_chars(key, es):
 
 
 def check(key, item, es):
-    return [("caja", "T-3", detail) for detail in layout.problems(key, es)]
+    return [("caja", "T-3", detail) for detail in layout.problems(key, es, (item or {}).get("en") or "")]
