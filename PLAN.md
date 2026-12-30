@@ -55,7 +55,7 @@ En Criaturas, 269 de las 589 fichas (177.000 caracteres, unos 14 lotes) tienen e
 
 ### Fase 3. Glosario y fichas
 
-- [ ] Glosario: el terminólogo propone las filas.
+- [x] Glosario: el terminólogo propone las filas. (2026-12-29: 302 oficiales en GLOSSARY.md; 71 por decidir, en 11 bloques, en PENDING.md.)
 - [ ] Fichas de personajes: el perfilador, antes de cada sección.
 - [ ] DECISIONS.md y PENDING.md al día.
 
