@@ -33,3 +33,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** «Nume nume» (*Numemon*): «¡Nume, nume!».
 - **2026-12-30** Personalidad *Strategist*: «Estratega» (70 píxeles), en vez del oficial «Estratégico» (83), que no cabe.
 - **2026-12-30** Chistes de `keep/messages#224`, `#230`, `#253` y `#254`: quedan como están. La pareja de `#253` es `#312`: «¡Pica como Togemon! ¡Y además, pica como Togemon!».
+- **2026-12-30** Pedido del usuario: seis lotes seguidos (`interfaz-002` a `interfaz-007`), en una rama y un solo pull request.
