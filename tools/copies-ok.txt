@@ -125,3 +125,8 @@ map/~prefix#180.200
 map/~prefix#180.300
 keep/glossary_texts#34
 keep/glossary_texts#38
+map/are01#206.400
+map/fie07#11.100
+map/fie07#32.500
+map/for06#6.500
+map/for06#26.100

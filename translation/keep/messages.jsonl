@@ -589,3 +589,741 @@
 {"key": "keep/messages#588", "es": "¡No pasa nada, no pasa nada!\n¡Anda, vámonos!"}
 {"key": "keep/messages#589", "es": "A solas con Mirei...\nme dan como nervios. ¡Ven ya!"}
 {"key": "keep/messages#590", "es": "O-Oye...\n¿No será que Mirei y tú...?"}
+{"key": "keep/messages#591", "es": "No, olvídalo, ¡no es nada!\n¡No es nada! ¡S-Suerte!"}
+{"key": "keep/messages#592", "es": "Vamos a reunir información,\n¡así que la Estela Conmemorativa\nqueda en tus manos!"}
+{"key": "keep/messages#593", "es": "¡Muy bien!\n¡Empieza la investigación!"}
+{"key": "keep/messages#594", "es": "Los enemigos de aquí son duros...\nTen cuidado."}
+{"key": "keep/messages#595", "es": "<n1001>...\nA la sala del fondo... ¡rápido!"}
+{"key": "keep/messages#596", "es": "Perdón por lo de hace rato...\nPero no podía dejar así a papá..."}
+{"key": "keep/messages#597", "es": "¡Llegamos a la montaña nevada!\n¡Pero qué fríooo!"}
+{"key": "keep/messages#598", "es": "...Es porque vienes\ncon esa ropa tan delgada."}
+{"key": "keep/messages#599", "es": "Así que esto es\nel Acantilado Nevado..."}
+{"key": "keep/messages#600", "es": "¡Y ahora qué frío tremendo!\nMe dieron ganas de comer borsch..."}
+{"key": "keep/messages#601", "es": "Tengo frío...\nYuuya, préstame tu chaqueta♪"}
+{"key": "keep/messages#602", "es": "No creo que sea\nde tu talla."}
+{"key": "keep/messages#603", "es": "Ah, claro, es que Yuuya\nes bajito... Uy."}
+{"key": "keep/messages#605", "es": "¡Ay, qué dolor!\n#Ahora: ¡me resbalé otra vez!"}
+{"key": "keep/messages#606", "es": "Vaya, vaya...\n¿Cuántas caídas más te faltan?"}
+{"key": "keep/messages#607", "es": "...Ngh... Qué descuido el mío."}
+{"key": "keep/messages#608", "es": "¡Lo vi! ¡Lo vi!\n¡Yuuya se resbaló con estilo!"}
+{"key": "keep/messages#609", "es": "Seguiremos reuniendo información...\nTú sigue adelante."}
+{"key": "keep/messages#610", "es": "¡Guaaau, este parece un lugar\nque vale la pena investigar!"}
+{"key": "keep/messages#611", "es": "Aquí todos los Digimon son\nDefinitivos... Parece que\nva a ser entretenido."}
+{"key": "keep/messages#612", "es": "¡Ah, parece que la distorsión\nde hace rato desapareció!\n¡A investigar al fondo!"}
+{"key": "keep/messages#613", "es": "<n1001>, nos adelantamos\na volver a la Casa de Jijimon, ¿sí?"}
+{"key": "keep/messages#614", "es": "Papá... Qué alivio..."}
+{"key": "keep/messages#615", "es": "¡Ese desgraciado de Vitium!\n¡Le voy a dar una paliza!"}
+{"key": "keep/messages#616", "es": "La gente de la ciudad tiene miedo...\n¡Tengo que mantenerme firme!"}
+{"key": "keep/messages#617", "es": "Vaya, una cosa tras otra...\nNo hay tiempo ni para descansar."}
+{"key": "keep/messages#618", "es": "No perdonaré a quien intente\ndestruir este mundo..."}
+{"key": "keep/messages#619", "es": "¡Dicen que aparecieron Digimon\nmuy poderosos por todas partes!\n¡Tengan cuidado!"}
+{"key": "keep/messages#620", "es": "Vitium está creciendo...\nA este paso..."}
+{"key": "keep/messages#621", "es": "Este lugar, como que...\nJeje, qué recuerdos."}
+{"key": "keep/messages#622", "es": "Como que aquí\nfue donde empezó todo..."}
+{"key": "keep/messages#623", "es": "Yo...\nsolo haré lo que debo hacer..."}
+{"key": "keep/messages#624", "es": "Te espero frente a la recepción\ndel piso 10."}
+{"key": "keep/messages#625", "es": "Con esto... ya está... listo.\nPerdón por la espera,\nven a la Casa de Jijimon."}
+{"key": "keep/messages#626", "es": "Tenías que ser tú, Mirei.\nBuen trabajo..."}
+{"key": "keep/messages#627", "es": "¡Vamos a la Digitorre!\n¡No te quedes atrás!"}
+{"key": "keep/messages#628", "es": "¡Niko, para lo único que eres\nrápido es para correr!\n¡Espérame!"}
+{"key": "keep/messages#629", "es": "Compañeros... ¿eh?\nDe vez en cuando,\nalgo así no está mal."}
+{"key": "keep/messages#630", "es": "No vamos a perder...\nNo permitiremos que destruyan\neste mundo."}
+{"key": "keep/messages#631", "es": "¿La compuerta de emergencia\nestá abierta...?"}
+{"key": "keep/messages#632", "es": "¡<n1001>! ¡Rápido!\n¡Al elevador que está\ndetrás de la compuerta!"}
+{"key": "keep/messages#633", "es": "Vaya...\nHmph, esto se puso interesante."}
+{"key": "keep/messages#634", "es": "Ngh... Black y yo\nno podemos perder..."}
+{"key": "keep/messages#635", "es": "¡Bueno, llegó la hora de que\nla gran Nyanko Tamer se luzca!"}
+{"key": "keep/messages#636", "es": "¡Tú puedes lograrlo!\n¡Para eso somos uña y carne!"}
+{"key": "keep/messages#637", "es": "<n1001>...\n¡Aquí vamos a estar esperando\nhasta que vuelvas!"}
+{"key": "keep/messages#638", "es": "Tienes un poder que yo no tengo...\nCree en ti."}
+{"key": "keep/messages#639", "es": "<n1001>, solo tú\npuedes detener a Vitium..."}
+{"key": "keep/messages#640", "es": "¿Estarán a salvo?\nQué preocupación..."}
+{"key": "keep/messages#641", "es": "Solo queda rezar por que estén bien...\nCuento con ellos..."}
+{"key": "keep/messages#642", "es": "¿Y qué hacemos con esa barrera...?\nPor ahora, vamos con alguien\nque se vea fuerte."}
+{"key": "keep/messages#643", "es": "¡A preguntarles a los Digimon\nde la ciudad!\n¡Yo lo voy a encontrar!"}
+{"key": "keep/messages#644", "es": "En este mundo parece haber\ntodavía muchos Digimon\nque ni yo conozco."}
+{"key": "keep/messages#645", "es": "Puede que haya información\nen el Digitter.\nNo dejen de revisarlo."}
+{"key": "keep/messages#646", "es": "Por ahora estoy en etapa Campeón...\n¿Podré hacerme fuerte yo también?"}
+{"key": "keep/messages#647", "es": "¡Algún día, por todos, llegaré\na la etapa Mega! ¡Ya verán!"}
+{"key": "keep/messages#648", "es": "Este poder... ¡por este mundo!\n¡Me adelanto a la Digitorre!"}
+{"key": "keep/messages#649", "es": "¡Ahora me toca a mí! ¡Por este mundo,\na trabajar! ¡Y a recuperar\nmi lugar en la ciudad!"}
+{"key": "keep/messages#650", "es": "La Zona Oscura... ¿Será algo así\ncomo la morada\nde los Señores Demonio?"}
+{"key": "keep/messages#651", "es": "Con ese nombre, ¿la Zona Oscura\nestará en un sitio oscuro?"}
+{"key": "keep/messages#652", "es": "Un lugar oscuro... oscuro...\n¡Ah! ¡¿La Cueva Fluorescente?!"}
+{"key": "keep/messages#653", "es": "Yo investigaría la Llanura del\nFerrocarril... Es el único lugar\ncon vehículos, después de todo."}
+{"key": "keep/messages#654", "es": "¿De qué están hablando todos?\nNo entiendo nada..."}
+{"key": "keep/messages#655", "es": "¡Sea el perno que sea!\n¡Por ti, a darle con todo!"}
+{"key": "keep/messages#656", "es": "¡¿Dónde está el perno?!"}
+{"key": "keep/messages#657", "es": "¡Uy!\n¡¿Qué te pasa?! ¿Quieres pelea?"}
+{"key": "keep/messages#658", "es": "¡Ahí está! ¡El perno!\n¡Ahí mismo! ¡Quítaaateee!"}
+{"key": "keep/messages#659", "es": "...¿Eh?\nAh, ¿no será que <n1001>...?"}
+{"key": "keep/messages#660", "es": "¡PERNO TORNILLOOOOO!\n¡Listo, desbloqueado!"}
+{"key": "keep/messages#661", "es": "¡Oooh, bien hecho!"}
+{"key": "keep/messages#662", "es": "Bueno, ¿entramos?"}
+{"key": "keep/messages#663", "es": "Nos adelantamos a entrar.\n<n1001>, apúrate tú también."}
+{"key": "keep/messages#664", "es": "¡Con dos Señores Demonio\nno hay nada que hacer!"}
+{"key": "keep/messages#665", "es": "¿Por qué los Señores Demonio\npelean entre sí?"}
+{"key": "keep/messages#666", "es": "Mmm...\n¿No se oye... algo\nen el piso de abajo?"}
+{"key": "keep/messages#667", "es": "¡Vamos al piso 90!\n¡Tú, a la Zona Oscura!"}
+{"key": "keep/messages#668", "es": "¡De Rina\nnos ocupamos!"}
+{"key": "keep/messages#669", "es": "Lo que dijo Beelzemon...\nHay algo que me inquieta..."}
+{"key": "keep/messages#670", "es": "Ahora dependemos de tu capacidad\nde decodificación.\nSé que lo harás bien."}
+{"key": "keep/messages#671", "es": "Ese lugar donde estás...\n¿dónde es?"}
+{"key": "keep/messages#672", "es": "¡Puedo verte!\n¡Te estoy viendo, en serio!"}
+{"key": "keep/messages#673", "es": "Qué fuerte eres, ¿eh?\n¿Combatimos en el Coliseo?"}
+{"key": "keep/messages#674", "es": "¡Te espero en el Coliseo♪!"}
+{"key": "keep/messages#675", "es": "¡Lo del otro día fue un E-R-R-O-R!\n¿Jugamos otro com-ba-te?"}
+{"key": "keep/messages#676", "es": "Hace rato hiciste trampa, ¿verdad?\n¡Vamos, otro combate!"}
+{"key": "keep/messages#677", "es": "¡Combate♪, otro combate♪!\n¡Ahora, ahora sí que no pierdo!"}
+{"key": "keep/messages#678", "es": "¡Rayos! ¡Solo una vez más, en serio!\n¡La revancha! ¡Dame la revancha!"}
+{"key": "keep/messages#679", "es": "¡Perder otra, y otra, y otra vez!\nMe quedaré quietecita un tiempo,\na entrenar, a entrenar..."}
+{"key": "keep/messages#680", "es": "Pero oye... tu forma de pelear\nse parece a la mía, ¿no?"}
+{"key": "keep/messages#681", "es": "¿Hay alguien más por allá?\nAparte de ti,\ntodo se ve borroso..."}
+{"key": "keep/messages#682", "es": "¡Yo! ¡Solo tengo ojos para ti!\n...Es broma."}
+{"key": "keep/messages#683", "es": "¡Ese bosque parece hecho\npara perderse sin remedio!"}
+{"key": "keep/messages#684", "es": "¡Pasear con un Digimon bajo el sol\nque se cuela entre las hojas!\n¡Qué envidiaaa!"}
+{"key": "keep/messages#685", "es": "La maaar estaba sereeena,\nserena estaba la maaar... ¡lalalá!"}
+{"key": "keep/messages#686", "es": "Es que yo no sé nadar...\n¡Un programa de flotación, porfa!"}
+{"key": "keep/messages#687", "es": "El mar de noche es romántico...\n¡Tengamos una cita ahí un día!"}
+{"key": "keep/messages#688", "es": "Es broma."}
+{"key": "keep/messages#689", "es": "¡Aaay! ¡Ese lugar está lleno\nde plantas asquerosas!"}
+{"key": "keep/messages#690", "es": "¡Puaj, puaj!"}
+{"key": "keep/messages#691", "es": "Es lo que se conoce como\n“¡Aviso: imagen grotesca!”, ¿no?"}
+{"key": "keep/messages#692", "es": "¡Ay, qué linda es la noche ahí!\nNo lo sabía..."}
+{"key": "keep/messages#693", "es": "Qué bonito...\n¡Me encanta ese lugar!"}
+{"key": "keep/messages#694", "es": "Ni me canta ni me espanta...\n¡Me encanta! ¡¿Entiendes?!"}
+{"key": "keep/messages#695", "es": "¡Es que en un RPG\nno puede faltar una cueva!\n¡¿Verdad?!"}
+{"key": "keep/messages#696", "es": "Aunque es digital...\nqué bonito, ¿no?"}
+{"key": "keep/messages#697", "es": "Uf...\nParece que apesta..."}
+{"key": "keep/messages#698", "es": "¿Será que en este mundo,\nbajo las alcantarillas,\nes algo así?"}
+{"key": "keep/messages#699", "es": "¡Me tapé la nariz\nsin darme cuenta!"}
+{"key": "keep/messages#700", "es": "¿No te parece que ese letrero\nde por ahí es medio atrevido?"}
+{"key": "keep/messages#701", "es": "¡Ese edificio es un revoltijo\nbien artístico!"}
+{"key": "keep/messages#702", "es": "¡<n1001>\ndebuta en la vida nocturna!"}
+{"key": "keep/messages#703", "es": "¡¿Y ahora un desierto?!\n¡Qué duro!"}
+{"key": "keep/messages#704", "es": "Yo solo he visto\nel desierto en la tele."}
+{"key": "keep/messages#705", "es": "De tanto mirar allá,\nme dio sed..."}
+{"key": "keep/messages#706", "es": "De mirar allá me dio calor...\n¡Voy a comerme un helado!"}
+{"key": "keep/messages#707", "es": "¿En los lugares sofocantes\nhay Digimon igual de sofocantes?"}
+{"key": "keep/messages#708", "es": "¡Ah...! Me quedé mirando\ncómo se movían las llamas..."}
+{"key": "keep/messages#709", "es": "De mirar allá me dio frío...\n¡¿Saco el kotatsu?!"}
+{"key": "keep/messages#710", "es": "Aunque eso sería exagerar, ¿no?\n¡El kotatsu pesa mucho\ny da pereza!"}
+{"key": "keep/messages#711", "es": "Me gusta la nieve...\nTodo queda en calma...\n¡Es algo fuera de lo común!"}
+{"key": "keep/messages#712", "es": "¡No te vayas a extraviar!\nPero es un juego,\n¡así que no pasa nada! ¿No?"}
+{"key": "keep/messages#713", "es": "¡Vaya, llegaste a un lugar\nbien imponente!"}
+{"key": "keep/messages#714", "es": "¡Ay, qué suerte!\n¡Ahí está lleno de Digimon fuertes!"}
+{"key": "keep/messages#715", "es": "Tiene toda la pinta de que\nva a salir el jefe final..."}
+{"key": "keep/messages#716", "es": "¡Ese lugar parece sacado\nde un videojuego antiguo!"}
+{"key": "keep/messages#717", "es": "¡Como que me da\nnostalgia!"}
+{"key": "keep/messages#718", "es": "¿Pero hasta dónde llega\nesa mazmorra?"}
+{"key": "keep/messages#719", "es": "¡Verde hasta donde alcanza la vista!\nAunque, más que verde,\nes verdín..."}
+{"key": "keep/messages#720", "es": "¿Cuánto podrá durar\nesta situación extrema?"}
+{"key": "keep/messages#721", "es": "Anticuerpo X...\nParece que mi VeeVee no lo tiene..."}
+{"key": "keep/messages#722", "es": "¡Todavía no!\n¡La batalla apenas empieza!"}
+{"key": "keep/messages#723", "es": "Eso parece un circuito impreso.\n¿No te irá a dar corriente?"}
+{"key": "keep/messages#724", "es": "¡Arriba ese ánimo!\n¡Tranqui, aquí estoy mirando!"}
+{"key": "keep/messages#725", "es": "¡Sin miedo!\n¡Tú puedes!"}
+{"key": "keep/messages#726", "es": "¡Se ve difícil!\n¡No te exijas de más!"}
+{"key": "keep/messages#727", "es": "¿Dónde... estás?"}
+{"key": "keep/messages#728", "es": "Te puedo ver,\n¡de verdad te veo!"}
+{"key": "keep/messages#729", "es": "¡No lo haces nada mal!\n¡Ya sé, combatamos en el Coliseo!"}
+{"key": "keep/messages#730", "es": "¡Te espero en el Coliseo!"}
+{"key": "keep/messages#731", "es": "El combate del otro día estuvo\nmuy reñido. ¡Combatamos otra vez!"}
+{"key": "keep/messages#732", "es": "La próxima no voy a perder.\n¡Combatamos otra vez!"}
+{"key": "keep/messages#733", "es": "¡Esta vez no voy a perder!\n¡No caeré en el mismo truco!"}
+{"key": "keep/messages#734", "es": "¡Qué raro, va la revancha!\n¡La próxima gano seguro!"}
+{"key": "keep/messages#735", "es": "¡Qué rabia!\n¡Voy a mejorar y habrá revancha!"}
+{"key": "keep/messages#736", "es": "¿Qué será...?\nNuestra forma de pelear se parece..."}
+{"key": "keep/messages#737", "es": "Por allá, ¿hay otros humanos\nademás de ti?"}
+{"key": "keep/messages#738", "es": "Aunque desde aquí parece\nque solo te veo a ti..."}
+{"key": "keep/messages#739", "es": "¡Genial! ¡Hay un bosque\nen el Mundo Digital!"}
+{"key": "keep/messages#740", "es": "¿Se pondrá contento mi compañero\nDigimaru si lo llevo?"}
+{"key": "keep/messages#741", "es": "¡¿En serio?! ¡¿Hasta mar hay?!\n¡Yo también quiero ir!"}
+{"key": "keep/messages#742", "es": "¡Se me da bien nadar!\nY también me gustan las motos."}
+{"key": "keep/messages#743", "es": "¿Será distinto al mar de aquí?\n¿Qué Digimon habrá...?"}
+{"key": "keep/messages#744", "es": "¡Cómo me estoy emocionando!"}
+{"key": "keep/messages#745", "es": "Qué lugar tan increíble...\nNo conozco ninguna de esas plantas."}
+{"key": "keep/messages#746", "es": "¡Puaj!\nQué sucio."}
+{"key": "keep/messages#747", "es": "Ese lugar se ve\nbastante asqueroso..."}
+{"key": "keep/messages#748", "es": "De día y de noche\nes totalmente distinto..."}
+{"key": "keep/messages#749", "es": "Que haya tantos sitios distintos\nes igual que en el Mundo Real."}
+{"key": "keep/messages#750", "es": "¡Qué bien!\nYo también quiero aventurarme ahí."}
+{"key": "keep/messages#751", "es": "Quiero explorar una cueva.\n¡Qué emoción!"}
+{"key": "keep/messages#752", "es": "Aunque es el Mundo Digital...\nes bonito."}
+{"key": "keep/messages#753", "es": "¡Puaj!\nParece que apesta..."}
+{"key": "keep/messages#754", "es": "¿El subsuelo de Nueva York\nserá así?"}
+{"key": "keep/messages#755", "es": "Como es una alcantarilla, ¿habrá\nhermanos de Kamemon viviendo ahí?"}
+{"key": "keep/messages#756", "es": "...¿Será que sí se afectan\nese mundo y este?"}
+{"key": "keep/messages#757", "es": "La arquitectura de ese lugar...\nparece arte moderno."}
+{"key": "keep/messages#758", "es": "¿No es el tipo de lugar\nque te gusta?"}
+{"key": "keep/messages#759", "es": "¡¿Una bombilla?! ¡Qué interesante\nes el Mundo Digital!"}
+{"key": "keep/messages#760", "es": "Nunca he ido al desierto."}
+{"key": "keep/messages#761", "es": "No sé por qué, pero a mí también\nme está dando sed..."}
+{"key": "keep/messages#762", "es": "¡Me dieron ganas de beber\nun Patorade!"}
+{"key": "keep/messages#763", "es": "¿Será...\nuna fábrica?"}
+{"key": "keep/messages#764", "es": "¡Qué potencia de fuego!\n¿Qué Digimon habrá?"}
+{"key": "keep/messages#765", "es": "¡Pistas vírgenes!\nUn sitio famoso para el snowboard."}
+{"key": "keep/messages#766", "es": "Los Digimon no hacen\nsnowboard, ¿verdad?"}
+{"key": "keep/messages#767", "es": "Qué linda es la nieve.\nEn el centro de la ciudad casi no cae."}
+{"key": "keep/messages#768", "es": "¿Tienes ropa para el frío?\n¡Cuídate!"}
+{"key": "keep/messages#769", "es": "¡Uy!\nParece la última mazmorra."}
+{"key": "keep/messages#770", "es": "Puros Digimon que nunca vi.\nQuisiera combatir contra ellos."}
+{"key": "keep/messages#771", "es": "¿No parece un lugar donde\nhabría un jefe final?"}
+{"key": "keep/messages#772", "es": "Ese lugar es\nbien retro."}
+{"key": "keep/messages#773", "es": "¿Qué será...?\nDa una sensación cálida."}
+{"key": "keep/messages#774", "es": "No se le ve el final...\n¡No te rindas!"}
+{"key": "keep/messages#775", "es": "Qué raro, tanto verde\nen el Mundo Digital."}
+{"key": "keep/messages#776", "es": "¡Uy!\nSe ve bastante duro."}
+{"key": "keep/messages#777", "es": "El Anticuerpo X... La digievolución\ntodavía guarda muchos secretos."}
+{"key": "keep/messages#778", "es": "¡Seguro que te esperan combates\naún más emocionantes!"}
+{"key": "keep/messages#779", "es": "¡No te dejes vencer!"}
+{"key": "keep/messages#780", "es": "¡Ánimo!"}
+{"key": "keep/messages#781", "es": "¡Tú puedes!\n¡Lo vas a superar!"}
+{"key": "keep/messages#782", "es": "¡Calma!\nTiene que haber una salida."}
+{"key": "keep/messages#783", "es": "¡Volví a abrir el Almacén!\n¡Está frente a la Casa de Jijimon!"}
+{"key": "keep/messages#784", "es": "Hoy otra vez carne carbonizada...\n¡De verdad! ¿Quién será?"}
+{"key": "keep/messages#785", "es": "Bien, no hay nadie...\n¡Jejeje!"}
+{"key": "keep/messages#786", "es": "¡Abueloooo!\n¡Quiero ver al abueeeelo!"}
+{"key": "keep/messages#787", "es": "¡Ya basta de que me molesten!\n¡Voy al Restaurante\na atiborrarme!"}
+{"key": "keep/messages#788", "es": "Ese... Dijo que iba a la cueva\ny no volvió.\n¡¿Se habrá acobardado?!"}
+{"key": "keep/messages#789", "es": "¿No se les habrá olvidado?\n¡Aquel, tan pero tan responsable!"}
+{"key": "keep/messages#790", "es": "¡Hoy hay concurso de pesca\nen el lomo de Whamon!"}
+{"key": "keep/messages#791", "es": "Últimamente extraño mi tierra,\nCiudad File... ¿Y si volviera...?"}
+{"key": "keep/messages#792", "es": "¡Dicen que en el lomo de Whamon\nestalló una pelea tremenda!"}
+{"key": "keep/messages#793", "es": "¡Solo con la ciudad me aburro!\n¡Un lugar nuevo para jugar!\n¡Uno nuevo!"}
+{"key": "keep/messages#794", "es": "¡Yo también quiero\ntener mi propia tienda!"}
+{"key": "keep/messages#795", "es": "Jijiji...\nQué rica la sombra..."}
+{"key": "keep/messages#796", "es": "¡Una vez más!\n¡Presiento la digievolución!"}
+{"key": "keep/messages#797", "es": "¡Qué emoción!\n¡Me flecharon el corazón!"}
+{"key": "keep/messages#798", "es": "¡Oigan todos!\n¡El médico de este hospital\nes un matasanos!"}
+{"key": "keep/messages#799", "es": "¡Nadie me puede detener!\n¡Ya me entró la emoción!"}
+{"key": "keep/messages#800", "es": "¡El tal “entrenador” no es gran cosa!\n¡Quien se crea capaz,\nque me rete en el piso 10!"}
+{"key": "keep/messages#801", "es": "Uh... al...guien...\nUh... ¡Grrrr!"}
+{"key": "keep/messages#802", "es": "¡Así es mi caña de pescar!\n¡Hoy también voy a pescar un montón!"}
+{"key": "keep/messages#803", "es": "¡Fiuuu, fiuuu!\nJejeje, ¡es divertido caminar\nsobre el agua!"}
+{"key": "keep/messages#804", "es": "Hoy vamos rumbo al suroeste...\n¡Saliiimos, en marcha!"}
+{"key": "keep/messages#805", "es": "¿No vendrá nadie?\n¡Jugar sin compañía\nno tiene gracia!"}
+{"key": "keep/messages#806", "es": "¡ALGUIEEEN!\n¡VAMOS A JUGAAAR!"}
+{"key": "keep/messages#807", "es": "Si crees que puedes encontrarme,\n¡a ver, inténtalo!"}
+{"key": "keep/messages#808", "es": "Qué aburrimiento...\n¿No habrá con quién jugar?"}
+{"key": "keep/messages#809", "es": "Ten... go... ham...\n...bre... geko..."}
+{"key": "keep/messages#810", "es": "¡Hallé a alguien más débil que yo!\n¡En el Depósito de Trenes! ¡Jajaja!"}
+{"key": "keep/messages#811", "es": "¡Solo para ti se levanta\nla prohibición de entrada!"}
+{"key": "keep/messages#812", "es": "¿No se les habrá olvidado?\n¡Aquel, tan pero tan responsable!"}
+{"key": "keep/messages#813", "es": "Gente de la ciudad, espérenme...\n¡Voy a conseguir esos ingredientes!"}
+{"key": "keep/messages#814", "es": "Ya me cansé de entrenar sin nadie.\n¿No habrá quien quiera retarme?"}
+{"key": "keep/messages#815", "es": "¡Qué divertida es la aventura!\n¡Nadie me puede parar!"}
+{"key": "keep/messages#816", "es": "¡Ay, ya! ¡¿Qué pasa con este bosque?!\n¿Por dónde se vuelve a la ciudad?"}
+{"key": "keep/messages#817", "es": "No tengo frío...\n¡No tengo nada de frío! ¡Achís!"}
+{"key": "keep/messages#818", "es": "¡Uf!\n¡El Rompetroncos tampoco es fácil!"}
+{"key": "keep/messages#819", "es": "¡Viajes gratis, con todo gusto!\n¡Viajes Parrot!"}
+{"key": "keep/messages#820", "es": "¡¿Y esto?! ¡¿Es el paraíso?!\n¡Pescado para comer a reventar!"}
+{"key": "keep/messages#821", "es": "Si me escondo bajo el agua,\nnadie me encuentra, pero...\n¡ya no aguanto!"}
+{"key": "keep/messages#822", "es": "¡Qué asco, cómo se retuerce!\n¡¿Habrá quien pueda tocar eso?!"}
+{"key": "keep/messages#823", "es": "¿Alguien querrá hacerle\nun favor a esta lindura?"}
+{"key": "keep/messages#824", "es": "Tengo tanta, tanta hambre...\nYa no me puedo mover...\n¿Hay alguien?"}
+{"key": "keep/messages#825", "es": "¿Ir a un lugar sagrado lejano?\n¡Déjaselo a este Whamon!"}
+{"key": "keep/messages#826", "es": "¡Devuélvanme mi casa!"}
+{"key": "keep/messages#827", "es": "Ya no me quedan fuerzas...\n¡Necesito capsaicina bien picante!"}
+{"key": "keep/messages#828", "es": "Aunque sea por la belleza...\n¡Un lugar tan apestoso! ¡Kiii!"}
+{"key": "keep/messages#829", "es": "¡La poción de belleza!\n¡Tráemela!"}
+{"key": "keep/messages#830", "es": "Si quieres la receta, tralalá,\nven hasta acá, ¡al gran caldero♪!"}
+{"key": "keep/messages#831", "es": "¡Crece, porquería!\n¡Bombarabón!"}
+{"key": "keep/messages#832", "es": "CHUU...\nMON..."}
+{"key": "keep/messages#833", "es": "A ver si viene alguien pronto.\n¡Jisjisjis!"}
+{"key": "keep/messages#834", "es": "Je, je, je...\n¡El ser humano de hace rato\ndio pena!"}
+{"key": "keep/messages#835", "es": "Ya casi...\n¡Ya casi nacen mis hijos!"}
+{"key": "keep/messages#836", "es": "¡Uooooh!\n¡QUIE-RO-TA-LLAR!"}
+{"key": "keep/messages#837", "es": "Rayos...\n¿Por qué me pasa esto...? Ayayay..."}
+{"key": "keep/messages#838", "es": "¿No habrá quien quiera\nescuchar mi petición...?"}
+{"key": "keep/messages#839", "es": "Jo... jo, jo...\nParece que... se me acabó...\nel tiempo..."}
+{"key": "keep/messages#840", "es": "¡Llegó... llegó la hora!\n¡Alzaré el vuelo desde\nlo alto del hongo!"}
+{"key": "keep/messages#841", "es": "¡Que me hallé un hongo grandote!\n¡A treparme a echar un vistazo!"}
+{"key": "keep/messages#842", "es": "¡Es un dios!\n¡Hay un dios encima del hongo!"}
+{"key": "keep/messages#843", "es": "Lo percibo... ¡El destino del Digimon\nque rige el tiempo!\n¡La ciudad! ¡La pista está ahí!"}
+{"key": "keep/messages#844", "es": "Lo percibo... ¡El destino del Digimon\nque rige el tiempo!\n¡El mar! ¡La pista está ahí!"}
+{"key": "keep/messages#845", "es": "Lo veo... ¡al Digimon\nque rige el tiempo!\n¡El cañón! ¡Busquen en el cañón!"}
+{"key": "keep/messages#846", "es": "¡Qué roca tan dura...!\nNi mi Mach Jab le hace efecto..."}
+{"key": "keep/messages#847", "es": "Aquí, con Growlmon...\n¡qué embeleso!"}
+{"key": "keep/messages#848", "es": "¡Está oscuro, estrecho, qué miedo!\n¡Pío, pío, ayúdenme!"}
+{"key": "keep/messages#849", "es": "Quiero hacer florecer esta flor,\npero ahora no puedo irme de aquí..."}
+{"key": "keep/messages#850", "es": "¡No puedo dejar estas bombas así!\nSi hubiera cómo aprovecharlas..."}
+{"key": "keep/messages#851", "es": "Parece que aquí no vive nadie...\nO sea que... ¡esta casa es mía!"}
+{"key": "keep/messages#852", "es": "¡Un f-f-f-fantasma!\n¡Se apareció!"}
+{"key": "keep/messages#853", "es": "Mmm, ¿por qué?\n¡La puerta no se abre!"}
+{"key": "keep/messages#854", "es": "Ngh...\n¡No sale... no sale!"}
+{"key": "keep/messages#855", "es": "Toda esta porquería...\n¡Yo la voy a dejar limpia!"}
+{"key": "keep/messages#856", "es": "Hallé algo que nunca había visto.\n¿Qué es esto?"}
+{"key": "keep/messages#857", "es": "¡Guaaa! ¡Apesta, apesta!\n¡Mi nariz! ¡Qué peste!"}
+{"key": "keep/messages#858", "es": "En este canal no hay quien\nme estorbe... Jujuju..."}
+{"key": "keep/messages#859", "es": "¡Basuraaa!\n¡Tráiganme basuraaa!"}
+{"key": "keep/messages#860", "es": "Mmm...\nNo sé cuál comprar..."}
+{"key": "keep/messages#861", "es": "Qué calor...\nCon este calor no doy ni un paso."}
+{"key": "keep/messages#862", "es": "¡Maestro! ¡¿Dónde está?!\n¡Si ve esto, conteste!"}
+{"key": "keep/messages#863", "es": "Quién diría que me controlarían...\nMe falta mucho por entrenar."}
+{"key": "keep/messages#864", "es": "¿Qué será este palo?\nQué curiosidad, qué curiosidad."}
+{"key": "keep/messages#865", "es": "¡Jajajá!\n¡Con esto haré un dineral!"}
+{"key": "keep/messages#866", "es": "Para que nadie me gane,\n¡a entrenar cada día!"}
+{"key": "keep/messages#867", "es": "¡Falta una sola cosa!\n¡Algo, solo una cosa más!"}
+{"key": "keep/messages#868", "es": "No entiendo ni pizca...\nA-Así voy a quebrar..."}
+{"key": "keep/messages#869", "es": "¡Antes de quejarte de tu mala suerte,\ndeja que lea tu destino!"}
+{"key": "keep/messages#870", "es": "Quien me venció...\n¿Adónde se habrá ido...?"}
+{"key": "keep/messages#871", "es": "¡Alguien!\n¡Tiren de mí!"}
+{"key": "keep/messages#872", "es": "En el túnel abrimos una taberna.\n¡Pasen, pasen!"}
+{"key": "keep/messages#873", "es": "No termines como yo...\nSi quieres saber en qué puedes\ndigievolucionar, llámame..."}
+{"key": "keep/messages#874", "es": "¡Aliados fuertes en todo momento!\n¡Guardaespaldas Digimon!\n¡Te espero en la taberna!"}
+{"key": "keep/messages#875", "es": "¿No habrá por ahí algún sujeto\nde experimentos interesante...?"}
+{"key": "keep/messages#876", "es": "¡Lo tengo enfrente y no lo consigo!\n¡Que alguien me dé una idea!"}
+{"key": "keep/messages#877", "es": "Si no superas la debilidad\nde tu corazón, no podrás\nvolver a la ciudad..."}
+{"key": "keep/messages#878", "es": "ENERGÍA EN DESCENSO...\nENERGÍA EN DESCENSO..."}
+{"key": "keep/messages#879", "es": "¡Yo, que no temo lastimarme,\nprotegeré la paz en el fondo\nde este barco!"}
+{"key": "keep/messages#880", "es": "¡Sea el perno que sea!\n¡Por ti, a darle con todo!"}
+{"key": "keep/messages#881", "es": "UGO...\nALGUIEN CAÍDO... HALLADO..."}
+{"key": "keep/messages#882", "es": "UGO...\nA VISITA RARA... BUENA CARA..."}
+{"key": "keep/messages#883", "es": "Qué calor... A este paso,\n¡me voy a marchitar!"}
+{"key": "keep/messages#884", "es": "¡Nadie está a mi altura!\nAsí, venir hasta aquí\nno tiene sentido..."}
+{"key": "keep/messages#885", "es": "En verdad mi potencia de fuego\nes maravillosa... ¡Hasta yo\nme quedo sin aliento!"}
+{"key": "keep/messages#886", "es": "¿Y ahora qué voy a hacer?\n¡¿Qué se supone que haga?!"}
+{"key": "keep/messages#887", "es": "¡Uoooo!\n¡A sumergirse! ¡Más hondo que nadie!"}
+{"key": "keep/messages#888", "es": "¡Todavía no!\n¡Todavía, todavía voy por más!"}
+{"key": "keep/messages#889", "es": "¡Cruje!\n¡La presión del agua\nme hace crujir el cuerpo!"}
+{"key": "keep/messages#890", "es": "¡Activé el interruptor!\n¡Anda, llega ya a la meta!"}
+{"key": "keep/messages#891", "es": "La venganza... por los compañeros...\nde aquella vez..."}
+{"key": "keep/messages#892", "es": "Te lo... en...car...go..."}
+{"key": "keep/messages#893", "es": "¡Cruzar praderas a pie por el arte!\n¡Qué increíble soy!"}
+{"key": "keep/messages#894", "es": "¡Con el poder del arte!\n¡Yo, digievolucionooo!"}
+{"key": "keep/messages#895", "es": "Esta cueva...\n¡es bastante artística!"}
+{"key": "keep/messages#896", "es": "¡Al ver las bellas plantas\nde la cueva, no puedo evitar\ndigievolucionar!"}
+{"key": "keep/messages#897", "es": "¡Para aguantar la crudeza\ndel desierto, yo\ndigievolucioné otra veeez!"}
+{"key": "keep/messages#898", "es": "O... oooh... ¡por fin lo encontré!\n¡Este bello hielo... mi obra de arte!"}
+{"key": "keep/messages#899", "es": "O... oooh... ¡por fin lo encontré!\n¡Este bello hielo... mi obra de arte!"}
+{"key": "keep/messages#900", "es": "¡Ah, se derrite!\n¡No hay manera, el puente\nse derrite!"}
+{"key": "keep/messages#901", "es": "¡Esconderte en ese trenzote\nes inútil, inútil, inútiiil!\n¡Ora, oraaa!"}
+{"key": "keep/messages#902", "es": "¡Por fin di con la mercancía!\n¡Ya solo falta llevármela!"}
+{"key": "keep/messages#903", "es": "¡Dicen que al tocar el icono de correo\ndel Digitter puedes leer\nlos mensajes!"}
+{"key": "keep/messages#904", "es": "Si quieres recuperar PS y PM,\nven a descansar a mi casa."}
+{"key": "keep/messages#905", "es": "Uf, cómo me duele la espalda...\nEs que ya llevo cientos de años vivo..."}
+{"key": "keep/messages#906", "es": "Si no sabes adónde ir,\npregúntame. ¡Yo lo sé todo!"}
+{"key": "keep/messages#907", "es": "¿No habrá discos rejuvenecedores?\nDe joven yo tenía mucho éxito..."}
+{"key": "keep/messages#908", "es": "¿Ya te acostumbraste a la vida en\nla isla File? Está bastante bien,\n¿eh? ¡Jo, jo!"}
+{"key": "keep/messages#909", "es": "¡Llegó otro año nuevo!\n¡Feliz Año Nuevo!"}
+{"key": "keep/messages#910", "es": "¡Parece que la compu-ta-dora de\nmi casa puede leer una cosa\nllamada “cu-erre”!"}
+{"key": "keep/messages#911", "es": "Si quieres hacerte fuerte, ¡al Gimnasio!\n¡Cualquiera puede usarlo, toge!"}
+{"key": "keep/messages#912", "es": "¡Cuidado con hacerte encima\npor concentrarte en entrenar, toge!"}
+{"key": "keep/messages#913", "es": "¡Cada entrenamiento dura 1 hora!\n¡El tiempo se va volando, toge!"}
+{"key": "keep/messages#914", "es": "Si entrenas con demasiada fatiga,\n¡las estadísticas ya no suben, toge!"}
+{"key": "keep/messages#915", "es": "¡El entrenamiento básico se puede\nsaltar con el botón B, toge!"}
+{"key": "keep/messages#916", "es": "¡Hay comidas que aumentan\nel efecto del entrenamiento, toge!"}
+{"key": "keep/messages#917", "es": "¡Dicen que hay objetos que mejoran\nel entrenamiento\nsolo con tenerlos, toge!"}
+{"key": "keep/messages#918", "es": "¡El Rompetroncos sirve para practicar\nel movimiento especial!\n¡Entrena lo suficiente!"}
+{"key": "keep/messages#919", "es": "Para cubrirte de los golpes,\nes más fácil guiarte por el oído\nque por los ojos."}
+{"key": "keep/messages#920", "es": "Con la pantalla táctil inferior\nesquivas fácil las bombas...\nQué cómodos son estos tiempos."}
+{"key": "keep/messages#921", "es": "La Escalera 3D es más fácil si sigues\nal revés la ruta ganadora."}
+{"key": "keep/messages#922", "es": "En la Ruleta gigante, parar en “7”\ntambién cuenta como acierto...\nYa entiendes, ¿no?"}
+{"key": "keep/messages#923", "es": "En “Dados iguales”, ¡primero mira\nla cara de abajo! Con solo eso\naciertas mucho más."}
+{"key": "keep/messages#924", "es": "El entrenamiento avanzado es difícil...\n¡pero para ser fuerte\nhay que esforzarse!"}
+{"key": "keep/messages#925", "es": "¡Cuando juntes dinero, a la Tienda de\nobjetos! ¡Hay montones de objetos\nútiles!"}
+{"key": "keep/messages#926", "es": "Si sales de la ciudad, ¡lleva\nmuchos discos de recuperación!"}
+{"key": "keep/messages#927", "es": "Sin PM no puedes usar habilidades...\n¡Para eso, recupera PM\ncon un disco de PM!"}
+{"key": "keep/messages#928", "es": "¿Te quedaste sin PS en combate?\n¡Con un disco de reanimación\npuedes volver!"}
+{"key": "keep/messages#929", "es": "Lastimarse fuera de la ciudad es feo.\n¡Para eso están las curitas!"}
+{"key": "keep/messages#930", "es": "¡El piloto automático te devuelve\na la ciudad al instante,\npor lejos que hayas ido!"}
+{"key": "keep/messages#931", "es": "¿Buscando un baño en plena aventura?\n¡Para eso, el baño portátil\ny asunto resuelto!"}
+{"key": "keep/messages#932", "es": "Si tienes objetos que no quieres,\n¡ven a venderlos\na la Tienda de objetos!"}
+{"key": "keep/messages#933", "es": "¡Hay productos nuevos en la Tienda\nde objetos! ¡A veces\ntambién hay descuentos!"}
+{"key": "keep/messages#934", "es": "¡Con un disco de PS mediano\nrecuperas hasta 1500 PS!"}
+{"key": "keep/messages#935", "es": "Hay técnicas que dañan los PM...\n¡Para eso, el disco de PM mediano!"}
+{"key": "keep/messages#936", "es": "¡El disco doble es genial!\n¡Recupera PS y PM a la vez!"}
+{"key": "keep/messages#937", "es": "El disco RE recupera poco a poco.\nSi el combate va para largo,\nte lo recomiendo."}
+{"key": "keep/messages#938", "es": "¡Productos nuevos en la Tienda\nde objetos! ¡A veces hasta\ncompramos a buen precio!"}
+{"key": "keep/messages#939", "es": "¡Pase lo que pase, con un disco\nde PS grande\nno hay problema!"}
+{"key": "keep/messages#940", "es": "¡Con un disco de PM grande,\nno hay que temer quedarse sin PM!"}
+{"key": "keep/messages#941", "es": "¡Los complementos tienen\nhasta 4 niveles de efecto!"}
+{"key": "keep/messages#942", "es": "¡Con un complemento puedes\nhacerte más fuerte un rato!"}
+{"key": "keep/messages#943", "es": "¡Bienvenidos a la Tienda de objetos!\n¡Arrebaten la victoria\ncon el poder del dinero!"}
+{"key": "keep/messages#944", "es": "¡Cuando me toca atender la Tienda\nde objetos, es tu oportunidad\nde cazar ofertones!"}
+{"key": "keep/messages#945", "es": "Si te cansas, ven a la Clínica Ángel.\n¡También curamos\nheridas y enfermedades!"}
+{"key": "keep/messages#946", "es": "¡Con la fatiga acumulada\nes fácil lesionarse tras un combate!"}
+{"key": "keep/messages#947", "es": "¡Con una enfermedad no hay combate\nque valga! En ese caso,\n¡ven a la Clínica Ángel!"}
+{"key": "keep/messages#948", "es": "Para quitarte la fatiga, un masaje:\n¡te voy a amasar a fondo\ndurante 1 hora entera!"}
+{"key": "keep/messages#949", "es": "Estoy de medio tiempo en la\nClínica Ángel... Ah, qué flojera."}
+{"key": "keep/messages#950", "es": "Si no te caben más objetos,\n¡pasa por el Almacén\nantes de tirar nada!"}
+{"key": "keep/messages#951", "es": "¡Ya ordené el depósito del Almacén!\n¡Ahora se puede guardar más!"}
+{"key": "keep/messages#952", "es": "¡Los objetos que consigas\nen el Coliseo van directo\nal Almacén!"}
+{"key": "keep/messages#953", "es": "¡El depósito del Almacén\nahora es más grande!\n¡Guarden todavía más!"}
+{"key": "keep/messages#954", "es": "¿No habrás dejado objetos guardados?\n¡Un objeto está para usarlo\na lo grande!"}
+{"key": "keep/messages#955", "es": "Agrandé el depósito del Almacén...\nAdiós, volcán... Desde hoy,\nesta es mi tierra."}
+{"key": "keep/messages#956", "es": "Trabajar no está tan mal...\nMe alegra serles útil a todos."}
+{"key": "keep/messages#957", "es": "¡Quien no haya venido por su carne\nde hoy, que no se olvide!"}
+{"key": "keep/messages#958", "es": "Dato curioso sobre la carne:\n¡hay muchas clases de carne!"}
+{"key": "keep/messages#959", "es": "Si dejas presionado el botón A\nal lanzar carne, sigues\ntira que tira."}
+{"key": "keep/messages#960", "es": "Aunque ya no quepa más, si es\nmi comida favorita,\n¡sigo comiendo!"}
+{"key": "keep/messages#961", "es": "¡El Campo de carne tiene carne nueva!\n¡A comer y comer para crecer!"}
+{"key": "keep/messages#962", "es": "¡La carne está bien, pero las verduras\ntambién! ¡Mejoran\nel entrenamiento!"}
+{"key": "keep/messages#963", "es": "Con la tierra que traje...\n¡nacerá carne nueva\nen el Campo de carne!"}
+{"key": "keep/messages#964", "es": "La carne suprema es la mejor...\nAl comerla te pones de buen humor."}
+{"key": "keep/messages#965", "es": "¡Carne bien cocida, recién hecha!\n¡Repartimos una al día\nen el Campo de carne!"}
+{"key": "keep/messages#966", "es": "Fui al Coliseo... pero parece que ahora\nno hay nadie en recepción\ny no se puede combatir."}
+{"key": "keep/messages#967", "es": "¡Parece que volvió GeoGreymon!\n¡El Coliseo está de vuelta!"}
+{"key": "keep/messages#968", "es": "Me dio hambre y fui al Restaurante\ndel este de la ciudad...\n¿Que está cerrado?"}
+{"key": "keep/messages#969", "es": "Guardromon, ¡dicen que es porque\nMeramon se fue a algún lado!"}
+{"key": "keep/messages#970", "es": "No puede ser...\n¿Me tocará aguantar con carne?\nAy, ay..."}
+{"key": "keep/messages#971", "es": "La comida del Restaurante es muy rica,\nquiero volver a comer ahí...\nMeramon, ¡regresa!"}
+{"key": "keep/messages#972", "es": "La cocina de Meramon de siempre...\n¡caliente y riquísima!\n¡Siento que me derrito!"}
+{"key": "keep/messages#973", "es": "¡Si quieres probar mis orgullosos\nplatos flameantes, te espero\nen el Restaurante!"}
+{"key": "keep/messages#974", "es": "¡Si quieres comer mis platos\nllenos de color,\npasa al Restaurante!"}
+{"key": "keep/messages#975", "es": "Mis platos congelados, bien friiíos...\nSi quieres comerlos,\nven al Restaurante, ¿eh?"}
+{"key": "keep/messages#976", "es": "¡Gracias al fuego de\nBlueMeramon ya podemos hacer\nplatos deliciosos!"}
+{"key": "keep/messages#977", "es": "Si quieres probar los platos\nde la hermosa Lilamon...\n¡ven al Restaurante!"}
+{"key": "keep/messages#978", "es": "¡El Pantano de Huesos Antiguos\ntiene nueva atracción!\n¡Vengan al Mirador de Cherry!"}
+{"key": "keep/messages#979", "es": "¡Pasen, pasen!\n¡El platillo especial del Parque\nConmemorativo del Abuelo!"}
+{"key": "keep/messages#980", "es": "Si quieres saber qué entrenamiento\nse te da mejor, ven arriba del hongo del\nPantano de Huesos Antiguos."}
+{"key": "keep/messages#981", "es": "¡Qué entrenamiento se te da mejor,\nte lo miro cuando quieras!\n¡Arriba del hongo!"}
+{"key": "keep/messages#982", "es": "¡Las populares cartas de Digimon\nsolo se consiguen en\nel Cañón Nocturno!"}
+{"key": "keep/messages#983", "es": "¡Todos los años, del 5 al 10,\nvenimos a vender a la ciudad!"}
+{"key": "keep/messages#984", "es": "¡Hoy vendemos al norte de la ciudad!\n¡Oferta por tiempo limitado,\nsolo del 5 al 10!"}
+{"key": "keep/messages#985", "es": "Busco tesoros en el Páramo de Grava.\nSi quieres tesoros,\nno dejes de aprovecharlo."}
+{"key": "keep/messages#986", "es": "Todos los años, del 15 al 20,\nbusco tesoros\nal norte de la ciudad."}
+{"key": "keep/messages#987", "es": "Hoy recibo pedidos al norte\nde la ciudad. ¡Por tiempo limitado,\ndel 15 al 20!"}
+{"key": "keep/messages#988", "es": "Tengo una casa de adivinación en\nel Cañón Nocturno. Si quieres saber\ntu suerte, ven cuando quieras."}
+{"key": "keep/messages#989", "es": "¡Todos los años, del 25 al 30,\nllevo mi servicio de adivinación\na la ciudad!"}
+{"key": "keep/messages#990", "es": "¡Hoy adivino la suerte al norte\nde la ciudad! ¡Por tiempo limitado,\ndel 25 al 30!"}
+{"key": "keep/messages#991", "es": "¡Al Digicomercio, en la salida oeste!\n¡Si quieres dinero,\nno te lo puedes perder!"}
+{"key": "keep/messages#992", "es": "¿Quieres dinero? Claro que sí, ¿no?\n¡Vamos a ganar dinero con\nel Digicomercio!"}
+{"key": "keep/messages#993", "es": "¡Hazte rico de golpe con\nel Digicomercio!\nNo se puede dejar... ¡Gajaja!"}
+{"key": "keep/messages#994", "es": "¡Ya abrió mi tienda de accesorios!\n¡Te espero en el sótano\nde la Casa de Jijimon!"}
+{"key": "keep/messages#995", "es": "¡Llegaron accesorios nuevos:\nCapa negra, Orejas de Guilmon\ny más!"}
+{"key": "keep/messages#996", "es": "¡Más accesorios nuevos:\nCámara antigua, Máscara de hockey\ny más!"}
+{"key": "keep/messages#997", "es": "¡Llegaron accesorios de moda:\nSombrero Soul, Cola de Bastemon\ny más!"}
+{"key": "keep/messages#998", "es": "¡Llegó lo último en accesorios:\nAstas de reno, Casco de samurái\ny más!"}
+{"key": "keep/messages#999", "es": "¡Llegaron accesorios nuevos:\nHoja shinobi, Bufanda de Renamon\ny más!"}
+{"key": "keep/messages#1000", "es": "¡Llegaron los últimos accesorios:\nGorro hamburguesa, Micrófono de pie\ny más!"}
+{"key": "keep/messages#1001", "es": "¡BIP! ¡SE PUEDEN RECARGAR\nDIGIRRECUERDOS! ¡EN EL SÓTANO\nDE LA CASA DE JIJIMON! ¡BIP!"}
+{"key": "keep/messages#1002", "es": "¡A cualquier lugar seguro!\n¡Transportes Birdra, en la salida\noeste de la ciudad!"}
+{"key": "keep/messages#1003", "es": "Es nuestraaa\ntiendaaa."}
+{"key": "keep/messages#1004", "es": "Jejeje...\n¡Vendo fruta y otras cosas en\nel callejón de la salida oeste!"}
+{"key": "keep/messages#1005", "es": "En el callejón de la salida oeste\ntengo una tienda secretaaa."}
+{"key": "keep/messages#1006", "es": "Si quieres mi programa de\ntratamiento, ven a la salida oeste\nde la ciudad... al callejón..."}
+{"key": "keep/messages#1007", "es": "¡Abrí una tienda de objetos\nde combate! ¡Ven a comprar\nal Depósito de Trenes!"}
+{"key": "keep/messages#1008", "es": "¡Llegaron potentes objetos de\ncombate! ¡Ojalá te sirvan en\nlas batallas difíciles!"}
+{"key": "keep/messages#1009", "es": "¡Los potentes objetos de combate\nsolo se consiguen en\nel Depósito de Trenes!"}
+{"key": "keep/messages#1010", "es": "Abrí un negocio en el Depósito\nde Trenes... Mi surtido es un orgullo.\nVen a verlo, ¿eh?"}
+{"key": "keep/messages#1011", "es": "¡BIP BIP BIP!\n¡BIIIP BIP BIP BIIIIIP!"}
+{"key": "keep/messages#1012", "es": "PARECE QUE ABRIÓ UNA TIENDA\nEN EL BUQUE.\n¡MUCHOS OBJETOS RAROS!"}
+{"key": "keep/messages#1013", "es": "Tengo una tienda en el Buque del Mar\nHelado... ¿Podrás encontrarla?"}
+{"key": "keep/messages#1014", "es": "Hago experimentos con medicinas\nal fondo del Laberinto de Alcantarillas.\nSi quieres mis medicinas, ven."}
+{"key": "keep/messages#1015", "es": "¡Tengo un negocio de guardaespaldas\nen el Túnel del Taladro!\n¡Puros guerreros fuertes!"}
+{"key": "keep/messages#1016", "es": "¡Tengo una taberna en el Túnel\ndel Taladro! ¡Si tienes tiempo,\nven a tomar algo!"}
+{"key": "keep/messages#1017", "es": "Si quieres una pista de\nDigievolución... Te espero...\nen el Túnel del Taladro..."}
+{"key": "keep/messages#1018", "es": "¡Cambio mis objetos por cartas raras!\n¡Te espero en la mansión\nde la Cueva Fluorescente!"}
+{"key": "keep/messages#1019", "es": "¡La máquina Rompetroncos del Pantano\nde Huesos Antiguos es “especial”,\njejeje!"}
+{"key": "keep/messages#1020", "es": "¡Si quieres entrenar solo la Velocidad,\nusa la máquina Esquivabombas\nde la Cueva Fluorescente!"}
+{"key": "keep/messages#1021", "es": "¡La máquina de golpes del Cañón\nNocturno es especial!\n¡Consigue un cuerpo de acero!"}
+{"key": "keep/messages#1022", "es": "¡La máquina Escalera 3D del Cañón\nNocturno es lo mejor para subir\nla Inteligencia!"}
+{"key": "keep/messages#1023", "es": "Es solo un rumor... pero dicen que\npescando en el Laberinto de\nAlcantarillas puede picar una diosa..."}
+{"key": "keep/messages#1024", "es": "Si quieres viajar a través del tiempo,\nven a la Torre del Reloj,\ndonde te espero."}
+{"key": "keep/messages#1025", "es": "La vida alegre, Mansión DoReMiFa♪\n¿Quieres empezar a disfrutar\nde la vida, geko?"}
+{"key": "keep/messages#1026", "es": "¡Si tienes algún problema,\nacude al encargado!\n¡Hace de todo, geko!"}
+{"key": "keep/messages#1027", "es": "¡Basuraaaa! ¡Denme basuraaa!\n¡Los espero en la Mansión DoReMiFa!"}
+{"key": "keep/messages#1028", "es": "Si quieres la receta, tralalá,\nven hasta acá,\n¡al gran caldero♪!"}
+{"key": "keep/messages#1029", "es": "Últimamente nadie me da basura...\nA este paso puede que me muera..."}
+{"key": "keep/messages#1030", "es": "¡Trabajo por horas en el callejón\nde la salida oeste! ¡Tengo cosas\nbuenas, así que ven!"}
+{"key": "keep/messages#1031", "es": "¡Ven por tu sueldo, geko!\nSi no vienes pronto,\nme lo quedo, geko~"}
+{"key": "keep/messages#1032", "es": "¡Ya puedes pagar la cuenta\nde la mercancía que compraste!"}
+{"key": "keep/messages#1033", "es": "Traje tesoros.\nVen a recogerlos cuando quieras."}
+{"key": "keep/messages#1034", "es": "¡Traje tesoros!\n¡Ven a recogerlos cuando tengas\ntiempo!"}
+{"key": "keep/messages#1035", "es": "¡Dicen que de noche Kabuterimon\nentrena en el bosque, toge!"}
+{"key": "keep/messages#1036", "es": "¡Dicen que en el piso 20 del Coliseo\nun Garudamon, que antes buscaba\ntesoros, gana sin parar!"}
+{"key": "keep/messages#1037", "es": "¿No habrá quien vigile el hielo\ndel fondo en mi lugar...?"}
+{"key": "keep/messages#1038", "es": "¡Ah, olvidé mis cosas de caligrafía...!"}
+{"key": "keep/messages#1039", "es": "¡Genial!\n¡¡Por fin pude nadar 100 metros!!"}
+{"key": "keep/messages#1040", "es": "¿Sabías? ¿Sabías?\nLa Tierra gira sobre sí misma."}
+{"key": "keep/messages#1041", "es": "La pasta de dientes es rica\nsi te la comes, ¿no?"}
+{"key": "keep/messages#1042", "es": "¡Ya me sale el salto doble cruzado!\n¿Soy genial o qué?"}
+{"key": "keep/messages#1043", "es": "¡Digital Monsters!\n¡Cómo me costó descargarlo!"}
+{"key": "keep/messages#1044", "es": "¡Digital Monsters es lo máximo!"}
+{"key": "keep/messages#1045", "es": "¡¿Eh?! ¡Ya todos iniciaron sesión!"}
+{"key": "keep/messages#1046", "es": "Je, je, je~\n¡Digievolucionó a Definitivo!"}
+{"key": "keep/messages#1047", "es": "Uf, qué duras las batallas.\nVolví a perder -_-"}
+{"key": "keep/messages#1048", "es": "¿Vieron ayer el patinaje?\n¿No es Mio súper linda?♪"}
+{"key": "keep/messages#1049", "es": "No te creas tanto solo porque\nvas a ballet. Me caes mal~"}
+{"key": "keep/messages#1050", "es": "¡Ah!\n¡Esa ropa está lindísima♪!"}
+{"key": "keep/messages#1051", "es": "Ya subí la foto de hace rato~\n¡Véanla todos~!"}
+{"key": "keep/messages#1052", "es": "Hoy no quiero ir a la academia..."}
+{"key": "keep/messages#1053", "es": "¿Encontraron al niño desaparecido?\nÉl jugaba este juego, ¿no?"}
+{"key": "keep/messages#1054", "es": "¡Sí!\n¡Digievolucionó a Biyomon!"}
+{"key": "keep/messages#1055", "es": "¿Eh...?\n¡Kei todavía no inicia sesión!"}
+{"key": "keep/messages#1056", "es": "Qué envidia~\nYo también quiero un Digimon~"}
+{"key": "keep/messages#1057", "es": "Oigan, oigan, ¿han oído hablar\ndel fenómeno de los perdidos?"}
+{"key": "keep/messages#1058", "es": "Mi novia, mi novia, qué pesada.\n¡¿Por qué tiene actividades del club?!"}
+{"key": "keep/messages#1059", "es": "¡Preséntame a mí también\nuna chica linda!"}
+{"key": "keep/messages#1060", "es": "Qué fastidio me da.\n¿No podría desaparecer?"}
+{"key": "keep/messages#1061", "es": "¡Ya casi tengo mi moto!\n¡¡Solo me falta cobrar un poco más!!"}
+{"key": "keep/messages#1062", "es": "¿Alguien va a Shinjuku\neste fin de semana?"}
+{"key": "keep/messages#1063", "es": "¿No hay muchas desapariciones\núltimamente? ¡Yo sí que\nquisiera perderme!"}
+{"key": "keep/messages#1064", "es": "¡Uy, jajaja! ¿No será esto...\nun “objeto de Digievolución”? Jajaja"}
+{"key": "keep/messages#1065", "es": "Ay, no, se volvió un Sukamon..."}
+{"key": "keep/messages#1066", "es": "¿Se gana dinero haciendo\njuegos como este?"}
+{"key": "keep/messages#1067", "es": "¿En GIGO pagan bien?\nSeguro que sí."}
+{"key": "keep/messages#1068", "es": "¡El concierto de BUZZ es genial!\n¡Yamazaki, te amo♪!"}
+{"key": "keep/messages#1069", "es": "El examen de práctica del otro día\nme fue fatal... ¡Es culpa de este juego!"}
+{"key": "keep/messages#1070", "es": "¡El chico del grupo B hoy anda con\nlentes♪! ¿Por qué? ¡Quiero saber!"}
+{"key": "keep/messages#1071", "es": "¡Ay, no, qué rica está esta crepa!\nVoy a engordar otra vez~"}
+{"key": "keep/messages#1072", "es": "¡¡Me intriga el profe de japonés!!\n¿¿Tendrá novia??"}
+{"key": "keep/messages#1073", "es": "¡A lo mejor el niño desaparecido\nresulta estar aquí!"}
+{"key": "keep/messages#1074", "es": "El presidente de GIGO tiene\npinta de galán, jajaja"}
+{"key": "keep/messages#1075", "es": "El heredero de GIGO es un encanto♪"}
+{"key": "keep/messages#1076", "es": "Ay, no, el examen es mañana..."}
+{"key": "keep/messages#1077", "es": "¡Kamemon, LOVE!"}
+{"key": "keep/messages#1078", "es": "¡Ir al trabajo en bici es lo máximo!\n¡¡Me convierto en el viento!!"}
+{"key": "keep/messages#1079", "es": "Director, qué fastidio~\nUsted solo estorba, vejestorio."}
+{"key": "keep/messages#1080", "es": "¡Hoy sí conquisto a la recepcionista!\n¿Qué? ¿Me toca visitar clientes...?"}
+{"key": "keep/messages#1081", "es": "Jugamos futsal en Ebisu\ndesde las 18:30~"}
+{"key": "keep/messages#1082", "es": "¡Bravo! ¡Salió el teléfono supremo\nde TONY! (Sobra el logo de la marca)"}
+{"key": "keep/messages#1083", "es": "¿Alguien puede conectarse\na los servidores de GIGO?"}
+{"key": "keep/messages#1084", "es": "¿Piden rescate? ¡Sálvenlo ya!\nEs el herederito de GIGO..."}
+{"key": "keep/messages#1085", "es": "¡Carne bien cocida, qué rico se ve!"}
+{"key": "keep/messages#1086", "es": "¡Guau! ¡¡Centarumon digievolucionó!!"}
+{"key": "keep/messages#1087", "es": "¿El fenómeno de los perdidos\nes real?"}
+{"key": "keep/messages#1088", "es": "No bajo de peso, ¡ay, quiero bajar!\nY lo digo mientras como dulces♪"}
+{"key": "keep/messages#1089", "es": "No, no, qué va a haber acoso.\nQuien da miedo eres tú\nal decir eso."}
+{"key": "keep/messages#1090", "es": "¡El almuerzo de hoy estuvo riquísimo!\n¡Vamos otra vez mañana!"}
+{"key": "keep/messages#1091", "es": "¡Al salir del trabajo, hoy también yoga,\njajaja! ¡Espérame, ídolo mío!"}
+{"key": "keep/messages#1092", "es": "Ay, se me secan los ojos...\nQue alguien me dé buena vista."}
+{"key": "keep/messages#1093", "es": "Está loco por Digimon...\n¡Oye! ¡Hazme caso a mí también!"}
+{"key": "keep/messages#1094", "es": "¡El secuestro es un delito!"}
+{"key": "keep/messages#1095", "es": "Decidido: cancelo GIGO."}
+{"key": "keep/messages#1096", "es": "¡La red de GIGO no sirve!\n¡Se corta demasiado!"}
+{"key": "keep/messages#1097", "es": "¿Hay alguna buena forma\nde criar Digimon?"}
+{"key": "keep/messages#1098", "es": "La caddie de hoy era demasiado linda.\nDefinitivamente, las jóvenes\nson lo mejor."}
+{"key": "keep/messages#1099", "es": "Andar en auto por el centro\nsí que es un lío. El diésel limpio\nparece buena idea."}
+{"key": "keep/messages#1100", "es": "¡A mi edad, tener que trabajar\nen fin de semana es impensable!"}
+{"key": "keep/messages#1101", "es": "Qué cara es la escuela de mi hija.\n¿La ponen a estudiar o a jugar...?"}
+{"key": "keep/messages#1102", "es": "No gano, pero no dejo la lotería.\n¡Los sueños no tienen precio!"}
+{"key": "keep/messages#1103", "es": "La Brecha Digital es obra de\nla Compañía GIGO, ¿no?"}
+{"key": "keep/messages#1104", "es": "Kenzou Kuga es la nueva presa\nde la prensa..."}
+{"key": "keep/messages#1105", "es": "¿El Dr. Petrov es famoso?"}
+{"key": "keep/messages#1106", "es": "A fin de cuentas, GIGO no es más\nque una empresa advenediza."}
+{"key": "keep/messages#1107", "es": "AMAGON... ¡lo aparté y no llega!\n¡Pues a jugar para desquitarme!"}
+{"key": "keep/messages#1108", "es": "No sé qué hacer de cena...\nY las verduras subieron de precio."}
+{"key": "keep/messages#1109", "es": "En la agenda de mi marido hay\nuna mujer misteriosa...\n¡No se lo perdono!"}
+{"key": "keep/messages#1110", "es": "Otra vez el viaje al extranjero.\nPresume demasiado cada vez\nque tomamos el té."}
+{"key": "keep/messages#1111", "es": "Ojalá le suban el sueldo\na mi marido~"}
+{"key": "keep/messages#1112", "es": "Qué alivio que la entrada\na la universidad saliera bien..."}
+{"key": "keep/messages#1113", "es": "¡Oye! ¿Qué es esta cuenta de luz?\n¡Si no hago más que usar internet!"}
+{"key": "keep/messages#1114", "es": "¡El director de GIGO es un\nirresponsable, con su hijo\ndesaparecido!"}
+{"key": "keep/messages#1115", "es": "Cómo odio a GIGO~"}
+{"key": "keep/messages#1116", "es": "Hay tantos sucesos terribles\nque me preocupa..."}
+{"key": "keep/messages#1117", "es": "Decreto: una semana sin Digimon.\nMi hijo está desconsolado."}
+{"key": "keep/messages#1118", "es": "¡Eso! ¡Otra vez digievolucionó!"}
+{"key": "keep/messages#1119", "es": "¡Que alguien me diga cómo educarlo\npara que gane Inteligencia!"}
+{"key": "keep/messages#1120", "es": "¿Cuál te gusta más,\nLeomon o Garurumon?"}
+{"key": "keep/messages#1121", "es": "No sale agua, ¿¿por qué??"}
+{"key": "keep/messages#1122", "es": "No puedo ver nada en la red.\nSin luz, qué aburrimiento~"}
+{"key": "keep/messages#1123", "es": "¡Papá, vuelve a salvo!"}
+{"key": "keep/messages#1124", "es": "¡Nunca había visto algo así!\n¡Todos los trenes están parados!"}
+{"key": "keep/messages#1125", "es": "¡Que vuelva la luz!"}
+{"key": "keep/messages#1126", "es": "No hay agua... o sea...\n¿no me puedo bañar? Qué horror..."}
+{"key": "keep/messages#1127", "es": "¡Desde la próxima semana\nsalimos más temprano de clases,\nqué suerte♪!"}
+{"key": "keep/messages#1128", "es": "¿¡De verdad no hay clases mañana!?"}
+{"key": "keep/messages#1129", "es": "¡¡Arreglen ya lo de la luz!!"}
+{"key": "keep/messages#1130", "es": "¿Lillymon o Rosemon?"}
+{"key": "keep/messages#1131", "es": "¡Qué importa salir a correr!\n¡Que suspendan las actividades\ndel club!"}
+{"key": "keep/messages#1132", "es": "Este país ya está acabado, ¿no?"}
+{"key": "keep/messages#1133", "es": "¿¡Quéee, sin agua!?\n¿Cuándo lo van a arreglar?"}
+{"key": "keep/messages#1134", "es": "¡Como sea, pero que salga agua,\npor favor!"}
+{"key": "keep/messages#1135", "es": "¡Qué incómodo es esto...!\n¡¡Hagan algo con la luz!!"}
+{"key": "keep/messages#1136", "es": "Quiero que a la luz de las velas\nme digan “estoy a tu lado”...\n¡Kyaaa!"}
+{"key": "keep/messages#1137", "es": "¡No puede ser!\n¡Con lo que me costó criarlo\nhasta aquí~!"}
+{"key": "keep/messages#1138", "es": "¿Sin agua y ahora sin luz?\n¿Estará bien el centro...?"}
+{"key": "keep/messages#1139", "es": "¡La Compañía GIGO\nes un verdadero fastidio!"}
+{"key": "keep/messages#1140", "es": "#Ahora: sin poder volver a casa.\n¡Devuelvan la luz!"}
+{"key": "keep/messages#1141", "es": "¡Mi teléfono no se conecta!"}
+{"key": "keep/messages#1142", "es": "¡En momentos así,\nal trabajo en bici♪!"}
+{"key": "keep/messages#1143", "es": "Demasiadas “causas desconocidas”,\njajaja."}
+{"key": "keep/messages#1144", "es": "¿Cuándo van a arreglar esto?\nNo puedo volver a casa..."}
+{"key": "keep/messages#1145", "es": "Dicen que el corte de agua\nabarca bastante~"}
+{"key": "keep/messages#1146", "es": "Apagón, sin agua, y ahora\nme nace la conciencia ecológica,\njajaja"}
+{"key": "keep/messages#1147", "es": "Agh, ni la regadera se puede usar..."}
+{"key": "keep/messages#1148", "es": "Ay, no, la grabación de hoy..."}
+{"key": "keep/messages#1149", "es": "Qué mal, no puedo volver a casa..."}
+{"key": "keep/messages#1150", "es": "Qué mal, mi mujer me dejó..."}
+{"key": "keep/messages#1151", "es": "¿Será que también esto\nes culpa de GIGO?"}
+{"key": "keep/messages#1152", "es": "Hoy mandaron a la gente a quedarse\nen casa. Yo llevo años así..."}
+{"key": "keep/messages#1153", "es": "Sin agua, lavar la ropa\nes un problema, ¿verdad?"}
+{"key": "keep/messages#1154", "es": "Toda la familia reunida alrededor\nde la olla. Esto también está bien, ¿no?"}
+{"key": "keep/messages#1155", "es": "¡Abrí la llave y salió puro óxido!"}
+{"key": "keep/messages#1156", "es": "¿Desde cuándo no había\nun corte de agua?"}
+{"key": "keep/messages#1157", "es": "¡Otra vez la Compañía GIGO!\nYa basta, por favor."}
+{"key": "keep/messages#1158", "es": "¡Los apagones son divertidos!"}
+{"key": "keep/messages#1159", "es": "Qué fastidio...\nMi papá me prohibió Digimon."}
+{"key": "keep/messages#1160", "es": "¡No puedo iniciar sesión en mixe!"}
+{"key": "keep/messages#1161", "es": "Las clases al aire libre\nestán bastante bien, ¿no?"}
+{"key": "keep/messages#1162", "es": "Últimamente todo es incómodo,\npero como que es divertido."}
+{"key": "keep/messages#1163", "es": "¡Sin clases!\nDe verdad que me alegra."}
+{"key": "keep/messages#1164", "es": "Dicen que alguien de mis amistades\nse perdió... ¡Qué miedo!"}
+{"key": "keep/messages#1165", "es": "Ay, no~\nMi querido Biyomon~"}
+{"key": "keep/messages#1166", "es": "Ya quiero ir a mis clases~"}
+{"key": "keep/messages#1167", "es": "La academia deja demasiada tarea~"}
+{"key": "keep/messages#1168", "es": "No hay escuela, pero sí actividades\ndel club. No tiene sentido."}
+{"key": "keep/messages#1169", "es": "Uy, quiero probar eso de “perderse”.\nEl fenómeno de los perdidos\nme da curiosidad~"}
+{"key": "keep/messages#1170", "es": "¡Qué fastidio!\n¡No puedo mandarle mensajes a Hina!"}
+{"key": "keep/messages#1171", "es": "Aun sin internet,\nquizá no esté tan mal."}
+{"key": "keep/messages#1172", "es": "Últimamente la familia se lleva mejor.\n¿Será idea mía?"}
+{"key": "keep/messages#1173", "es": "No hay clases, ¿adónde vamos hoy?"}
+{"key": "keep/messages#1174", "es": "¿Qué pasa cuando alguien se pierde?\nYo también quisiera desaparecer..."}
+{"key": "keep/messages#1175", "es": "¡No puedo mandar mensajes!\n¡¡Qué rabia!!"}
+{"key": "keep/messages#1176", "es": "¡¡#Ahora: vida ecológica!!"}
+{"key": "keep/messages#1177", "es": "¡Busquemos qué podemos hacer\nen momentos como este!"}
+{"key": "keep/messages#1178", "es": "¡Oigan! ¿Qué hace el gobierno?\n¡Así no se puede vivir!"}
+{"key": "keep/messages#1179", "es": "¡Es más, yo también quiero perderme!"}
+{"key": "keep/messages#1180", "es": "¡¡Arreglen ya el internet!!\n¿Esto se está enviando siquiera?"}
+{"key": "keep/messages#1181", "es": "¡¡Viva la vida ecológica!!"}
+{"key": "keep/messages#1182", "es": "GIGO es de lo más turbio..."}
+{"key": "keep/messages#1183", "es": "No hay luz ni gas...\nOjalá el mes que viene\nbajen las cuentas♪"}
+{"key": "keep/messages#1184", "es": "¡No puede ser! ¿¡Qué!? ¿“Perderse”?\nÚltimamente me preocupa el juego\nde mi hermano..."}
+{"key": "keep/messages#1185", "es": "La adicción a internet es\nuna enfermedad, ¿no?\nEmpezando por mí, jajaja"}
+{"key": "keep/messages#1186", "es": "Sigo trabajando sin parar...\n¿Es admirable o una tontería?"}
+{"key": "keep/messages#1187", "es": "¿No se notará que no me maquillé?\nSeguro que sí se nota~"}
+{"key": "keep/messages#1188", "es": "Aquí estoy, añorando los tiempos\nsin internet..."}
+{"key": "keep/messages#1189", "es": "¡Me preocupa, así que le prohibí\nel juego a mi hijo!"}
+{"key": "keep/messages#1190", "es": "La app de GIGO se veía sospechosa,\nasí que la borré de inmediato."}
+{"key": "keep/messages#1191", "es": "¡Analicemos bien la información!"}
+{"key": "keep/messages#1192", "es": "A estas alturas, lo que más miedo\nda son los rumores falsos..."}
+{"key": "keep/messages#1193", "es": "¡Con previsión no hay preocupación!\n¡Soy un modelo de ama de casa!"}
+{"key": "keep/messages#1194", "es": "Debí haber comprado comida\nde emergencia o algo así..."}
+{"key": "keep/messages#1195", "es": "No sé qué información es la correcta...\n¡Como sea, que lo arreglen pronto!"}
+{"key": "keep/messages#1196", "es": "Perderse en el juego, qué miedo.\nHice bien en no dárselo a mis hijos."}
+{"key": "keep/messages#1197", "es": "Comento por aquí: ¿se le curará así\na mi marido la adicción a internet?"}
+{"key": "keep/messages#1198", "es": "¡Ir a casa de mi abuela es como\nestar de vacaciones de verano!"}
+{"key": "keep/messages#1199", "es": "¿Están todos bien?"}
+{"key": "keep/messages#1200", "es": "El cielo se está poniendo horrible.\nMe preocupa."}
+{"key": "keep/messages#1201", "es": "¡Increíble, increíble!\n¡El cielo se abrió de par en par!"}
+{"key": "keep/messages#1202", "es": "¡Qué risa!\n¡Los Digimon pueden iniciar sesión♪!"}
+{"key": "keep/messages#1203", "es": "Todos...\n¿¡Qué va a pasar!?"}
+{"key": "keep/messages#1204", "es": "Ya quiero jugar con todos~"}
+{"key": "keep/messages#1205", "es": "¡Nunca había visto un cielo así!\nEs hermoso, pero da miedo."}
+{"key": "keep/messages#1206", "es": "Qué hermosura.\nEl cielo está alucinante~"}
+{"key": "keep/messages#1207", "es": "¡Uy, qué desierto!\n¡No queda más que combatir!"}
+{"key": "keep/messages#1208", "es": "¡Increíble! ¡¡El cielo se está\nrajando!!"}
+{"key": "keep/messages#1209", "es": "¡Esto está muy mal!\n¡¡En serio, mejor huyamos!!"}
+{"key": "keep/messages#1210", "es": "¡No es momento de quedarse en casa!\n¡El centro está demasiado peligroso!"}
+{"key": "keep/messages#1211", "es": "¡¡LLEGÓÓÓÓ!!\n¡¡EL FIN DEL MUNDO,\nPOR FIN LLEGÓÓÓÓ!!"}
+{"key": "keep/messages#1212", "es": "No, no, ¿quedarse en casa?\nSi todavía quieren hacer\nactividades del club..."}
+{"key": "keep/messages#1213", "es": "¿¡Lo viste, lo viste!?\n¡¡Ese cielo no puede ser!!"}
+{"key": "keep/messages#1214", "es": "¡Esto es gravísimo!\n¡Nunca había visto un cielo así!"}
+{"key": "keep/messages#1215", "es": "Las vías están llenas de gente...\nLos japoneses sacando fotos hasta\nen un momento así..."}
+{"key": "keep/messages#1216", "es": "¡¡El cielo impresiona,\npero la multitud también!!"}
+{"key": "keep/messages#1217", "es": "¡Uf! ¡Hay demasiada gente!\n¡Así no se puede volver a casa!"}
+{"key": "keep/messages#1218", "es": "Esto ya no es ninguna broma..."}
+{"key": "keep/messages#1219", "es": "¿Eh? ¿Una guerra...?\n¿¡En serio!?"}
+{"key": "keep/messages#1220", "es": "Qué gentío tan tremendo.\nEs como un festival..."}
+{"key": "keep/messages#1221", "es": "¿¡Viste eso!? El cielo se está\nabriendo... ¡Esto está muy mal!"}
+{"key": "keep/messages#1222", "es": "¡Un mono! ¡Descubrí un mono\ncon lentes de sol!"}
+{"key": "keep/messages#1223", "es": "O sea, esto es broma, ¿no?"}
+{"key": "keep/messages#1224", "es": "¡No puede ser!\nAl cielo le está pasando\nalgo imposible."}
+{"key": "keep/messages#1225", "es": "¿Adónde se supone que huyamos?\nDe esto no hay escapatoria."}
+{"key": "keep/messages#1226", "es": "¿¡Qué es ese cielo!? ¡¡Qué miedo!!\n¿Qué es ese color?"}
+{"key": "keep/messages#1227", "es": "Hay un mono con lentes de sol...\n¿El cielo se abre por los tiempos\nque corren?"}
+{"key": "keep/messages#1228", "es": "¡Es un atentado!\n¡Sin duda es un atentado\nde algún país!"}
+{"key": "keep/messages#1229", "es": "¿No es una película...?\n¿Esto es la realidad...?"}
+{"key": "keep/messages#1230", "es": "¡Maldición! ¿Cómo se les ocurre\nhuir en auto en un momento así?"}
+{"key": "keep/messages#1231", "es": "¿También esto es culpa de\nla Compañía GIGO?"}
+{"key": "keep/messages#1232", "es": "¡#Ahora: en el centro comercial!\n¡La policía está sofocando\ndisturbios!"}
+{"key": "keep/messages#1233", "es": "¿Causa desconocida...?\n¡Díganlo claro!"}
+{"key": "keep/messages#1234", "es": "¡Ese cielo parece mentira!\nQué color..."}
+{"key": "keep/messages#1235", "es": "¡Ayuda! ¿¡No han visto a mi hija!?\n¡Saya! ¿¡Dónde estás!?"}
+{"key": "keep/messages#1236", "es": "¿¡Es verdad que GIGO tiene\nalgo que ver!?"}
+{"key": "keep/messages#1237", "es": "¡Ay, no, qué miedo! ¿Qué hago?\nUn disturbio en el centro comercial..."}
+{"key": "keep/messages#1238", "es": "Hace rato peleaba en el piso 1\ny apareció alguien gritando:\n“¡Soy el bancho de las peleas!”."}
+{"key": "keep/messages#1239", "es": "¿Qué fue lo de hace rato?\n¿Está permitido meterse así\nen un combate? #Piso1"}
+{"key": "keep/messages#1240", "es": "¡Otra vez ese bancho de las peleas!\n¡Ahora dicen que apareció\nen el piso 20!"}
+{"key": "keep/messages#1241", "es": "Dicen que buscan a <n1001>,\nque va en lo más alto del ranking...\n¡Los de arriba dan miedo!"}
+{"key": "keep/messages#1242", "es": "¡Guau, la ciudad de los Digimon!\n¿Algún día la pondrán en el juego?"}
+{"key": "keep/messages#1243", "es": "¡Qué lindo el aire retro que se\nrespira en la ciudad!\nTiene su encanto, ¿no?"}
+{"key": "keep/messages#1244", "es": "¡Yo también quiero vivir en\nla Mansión DoReMiFa~!"}
+{"key": "keep/messages#1245", "es": "¿Por qué crece carne en un campo?\n¿Qué lógica tiene eso?"}
+{"key": "keep/messages#1246", "es": "¿A qué sabrá el Arroz frito\nardiente...?"}
+{"key": "keep/messages#1247", "es": "Quiero acariciar a un Digimon\naprendiz, todo peludito..."}
+{"key": "keep/messages#1248", "es": "Jijimon se parece un poquito\na mi abuelo..."}
+{"key": "keep/messages#1249", "es": "¡El Coliseo, visto desde fuera,\nes igualito a la Torre GIGO de acá!"}
+{"key": "keep/messages#1250", "es": "¡Oh, hay cada vez más clases\nde Digimon!"}
+{"key": "keep/messages#1251", "es": "¡La ciudad está muy animada!\n¡Esa es la famosa prosperidad!"}
+{"key": "keep/messages#1252", "es": "¡En qué gran ciudad se convirtió!"}
+{"key": "keep/messages#1253", "es": "¡Eso ya es la capital de\nlos Digimon! ¿Verdad?"}
+{"key": "keep/messages#1254", "es": "¡Guau! Qué increíble.\nLa ciudad donde viven los Digimon."}
+{"key": "keep/messages#1255", "es": "¡Es el Mundo Digital,\npero qué nostálgico!"}
+{"key": "keep/messages#1256", "es": "¡Qué bien!\n¡Yo también quiero vivir en\nla Mansión DoReMiFa!"}
+{"key": "keep/messages#1257", "es": "¿¡Un Campo de carne!?\nQué gracioso, ¿no?"}
+{"key": "keep/messages#1258", "es": "¿Es rico el Arroz frito ardiente?"}
+{"key": "keep/messages#1259", "es": "¿Habrá muchos Digimon aprendices?"}
+{"key": "keep/messages#1260", "es": "Yo también quiero un abuelo\ncomo Jijimon~"}
+{"key": "keep/messages#1261", "es": "¿Eh? ¿El Coliseo no se parece\na la Torre GIGO?"}
+{"key": "keep/messages#1262", "es": "¡Guau!\n¡Hay más clases de Digimon!"}
+{"key": "keep/messages#1263", "es": "La ciudad se ve distinta.\nSerá eso de la prosperidad..."}
+{"key": "keep/messages#1264", "es": "Seguro que los Digimon se sienten\nmuy a gusto aquí."}
+{"key": "keep/messages#1265", "es": "¡La capital de los Digimon!\n¡Qué bien! ¡Qué emoción!"}
+{"key": "keep/messages#1266", "es": "¿Llevas el Campo reductor de X?"}
+{"key": "keep/messages#1267", "es": "¡Cuidado con el hambre!\n¡Si no la atiendes, te mandan\nde vuelta a la entrada!"}
+{"key": "keep/messages#1268", "es": "¡Mucho cuidado con no llegar al baño!\n¡Si hay un accidente, quedas fuera\nal instante!"}
+{"key": "keep/messages#1269", "es": "¡No aguantes sin dormir!\nPor más que insistas, te mandan\nde vuelta al vestíbulo."}
+{"key": "keep/messages#1270", "es": "¡Los combates en la Montaña\nInfinita son en serio!\n¡No se puede huir!"}
+{"key": "keep/messages#1271", "es": "¡En la Montaña Infinita el tiempo\nde actividad es limitado!"}
+{"key": "keep/messages#1272", "es": "Para alargar el tiempo de actividad...\n¡recoge frutas dimensionales,\ncómelas y sobrevive!"}
+{"key": "keep/messages#1273", "es": "¡Los objetos de la Montaña\nInfinita son todos muy potentes!"}
+{"key": "keep/messages#1274", "es": "¡Recoge bien los objetos tirados,\nsin que te dé pereza!"}
+{"key": "keep/messages#1275", "es": "Dicen que en alguna parte hay un\npuesto de comida...\n¡y que ahí puedes recuperarte!"}
+{"key": "keep/messages#1276", "es": "¡Con el Piloto infinito podrás\nvolver al vestíbulo desde\ncualquier parte!"}
+{"key": "keep/messages#1277", "es": "¡Si el enemigo parece fuerte,\nno te arriesgues!\nAquí hay puros rivales duros..."}
+{"key": "keep/messages#1278", "es": "Cuando juntes dinero, una opción\nes volver al vestíbulo\na comprar objetos."}
+{"key": "keep/messages#1279", "es": "¡Si te pierdes por caminos parecidos,\nfíjate en el número del mapa!"}
+{"key": "keep/messages#1280", "es": "Si pierdes un combate, vuelves\nal vestíbulo, ¡así que los objetos\nde recuperación son clave!"}
+{"key": "keep/messages#1281", "es": "Si fallas y te mandan al vestíbulo...\npierdes objetos y dinero~"}
+{"key": "keep/messages#1282", "es": "Si encuentras objetos raros,\ntráemelos, ¿sí~?"}
+{"key": "keep/messages#1283", "es": "¿Cuántos pisos tendrá\nla Montaña Infinita...?"}
+{"key": "keep/messages#1284", "es": "¡Si tu compañero tiene el\nAnticuerpo X, no hay problema sin\nel Campo reductor de X!"}
+{"key": "keep/messages#1285", "es": "¡Creo que tú podrás detener\na Yggdrasill!"}
+{"key": "keep/messages#1286", "es": "Los objetos de la Montaña Infinita\nreaparecen con solo ir y volver\nentre mapas."}
+{"key": "keep/messages#1287", "es": "¡Nunca está de más cuidar bien\nel estado de tu compañero!"}
+{"key": "keep/messages#1288", "es": "Dicen que al fondo hay un Digimon\ntremendo... ¡Brrr!"}
+{"key": "keep/messages#1289", "es": "Hay pisos con trampas, ¡pero si\npiensas con calma, los superas!"}
+{"key": "keep/messages#1290", "es": "¡Si ves un letrero, revísalo!\n¿Quizá tenga una pista?"}
+{"key": "keep/messages#1291", "es": "¡En la Montaña Infinita también\nse puede pescar!\n¿Qué peces habrá~?"}
+{"key": "keep/messages#1292", "es": "En la Montaña Infinita, cada piso\ntiene su propio mapa."}
+{"key": "keep/messages#1293", "es": "¡Si tu Digimon se lastima, no lo dejes así!\n¡Si se enferma, los mandan\nde vuelta!"}
+{"key": "keep/messages#1294", "es": "En el vestíbulo también puedes usar\nel Digialmacén. ¡Prueba con distintos\nDigimon!"}
+{"key": "keep/messages#1295", "es": "Aunque pelees en la Montaña\nInfinita... por desgracia,\ntu Digimon no crece."}
+{"key": "keep/messages#1296", "es": "¡En los combates de la Montaña\nInfinita se pueden aprender\nhabilidades!"}
+{"key": "keep/messages#1297", "es": "¡Vamos, vamos!\n¡El destino de este mundo\nestá en tus manos!"}
+{"key": "keep/messages#1298", "es": "¿Qué trampas tendrá el siguiente\nmapa? ¡Qué emoción~!"}
+{"key": "keep/messages#1299", "es": "Yggdrasill es malvado.\nNosotros no hemos hecho nada..."}
+{"key": "keep/messages#1300", "es": "Los Caballeros Reales...\nson de temer. Ten cuidado."}
+{"key": "keep/messages#1301", "es": "En la Montaña Infinita no se\nconsigue caña de pescar,\nasí que tráela de afuera."}
+{"key": "keep/messages#1302", "es": "¿Qué tal? ¿Va bien la investigación?\nAvanza con cuidado~"}
+{"key": "keep/messages#1303", "es": "¡Si tu compañero es un Digimon con\nAnticuerpo X, no hace falta el\nCampo reductor de X!"}
+{"key": "keep/messages#1304", "es": "Cuando tengas la bolsa llena,\n¡usa lo que puedas antes\nde tirar nada!"}
+{"key": "keep/messages#1305", "es": "Los Digimon que rondan la Montaña\nInfinita no tienen sentimientos..."}
+{"key": "keep/messages#1306", "es": "Si comes pescado de la Montaña\nInfinita, no solo te llena..."}
+{"key": "keep/messages#1307", "es": "¡Te suben las estadísticas!\nPero cuidado, que al salir\nvuelven a como estaban."}
+{"key": "keep/messages#1308", "es": "¡El Gimnasio de la ciudad o el Coliseo!\n¿¡En cuál entreno!?"}
+{"key": "keep/messages#1309", "es": "¡Nuestro ícono es una señal\nimportante! ¡Si lo ves,\nresponde con tu Digivice!"}
+{"key": "keep/messages#1310", "es": "¡Nuestra Digievolución depende\ndel entrenador!"}
+{"key": "keep/messages#1311", "es": "No me gustan las órdenes a gritos.\n¡Dan ganas de ignorarlas!"}
+{"key": "keep/messages#1312", "es": "¡Siendo Aprendiz,\nno se sale de la ciudad!\n¡Así se está a salvo y en paz!"}
+{"key": "keep/messages#1313", "es": "¡Si comes, sube el peso!\n¡Humanos y Digimon, igual!"}
+{"key": "keep/messages#1314", "es": "¡Cuando no sabes dónde está el baño,\nel baño portátil al rescate!"}
+{"key": "keep/messages#1315", "es": "¡Si hay un Digimon que te da\ndesventaja, rodearlo es\nel estilo Digimon!"}
+{"key": "keep/messages#1316", "es": "¡Yo soy de mañanas! ¿Y tú?\n¡Eso depende del tipo de Digimon!"}
+{"key": "keep/messages#1317", "es": "¡Sin PM no salen las habilidades!\n¡Cuidado con quedarte sin PM!"}
+{"key": "keep/messages#1318", "es": "¿¡Dicen que si crías bien a tu\nDigimon sube el Nivel de\ndecodificación!?"}
+{"key": "keep/messages#1319", "es": "¡Con el Digicomercio,\na ganar en grande!"}
+{"key": "keep/messages#1320", "es": "¡Si hay heridas! ¡Enseguida!\n¡A la Clínica Ángel, al este\nde la ciudad!"}
+{"key": "keep/messages#1321", "es": "Si tu compañero tiene mala Disciplina,\nrechaza objetos como si nada.\n¡Así es el estilo Digimon!"}
+{"key": "keep/messages#1322", "es": "Si pasas mucho tiempo en un terreno\nque no le va, ¡tu compañero se enferma!"}
+{"key": "keep/messages#1323", "es": "Para poder darle más órdenes a tu\nDigimon, ¡sube la Inteligencia!"}
+{"key": "keep/messages#1324", "es": "¡Pelear sin haber dormido es\npeligroso! ¡Te puedes lastimar!"}
+{"key": "keep/messages#1325", "es": "¡Si nos educas bieeen,\npodemos avisar con tiempo\nque queremos ir al baño!"}
+{"key": "keep/messages#1326", "es": "Dicen que si no llegas al baño sube\nel indicador de la temible “Maldición”.\n¿Qué pasará si llega al MÁX.?"}
+{"key": "keep/messages#1327", "es": "Las habilidades se aprenden\npeleando, ¡y a veces también\nentrenando!"}
+{"key": "keep/messages#1328", "es": "¡Lo que no puedas cargar,\ndéjalo en el Almacén!"}
+{"key": "keep/messages#1329", "es": "La habilidad del Nivel de\ndecodificación influye un poquito\nen el despertar~"}

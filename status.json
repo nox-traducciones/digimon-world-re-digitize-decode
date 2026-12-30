@@ -4,12 +4,12 @@
  "stage": "Piloto",
  "version": null,
  "lines": 52399,
- "done": 4111,
+ "done": 4874,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 4040,
-   "done": 3302,
+   "done": 4040,
    "common": true
   },
   {
@@ -27,7 +27,7 @@
   {
    "name": "Historia",
    "lines": 39874,
-   "done": 394,
+   "done": 419,
    "common": true
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "7,8 %"
+   "note": "9,3 %"
   },
   {
    "n": 7,

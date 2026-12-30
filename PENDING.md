@@ -17,6 +17,12 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 - [ ] Ficha de Sashenka: falta; se hace antes de Historia.
 - [ ] Clases del jugador (`keep/system#7500` a `#7530`): van como conceptos, para no marcar género («Ruptura», «Guardia», «Hechicería»). La más dudosa, `#7518`: «Servicio».
 
+### De los lotes 008 a 011
+
+- [ ] Nombres de objetos y accesorios que ya salen en `keep/messages` y todavía no tienen fila en el glosario: accesorios (`#995` a `#1000`), discos y otros objetos (`#926` a `#942`, `#1085`, `#1272`, `#1276`, `#1314`). Se fijan al traducir Objetos y equipo, y estas líneas se igualan.
+- [ ] `keep/messages#1032`: «¡Ya puedes pagar la cuenta de la mercancía que compraste!»; no está claro a qué función del juego se refiere 精算.
+- [ ] `keep/messages#1042`: ハヤブサ → «salto doble cruzado», de cuerda; el parche dice «somersault» (voltereta).
+
 ## Para la prueba en el juego
 
 Se deciden al ver la pantalla.
@@ -84,3 +90,30 @@ Líneas delicadas (E-23): la solución ya está puesta y es provisional.
 - [ ] `keep/messages#477` (delicadas, referencia): «The sea sure is a big place... Hey! What do you think you're looking at?!» → «La maaar estaba sereeena... ¡¿Y tú qué miras, eh?!». El japonés canta una canción infantil sobre el mar y se corta al ver que lo miran; aquí canta una nuestra. Alternativa, con la letra japonesa: «El maaar, qué ancho eees... ¡¿Y tú qué miras, eh?!».
 - [ ] `keep/messages#512`, `#513`, `#514` (delicadas, muletilla): «toge» → «toge», igual que «bake»: sale de *Togemon*, va donde la pone el original, en minúscula, después de una coma y dentro de los signos («¡Adelante, toge!»). Se repite en `map/tow46` y en otros textos; si se aprueba, `#299` («Togueee...») pasaría a «Togeee...». Alternativa: «togue», que se lee como en japonés pero se aleja del nombre.
 - [ ] `keep/messages#521`, `#522`, `#523`, `#531`, `#539` (delicadas, referencia): なう («now», la moda de Twitter en Japón; el parche usa etiquetas como «#AkihoIsAboutToFall») → «#Ahora: ...» al comienzo, como en las redes de Latinoamérica: «#Ahora: Akiho se cayó♪», y la respuesta, «¡Nada de “#ahora♪”!». En `#521` manda el japonés: ya se cayó. Serviría igual en `#605` y `#1232`, sin traducir. Alternativa: «en vivo» («Akiho en el suelo, en vivo♪»), que suena más a video.
+
+### interfaz-008
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/messages#685` (delicadas, referencia): «The sea is such a vast and huge place... Such a scenery!» → «La maaar estaba sereeena, serena estaba la maaar... ¡lalalá!». Es la misma canción infantil japonesa de `keep/messages#477` y va la misma canción nuestra; si cambia una, cambia la otra. Alternativa, con la letra japonesa: «El maaar, qué ancho eees, qué graaande... ¡lalalá!».
+- [ ] `keep/messages#694` (delicadas, juego de palabras): «I don't just like it, I really love it! L-O-V-E! Get it?» → «Ni me canta ni me espanta... ¡Me encanta! ¡¿Entiendes?!». El japonés descarta dos palabras que suenan igual que «me gusta» (*suki*: hueco y arado); aquí se descartan dos que suenan parecido a «me encanta», que es lo que dice `#693`. Alternativa: «Ni encanto, ni en canto... ¡Me encanta! ¡¿Entiendes?!».
+- [ ] `keep/messages#719` (delicadas, juego de palabras): «Green as far as the eye can see! It's a grasshopper-like green though...» → «¡Verde hasta donde alcanza la vista! Aunque, más que verde, es verdín...». El japonés no habla de saltamontes: pasa de *midori* (verde) a *midorimushi*, un microbio de agua estancada; el verdín es la capa verde de esas aguas y también sale de «verde». Alternativa: «Aunque es un verde microbio...».
+- [ ] `keep/messages#762` (delicadas, referencia): «I suddenly started sweating. I need to drink something!» → «¡Me dieron ganas de beber un Patorade!». El japonés le cambia el comienzo a *Pocari Sweat*, una bebida deportiva de allá; aquí se hace lo mismo con una que se conoce en Latinoamérica. Alternativa, con la marca japonesa: «un Dokkari Sweat».
+
+### interfaz-009
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/messages#809` (delicadas, muletilla): «H...U...N...G...R..Y... Geko...» → «Ten... go... ham... ...bre... geko...». «Geko» sale de *Gekomon* y queda igual, como «bake»; así está también en `#1025`, `#1026` y `#1031`, y se repite mucho en `map/fie02`. Alternativa: «glup», la muletilla oficial de *Time Stranger*, que habría que poner en todas.
+- [ ] `keep/messages#882` (delicadas, juego de palabras): «Oho...it's rare for me to receive guests... Welcome...» → «UGO... A VISITA RARA... BUENA CARA...». El japonés deforma un dicho de los comercios (que lleguen clientes por miles) para hablar de una visita poco común; aquí se deforma «a mal tiempo, buena cara». Alternativa: «UGO... RARA VISITA... BIENVENIDA...».
+- [ ] `keep/messages#901` (delicadas, referencia): «It's no use hiding in that huge train! I'll find you!» → «¡Esconderte en ese trenzote es inútil, inútil, inútiiil! ¡Ora, oraaa!». El japonés junta los dos gritos de *JoJo's Bizarre Adventure*, «muda, muda» (inútil) y «ora, ora»: el primero se traduce porque es parte de la frase, y el segundo queda como grito. Alternativa, sin la segunda referencia: «¡Toma, toma!».
+
+### interfaz-010
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/messages#1057`, `#1063` (delicadas, término): «lost phenomenon», «get lost» (ロスト) → «el fenómeno de los perdidos» y «perderse»: «¿han oído hablar del fenómeno de los perdidos?», «¡Yo sí que quisiera perderme!». Según una noticia del juego (`keep/news_texts#9`), la palabra viene de «perder» la conexión con el mundo real; «perderse» sirve para eso, para meterse demasiado en un juego, para desaparecer y para el chiste de querer escaparse. Vale también para `#1087`, `#1164`, `#1169`, `#1174`, `#1179`, `#1184` y `#1196`, que ya lo llevan; si se aprueba, falta su fila en el glosario. Alternativa: «el fenómeno de la desconexión» y «desconectarse», que se confunde con cerrar sesión.
+
+### interfaz-011
+
+- [ ] `keep/messages#1169` (delicadas, término): «Hey, I want to try getting lost. I'm curious about the "lost phenomenon".» → «Uy, quiero probar eso de “perderse”. El fenómeno de los perdidos me da curiosidad~». Mismo término que en `interfaz-010`: se decide junto con `#1057`. Alternativa: «Uy, quiero probar eso de “desconectarse”. El fenómeno de la desconexión me da curiosidad~».
