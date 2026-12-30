@@ -130,3 +130,9 @@ map/fie07#11.100
 map/fie07#32.500
 map/for06#6.500
 map/for06#26.100
+keep/item_names#241
+keep/item_names#250
+keep/skill_names#128
+keep/skill_names#162
+keep/skill_names#184
+keep/skill_names#218

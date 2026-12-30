@@ -211,24 +211,24 @@ La nota es el tipo en japonés. En la oficial, el tipo va detrás y en minúscul
 
 ### Ataques
 
-El español sale del nombre japonés, no del inglés del parche: por eso a veces no se parece a él. Las mayúsculas internas están tal como en la oficial (ver PENDING.md, bloque 1).
+El español sale del nombre japonés, no del inglés del parche: por eso a veces no se parece a él. Mayúscula solo en la primera palabra y en los nombres propios, aunque la oficial varíe [DECISIONS 2026-12-29].
 
 | Inglés | Español | Fuente | Nota |
 |---|---|---|---|
-| Ultra Stink Spray | Chorro Superapestoso | oficial (G-1), 2026-12-29 | en la oficial, *Super Stinky Jet* |
+| Ultra Stink Spray | Chorro superapestoso | oficial (G-1), 2026-12-29 | en la oficial, *Super Stinky Jet* |
 | Cog Crusher | Aplastaengranajes | oficial (G-1), 2026-12-29 |  |
 | Cheese Bomb | Bomba de queso | oficial (G-1), 2026-12-29 |  |
 | Pepper Breath | Flama bebé | oficial (G-1), 2026-12-29 |  |
 | Armored Arrow | Flecha cursor | oficial (G-1), 2026-12-29 | en la oficial, *Pointer Arrow* |
 | Horn Blaster | Disparo sagrado | oficial (G-1), 2026-12-29 | en la oficial, *Holy Shot* |
 | Seed Blast | Salva de semillas | oficial (G-1), 2026-12-29 |  |
-| Boom Bubble | Disparo Aéreo | oficial (G-1), 2026-12-29 | en la oficial, *Air Shot* |
+| Boom Bubble | Disparo aéreo | oficial (G-1), 2026-12-29 | en la oficial, *Air Shot* |
 | Demi Darts | Demidardos | oficial (G-1), 2026-12-29 |  |
-| Blue Blaster | Fuego Pequeño | oficial (G-1), 2026-12-29 |  |
-| Goburi Strike | Golpe de Duende | oficial (G-1), 2026-12-29 | en la oficial, *Goblin Strike* |
+| Blue Blaster | Fuego pequeño | oficial (G-1), 2026-12-29 |  |
+| Goburi Strike | Golpe de duende | oficial (G-1), 2026-12-29 | en la oficial, *Goblin Strike* |
 | Metal Cannon | Cañón de metal | oficial (G-1), 2026-12-29 |  |
 | Vee Headbutt | Cabezazo de Veemon | oficial (G-1), 2026-12-29 | en la oficial, *Veemon Headbutt* |
-| Shiny Ring | Anillo Brillante | oficial (G-1), 2026-12-29 |  |
+| Shiny Ring | Anillo brillante | oficial (G-1), 2026-12-29 |  |
 | Super Shocker | Súper trueno | oficial (G-1), 2026-12-29 |  |
 | Spiral Twister | Espiral mágico | oficial (G-1), 2026-12-29 |  |
 | Burning Fist | Puño ardiente | oficial (G-1), 2026-12-29 |  |
@@ -238,29 +238,29 @@ El español sale del nombre japonés, no del inglés del parche: por eso a veces
 | Lightning Paw | Garra eléctrica | oficial (G-1), 2026-12-29 |  |
 | Nova Blast | Megallama | oficial (G-1), 2026-12-29 | en la oficial, *Mega Flame* |
 | Sunshine Beam | Rayo de sol | oficial (G-1), 2026-12-29 |  |
-| Spiral Blow | Soplo Espiral | oficial (G-1), 2026-12-29 |  |
+| Spiral Blow | Soplo espiral | oficial (G-1), 2026-12-29 |  |
 | Nume-Sludge | Nume lodos | oficial (G-1), 2026-12-29 | en la oficial, *Poop Toss*; la oficial, para el mismo nombre japonés de *Party Time* |
 | Fist of the Beast King | Golpe del Rey Bestia | oficial (G-1), 2026-12-29 |  |
 | Pyro Blaster | Llama extenuante | oficial (G-1), 2026-12-29 | en la oficial, *Exhaust Flame* |
 | Hand of Fate | Nudillos celestiales | oficial (G-1), 2026-12-29 | en la oficial, *Heaven's Knuckle* |
-| Touch of Evil | Garra Mortal | oficial (G-1), 2026-12-29 | en la oficial, *Death Claw* |
-| Frozen Claw | Garra Congelada | oficial (G-1), 2026-12-29 | en la oficial, *Frost Claw* |
+| Touch of Evil | Garra mortal | oficial (G-1), 2026-12-29 | en la oficial, *Death Claw* |
+| Frozen Claw | Garra congelada | oficial (G-1), 2026-12-29 | en la oficial, *Frost Claw* |
 | Hyper Smell | Hiperolor | oficial (G-1), 2026-12-29 |  |
 | Electro Shocker | Electrochoque | oficial (G-1), 2026-12-29 |  |
 | Meteor Wing | Meteoros fugaces | oficial (G-1), 2026-12-29 |  |
 | Party Time | Nume lodos | oficial (G-1), 2026-12-29 | en la oficial, *Poop Toss* |
-| Ultimate Sacrifice | Vivo o Muerto | oficial (G-1), 2026-12-29 | en la oficial, *Dead or Alive* |
+| Ultimate Sacrifice | Vivo o muerto | oficial (G-1), 2026-12-29 | en la oficial, *Dead or Alive* |
 | Hearts Attack | Ataque de corazones | oficial (G-1), 2026-12-29 |  |
 | Lila Shower | Ducha de Lila | oficial (G-1), 2026-12-29 |  |
-| Winning Knuckle | Puño Vencedor | oficial (G-1), 2026-12-29 |  |
-| Grisly Wing | Asalto Nocturno | oficial (G-1), 2026-12-29 | en la oficial, *Night Raid* |
-| Spiking Strike | Golpe de Púas | oficial (G-1), 2026-12-29 |  |
+| Winning Knuckle | Puño vencedor | oficial (G-1), 2026-12-29 |  |
+| Grisly Wing | Asalto nocturno | oficial (G-1), 2026-12-29 | en la oficial, *Night Raid* |
+| Spiking Strike | Golpe de púas | oficial (G-1), 2026-12-29 |  |
 | Gate of Destiny | Puerta celestial | oficial (G-1), 2026-12-29 | en la oficial, *Heaven's Gate* |
-| Darkness Wave | Oleada de Oscuridad | oficial (G-1), 2026-12-29 |  |
+| Darkness Wave | Oleada de oscuridad | oficial (G-1), 2026-12-29 |  |
 | Lightning Javelin | Jabalina de trueno | oficial (G-1), 2026-12-29 |  |
-| Atomic Blaster | Cañones Atómicos | oficial (G-1), 2026-12-29 |  |
+| Atomic Blaster | Cañones atómicos | oficial (G-1), 2026-12-29 |  |
 | Wolf Claw | Garras de lobo | oficial (G-1), 2026-12-29 |  |
-| Celestial Arrow | Flecha Celestial | oficial (G-1), 2026-12-29 |  |
+| Celestial Arrow | Flecha celestial | oficial (G-1), 2026-12-29 |  |
 | Dark Side Attack | Ataque de exterminio | oficial (G-1), 2026-12-29 | en la oficial, *Eradication Attack* |
 | Giga Blaster | Gigadestructor | oficial (G-1), 2026-12-29 | en la oficial, *Giga Destroyer*; ギガデストロイヤー (`#88` y `#132`) |
 | Horn Buster | Cuerno mortal | oficial (G-1), 2026-12-29 |  |
@@ -268,32 +268,32 @@ El español sale del nombre japonés, no del inglés del parche: por eso a veces
 | Concert Crush | Serenata de amor | oficial (G-1), 2026-12-29 | en la oficial, *Love Serenade* |
 | Kahuna Waves | Océano de amor | oficial (G-1), 2026-12-29 | en la oficial, *Ocean Love* |
 | Terra Force | Terra Force | oficial (G-1), 2026-12-29 |  |
-| Phantom Pain | Dolor Fantasma | oficial (G-1), 2026-12-29 |  |
+| Phantom Pain | Dolor fantasma | oficial (G-1), 2026-12-29 |  |
 | Double Impact | Balas de doble impacto | oficial (G-1), 2026-12-29 |  |
-| Pandemonium Lost | Pandemonio Perdido | oficial (G-1), 2026-12-29 |  |
-| Dark Prominence | Prominencia Oscura | oficial (G-1), 2026-12-29 |  |
-| Dark Roar | Gruñido Oscuro | oficial (G-1), 2026-12-29 |  |
+| Pandemonium Lost | Pandemonio perdido | oficial (G-1), 2026-12-29 |  |
+| Dark Prominence | Prominencia oscura | oficial (G-1), 2026-12-29 |  |
+| Dark Roar | Gruñido oscuro | oficial (G-1), 2026-12-29 |  |
 | Lion Slash | Cuchillada de león | oficial (G-1), 2026-12-29 |  |
-| Thorn Whip | Látigo de Púas | oficial (G-1), 2026-12-29 |  |
+| Thorn Whip | Látigo de púas | oficial (G-1), 2026-12-29 |  |
 | Supreme Cannon | Cañón supremo | oficial (G-1), 2026-12-29 |  |
 | Glorious Burst | Estallido glorioso | oficial (G-1), 2026-12-29 |  |
-| Full Moon Blaster | Detonador de Luna Llena | oficial (G-1), 2026-12-29 |  |
-| Lightning Joust | Justa de Relámpago | oficial (G-1), 2026-12-29 |  |
+| Full Moon Blaster | Detonador de luna llena | oficial (G-1), 2026-12-29 |  |
+| Lightning Joust | Justa de relámpago | oficial (G-1), 2026-12-29 |  |
 | Metal Wolf Claw | Aliento gélido | oficial (G-1), 2026-12-29 | en la oficial, *Freezing Breath* |
-| Demon's Disaster | Desastre Demoníaco | oficial (G-1), 2026-12-29 | en la oficial, *Demonic Disaster* |
-| Terra Destroyer | Terra Force Oscura | oficial (G-1), 2026-12-29 | en la oficial, *Dark Terra Force* |
+| Demon's Disaster | Desastre demoníaco | oficial (G-1), 2026-12-29 | en la oficial, *Demonic Disaster* |
+| Terra Destroyer | Terra Force oscura | oficial (G-1), 2026-12-29 | en la oficial, *Dark Terra Force* |
 | Pendragon's Glory | Gloria de Pendragón | oficial (G-1), 2026-12-29 |  |
 | Giga Blaster | Gigabláster | oficial (G-1), 2026-12-29 | ギガブラスター (solo `#128`): el parche usa el mismo inglés para dos ataques |
 | Starlight Explosion | Explosión de luz estelar | oficial (G-1), 2026-12-29 |  |
-| Banana Slip | Cáscara de Plátano | oficial (G-1), 2026-12-29 |  |
+| Banana Slip | Cáscara de plátano | oficial (G-1), 2026-12-29 |  |
 | Strike of the Seven Stars | Séptimo cielo | oficial (G-1), 2026-12-29 |  |
 | Darkness Zone | Zona de oscuridad | oficial (G-1), 2026-12-29 |  |
 | Destruction Grenade | Granada de destrucción | oficial (G-1), 2026-12-29 |  |
 | Thunder Blast | Espada espiral | oficial (G-1), 2026-12-29 | en la oficial, *Spiral Sword* |
-| Marching Fishes | Pececitos en Marcha | oficial (G-1), 2026-12-29 |  |
+| Marching Fishes | Pececitos en marcha | oficial (G-1), 2026-12-29 |  |
 | Harpoon Torpedo | Arpón vulcán | oficial (G-1), 2026-12-29 |  |
 | Vulcan's Hammer | Martillo vulcán | oficial (G-1), 2026-12-29 |  |
-| Arctic Blizzard | Ventisca Ártica | oficial (G-1), 2026-12-29 |  |
+| Arctic Blizzard | Ventisca ártica | oficial (G-1), 2026-12-29 |  |
 | Ice Blast | Flecha de hielo | oficial (G-1), 2026-12-29 |  |
 | Poison Ivy | Hiedra venenosa | oficial (G-1), 2026-12-29 |  |
 | Needle Spray | Danza de espinas | oficial (G-1), 2026-12-29 |  |
@@ -301,58 +301,58 @@ El español sale del nombre japonés, no del inglés del parche: por eso a veces
 | All Delete | Borrar todo | oficial (G-1), 2026-12-29 |  |
 | Sieg Saber | Sable Zeig | oficial (G-1), 2026-12-29 | en la oficial, *Zeig Saber* |
 | Flower Cannon | Cañón de flor | oficial (G-1), 2026-12-29 |  |
-| Puppy Howling | Aullido de Cachorro | oficial (G-1), 2026-12-29 | en la oficial, *Puppy Howl* |
-| Fire Breath | Aliento de Fuego | oficial (G-1), 2026-12-29 | también el ataque básico `keep/finisher_names#1` |
-| Nuclear Laser | Láser Nuclear | oficial (G-1), 2026-12-29 |  |
+| Puppy Howling | Aullido de cachorro | oficial (G-1), 2026-12-29 | en la oficial, *Puppy Howl* |
+| Fire Breath | Aliento de fuego | oficial (G-1), 2026-12-29 | también el ataque básico `keep/finisher_names#1` |
+| Nuclear Laser | Láser nuclear | oficial (G-1), 2026-12-29 |  |
 | X-Laser | Láser Vee | oficial (G-1), 2026-12-29 | en la oficial, *Vee Laser* |
 | Scissor Arms | Tenazas cortantes | oficial (G-1), 2026-12-29 | en la oficial, *Scissor Claw* |
 | Hunting Cannon | Cañón de caza | oficial (G-1), 2026-12-29 |  |
 | Nightmare Syndrome | Síndrome de pesadilla | oficial (G-1), 2026-12-29 |  |
 | Cherry Bomb | Cerezas bomba | oficial (G-1), 2026-12-29 |  |
 | Shining Gold Solar Storm | Tormenta solar dorada | oficial (G-1), 2026-12-29 |  |
-| Terror's Cluster | Grupo de Terror | oficial (G-1), 2026-12-29 |  |
+| Terror's Cluster | Grupo de terror | oficial (G-1), 2026-12-29 |  |
 | Infinity Cannon | Cañones de infinidad | oficial (G-1), 2026-12-29 | también el accesorio |
 | Electric Shock | Choque eléctrico | oficial (G-1), 2026-12-29 |  |
-| Grand Cross | Cruz Suprema | oficial (G-1), 2026-12-29 |  |
+| Grand Cross | Cruz suprema | oficial (G-1), 2026-12-29 |  |
 | Diamond Storm | Tormenta de diamantes | oficial (G-1), 2026-12-29 |  |
-| Sticky Net | Red Pegajosa | oficial (G-1), 2026-12-29 |  |
-| Branch Drain | Drenado con Ramas | oficial (G-1), 2026-12-29 |  |
-| Tyrant Fist | Lluvia de Golpes | oficial (G-1), 2026-12-29 | en la oficial, *Pummel Whack* |
+| Sticky Net | Red pegajosa | oficial (G-1), 2026-12-29 |  |
+| Branch Drain | Drenado con ramas | oficial (G-1), 2026-12-29 |  |
+| Tyrant Fist | Lluvia de golpes | oficial (G-1), 2026-12-29 | en la oficial, *Pummel Whack* |
 | Power Metal | Metal potente | oficial (G-1), 2026-12-29 |  |
 | V-Nova Blast | Megaflama | oficial (G-1), 2026-12-29 |  |
 | Chrono Breaker | Rompecrono | oficial (G-1), 2026-12-29 |  |
 | Crash Symphony | Sinfonía de choque | oficial (G-1), 2026-12-29 | en la oficial, *Symphony Crusher* |
-| Dragon Impulse | Impulso de Dragón | oficial (G-1), 2026-12-29 |  |
+| Dragon Impulse | Impulso de dragón | oficial (G-1), 2026-12-29 |  |
 | Double Scissor Claw | Tenazas cortantes dobles | oficial (G-1), 2026-12-29 |  |
 | Genocide Gear | Engranajes de erradicación | oficial (G-1), 2026-12-29 | en la oficial, *Eradication Gears* |
 | Dark Shot | Ave del olvido | oficial (G-1), 2026-12-29 | en la oficial, *Oblivion Bird* |
 | Talisman of Light | Talismán de luz | oficial (G-1), 2026-12-29 |  |
 | Metal Fireball | Fuego heavy metal | oficial (G-1), 2026-12-29 | en la oficial, *Heavy Metal Fire* |
 | Galactic Flare | Meteoro de metal | oficial (G-1), 2026-12-29 | en la oficial, *Metal Meteor* |
-| Desperado Blaster | Detonador de Desfile Mortal | oficial (G-1), 2026-12-29 | en la oficial, *Death Parade Blaster* |
+| Desperado Blaster | Detonador de desfile mortal | oficial (G-1), 2026-12-29 | en la oficial, *Death Parade Blaster* |
 | Frozen Fury | Puño de hielo | oficial (G-1), 2026-12-29 | en la oficial, *Fist of Ice* |
 | Pit Bomb | Explosión infinita | oficial (G-1), 2026-12-29 |  |
 | Smirk Bomb | Bomba risueña | oficial (G-1), 2026-12-29 | en la oficial, *Smiley Bomb* |
-| Metal Smirk Bomb | Bomba de Energía | oficial (G-1), 2026-12-29 | en la oficial, *Energy Bomb* |
-| Mjoelnir Thunder | Trueno de Mjölnir | oficial (G-1), 2026-12-29 | en la oficial, *Mjölnir Thunder* |
+| Metal Smirk Bomb | Bomba de energía | oficial (G-1), 2026-12-29 | en la oficial, *Energy Bomb* |
+| Mjoelnir Thunder | Trueno de Mjolnir | oficial (G-1), 2026-12-29 | en la oficial, *Mjölnir Thunder* |
 | Ultimate Ouryuken | Ouryuken definitivo | oficial (G-1), 2026-12-29 |  |
-| Ray of Victory | El Rayo de la Victoria | oficial (G-1), 2026-12-29 | en la oficial, *The Ray of Victory* |
+| Ray of Victory | El rayo de la victoria | oficial (G-1), 2026-12-29 | en la oficial, *The Ray of Victory* |
 | Giga Crusher | Gigamuerte | oficial (G-1), 2026-12-29 | en la oficial, *Giga Death* |
 | Omega Blade | Espada Omega | oficial (G-1), 2026-12-29 | en la oficial, *Omni Blade*; también el objeto `keep/item_names#345` |
 | Eden's Javelin | Jabalina del EDÉN | oficial (G-1), 2026-12-29 |  |
 | Hyper Infinity Cannon | Hipercañón infinito | oficial (G-1), 2026-12-29 | también el accesorio |
-| Dimension Scissor | Tenazas de Dimensión | oficial (G-1), 2026-12-29 |  |
+| Dimension Scissor | Tenazas de dimensión | oficial (G-1), 2026-12-29 |  |
 | Infinity Arrow | Flecha infinita | oficial (G-1), 2026-12-29 |  |
-| Amethyst Mandala | Mandala Amatista | oficial (G-1), 2026-12-29 |  |
+| Amethyst Mandala | Mandala amatista | oficial (G-1), 2026-12-29 |  |
 | Atomic Ray | Rayo atómico | oficial (G-1), 2026-12-29 |  |
-| Trump Sword | Cartas del Triunfo | oficial (G-1), 2026-12-29 |  |
+| Trump Sword | Cartas del triunfo | oficial (G-1), 2026-12-29 |  |
 | Puppet Pummel | Mazo de marioneta | oficial (G-1), 2026-12-29 |  |
 | Smiley Warhead | Cabezazo sonriente | oficial (G-1), 2026-12-29 | en la oficial, *Smile Warhead* |
-| Tomahawk Steiner | Aguijón de Hacha de Guerra | oficial (G-1), 2026-12-29 | en la oficial, *Tomahawk Stinger* |
+| Tomahawk Steiner | Aguijón de hacha de guerra | oficial (G-1), 2026-12-29 | en la oficial, *Tomahawk Stinger* |
 | River of Power | Río poderoso | oficial (G-1), 2026-12-29 |  |
-| Divine Atonement | Resarcimiento Divino | oficial (G-1), 2026-12-29 |  |
-| Eternal Nightmare | Pesadilla Eterna | oficial (G-1), 2026-12-29 |  |
-| Soul Core Attack | Ataque de Núcleo del Alma | oficial (G-1), 2026-12-29 |  |
+| Divine Atonement | Resarcimiento divino | oficial (G-1), 2026-12-29 |  |
+| Eternal Nightmare | Pesadilla eterna | oficial (G-1), 2026-12-29 |  |
+| Soul Core Attack | Ataque de núcleo del alma | oficial (G-1), 2026-12-29 |  |
 | Abduction Beam | Rayo de abducción | oficial (G-1), 2026-12-29 | en la oficial sale dentro de una ficha |
 
 ### Personajes
