@@ -33,7 +33,7 @@ Antes de esto no se decide nada más.
 - [x] Caracteres: letras españolas dibujadas en la fuente de los diálogos y en la de los títulos (T-5), vistas en el juego.
 - [x] Límites: ancho y renglones de cada tipo de texto medidos sobre el inglés, con sus chequeos en `hooks` (T-3, T-4). Confirmados en el juego los diálogos, los avisos y las etiquetas; los demás tipos se miran en la fase 7.
 - [x] Pseudolocalización (`tools/adapter.py pseudo`): todo el texto más largo y con letras españolas. Probada en Azahar desde el título hasta el campo abierto, con un combate, los tutoriales y el Digivice: carga, no se cuelga y no faltan letras. Guardar y volver a cargar, probado el 2026-12-30. Falta una consola.
-- [ ] Base japonesa: ajustes propios del programa (posición y separación de las etiquetas) e iconos del menú (TECH T-10). Las fuentes, los textos y cargar la partida ya funcionan (2026-12-30).
+- [x] Base japonesa: ajustes propios del programa (TECH T-10) y dibujos con texto (T-11), vistos en los menús y el primer combate (2026-12-30). Las pantallas a las que no se llegó se miran en la fase 7.
 - [x] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
 
 ### Fase 2. Inventario y costo

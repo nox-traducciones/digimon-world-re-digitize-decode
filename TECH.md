@@ -23,7 +23,7 @@ Plantilla del kit: los números quedan; lo de cada regla se completa con lo que 
   - Lo visto en el juego está en `MEASURED` y `SMALL` de `tools/layout.py`. Nombres de zona: 242 píxeles. Registros del jugador: 200, alineados a la derecha. Medallas: 180.
   - Avisos y preguntas: 500 píxeles; el recuadro central deja unos 515. La barra de ayuda de abajo desplaza sola los textos largos.
   - Las demás etiquetas cortas: el ancho de la inglesa más un 35 %; las de la ficha, el mapa y la barra de botones (`LABELS`), el de la inglesa.
-  - Estas medidas son del juego con el parche en inglés, que movió etiquetas. Sobre la japonesa se vuelven a medir (T-10).
+  - Estas medidas salieron del juego con el parche en inglés; en la japonesa se confirmaron las de la ficha, los registros del jugador y los nombres de zona (T-10).
   - Un nombre que inserta el juego se cuenta como 60 píxeles.
 - **T-4** Los textos con largo máximo en bytes (`max` en el lote) no pueden pasarlo: es un límite duro. En este juego no hay largo máximo conocido: los textos van en UTF-16 (2 bytes por letra) y el adaptador rearma las tablas con el tamaño nuevo. Con todos los textos alargados, el juego carga y funciona. (`bytes`)
 
@@ -40,7 +40,7 @@ Plantilla del kit: los números quedan; lo de cada regla se completa con lo que 
 
 ## Base de la entrega
 
-- **T-10** El juego se arma sobre la versión japonesa sin parche (`CTR-P-ADJJ`), no sobre la del parche en inglés, que solo sirve de original para traducir. [DECISIONS 2026-12-30] Visto el 2026-12-30 en Azahar: arranca, carga la partida y muestra el español. Falta:
-  - Programa: el parche en inglés cambió unos 300 puntos de `.code` para acomodar las letras latinas. Sin eso, algunos textos salen apretados («MAPADEZONA», «VDA»), corridos o cortados (el número junto a «Año» y «Día», «Bit»). Hacen falta ajustes propios, como parche de `.code`.
-  - Iconos: los del menú del Digivice, los de la barra lateral, los del combate y algunos carteles están dibujados en japonés, casi todos dentro de `Keep/GlobalKeepRes.res`.
-  - Lo que falta traducir se ve en japonés.
+- **T-10** El juego se arma sobre la versión japonesa sin parche (`CTR-P-ADJJ`), no sobre la del parche en inglés, que solo sirve de original para traducir. [DECISIONS 2026-12-30] Lo que falta traducir se ve en japonés.
+  - Programa (`tools/program.py`): se entrega como `exefs/code.ips`, con valores propios. El arreglo principal es general: el juego junta las letras hasta 5 píxeles, porque las japonesas son anchas, y ahora esa separación nunca es negativa. Lo demás son posiciones de una pantalla: la ficha del Digimon, la fecha («Año 1  Día 1»), «FALTA», «Rotar», «CÁMARA» y «Ganancia».
+  - Visto en Azahar: título, cargar, menú del Digivice y sus nueve secciones, mapa de zona, primer combate y sus resultados. El parche en inglés toca además pantallas a las que no se llegó: tiendas, cambio de cartas, entrenamiento, pesca, coliseo, salas en línea y las otras tres copias de la ficha, que llevan el mismo ajuste sin haberse visto.
+- **T-11** Texto dibujado (`tools/images.py`, necesita Pillow): se dibuja al armar el juego, con las letras del propio juego, sobre las imágenes japonesas de `Keep/GlobalKeepRes.res`. En el repo no va ninguna imagen. Hechos: menú del Digivice, barra lateral, cartel de apertura, órdenes del combate, nombres del mapa y los carteles «ATAQUE ↑», «DEFENSA ↑» y «¡BUEN APOYO!». Faltan las cinco pantallas del tutorial (`BattleEvent/*.img`), `tx/TexAreaMapDar01.img` y el aviso legal del inicio.

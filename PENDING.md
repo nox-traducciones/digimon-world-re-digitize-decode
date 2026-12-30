@@ -6,7 +6,8 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 ## Por decidir
 
-- [ ] Ajustes del programa y los iconos en japonés para entregar sobre la ROM japonesa (TECH T-10): propuesta, hacerlos propios, sin copiar los del parche en inglés, y antes de seguir traduciendo, porque cambian los anchos.
+- [ ] Aviso legal del inicio (`tx/TexLogoWarning.img`): es una imagen. Propuesta: traducir el aviso y poner ahí el crédito de la traducción.
+- [ ] Textos nuevos dibujados, provisionales (T-11): «DIGIVICE ACTIVO» (デジヴァイス起動中), «¡BUEN APOYO!» (ナイスアシスト！) y, en el mapa, formas cortas como «Llanura Ferrocarril», «Transp. Birdra» o «Tiempo rápido».
 - [ ] Parche en inglés: identificar a sus autores para darles crédito en el README y ver si ponen condiciones de uso.
 - [ ] Créditos (`camp/EndrollPack.pack` y `map/fie14.res`): propuesta, dejarlos sin traducir. El adaptador no los exporta.
 - [ ] Trato con el Dr. Petrov de Akiho, Yuuya y Jijimon: no hay líneas que lo muestren; se decide si aparece una.
@@ -20,6 +21,7 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 Se deciden al ver la pantalla.
 
+- [ ] La etiqueta «Ganancia» (resultados del combate), los nombres dibujados en el mapa, los carteles «ATAQUE ↑», «DEFENSA ↑» y «¡BUEN APOYO!», y las cartas «INVOCAR» y «ESTRUCTURA GOSPEL»: hechos, sin ver en el juego.
 - [ ] Lo que no se alcanzó a ver: tiendas, almacén, restaurante, entrenamiento, pesca, coliseo, salas en línea, correo con tareas, medallas ganadas, y si las etiquetas de abajo que se pasan por pocos píxeles se salen o no.
 - [ ] Etiquetas que siguen sin caber según `loc.py check` y no se vieron: las clases (`keep/system#7501` a `#7530`), «Siete Grandes Señores Demonio» y `keep/glossary_names#76`.
 - [ ] Textos de menú de un solo renglón que ya en inglés pasan de 500 píxeles (`keep/menus#130`, `keep/menus#10302`, `keep/system#7209` y parecidos): ver si el juego los baja, los desplaza o los corta.

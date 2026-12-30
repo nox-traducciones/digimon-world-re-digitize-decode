@@ -3,7 +3,8 @@
 
     python3 tools/adapter.py export      escribe source.jsonl (inglés) y support.jsonl (japonés)
     python3 tools/adapter.py roundtrip   comprueba que leer y volver a armar da los mismos bytes
-    python3 tools/adapter.py import      arma los dos archivos del juego con translation/
+    python3 tools/adapter.py import      arma los dos archivos del juego y el parche del programa con
+                                         translation/
     python3 tools/adapter.py pseudo      lo mismo, con todo el texto en inglés más largo y con letras
                                          españolas, para ver en el juego qué se corta (fase 1)
 
@@ -21,7 +22,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import font  # noqa: E402
+import images  # noqa: E402
 import layout  # noqa: E402
+import program  # noqa: E402
 from arcv import Archive  # noqa: E402
 from btx import btx_read, btx_write, kcap_read, kcap_write, u32  # noqa: E402
 
@@ -212,12 +215,13 @@ def build(es, dest):
     letters = next(s for k, s, _ in rows(a) if k == NAME_LETTERS[0])
     es[NAME_LETTERS[0]] = letters + "".join(c for c in font.SPANISH if c not in letters)
     files = apply(a, es)
-    files[font.FILE] = font.add_spanish(a.read(font.FILE), used)
+    files[font.FILE] = images.add_spanish(font.add_spanish(a.read(font.FILE), used))
     info, data = a.build(files)
     dest = Path(dest)
     dest.mkdir(parents=True, exist_ok=True)
     (dest / "ARCVINFO.BIN").write_bytes(info)
     (dest / "ARCV0.BIN").write_bytes(data)
+    program.write(dest.parent / "exefs" / "code.ips")
     return dest
 
 
