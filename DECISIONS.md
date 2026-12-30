@@ -29,3 +29,7 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-29** Lili: el francés se conserva solo donde lo trae el inglés, y bien escrito. Su nombre completo es «Emilie de Rochefort». «Catherine» lleva femenino.
 - **2026-12-29** Set de oro aprobado: 15 casos (`golden.jsonl`).
 - **2026-12-29** Prueba `oro-001` aceptada por el usuario con 14 de 15: los agentes acertaron en todos y el caso O-12 estaba mal planteado (en `keep/system#46` sí cabe «Felicidad»). Si el set se vuelve a pasar, O-12 se cambia por `keep/system#16`, «Definit.» (54 píxeles de 63; «Definitivo» ocupa 71).
+- **2026-12-30** Muletilla «bake» (*Bakemon*): queda igual, donde la pone el original, en minúscula, después de una coma y dentro de los signos («¿Quieres cambiar, bake?»). Sola, «¡Bake!»; repetida, «¡Bake, bake!»; la risa, «¡Bakekeke!»; el estornudo (バッケショイ), «¡Bakechís!».
+- **2026-12-30** «Nume nume» (*Numemon*): «¡Nume, nume!».
+- **2026-12-30** Personalidad *Strategist*: «Estratega» (70 píxeles), en vez del oficial «Estratégico» (83), que no cabe.
+- **2026-12-30** Chistes de `keep/messages#224`, `#230`, `#253` y `#254`: quedan como están. La pareja de `#253` es `#312`: «¡Pica como Togemon! ¡Y además, pica como Togemon!».
