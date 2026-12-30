@@ -29,7 +29,8 @@ class Font:
     def __init__(self, data, start, size, textures):
         self.data = data
         t = start + 0x40
-        self.first = u32(data, t + 0x14)
+        self.first_at = t + 0x14
+        self.first = u32(data, self.first_at)
         table = t + 0x5C
         self.glyphs = table + u32(data, table)
         self.map = table + u32(data, table + 4)
@@ -81,6 +82,9 @@ def fonts(data):
 # --- letras españolas -------------------------------------------------------------------------
 
 SPANISH = "áéíóúüñÁÉÍÓÚÜÑ¿¡"
+# letras de los diálogos con un píxel de sobra a la derecha: sin él entran los renglones en español
+TIGHT = "acxyLPTY127"
+LATIN = "".join(map(chr, [*range(0x30, 0x3B), *range(0x41, 0x5B), *range(0x61, 0x7B)])) + "!%()+,-./?"
 
 # marcas dibujadas con la escala de grises del juego (0-f)
 MARKS = {
@@ -176,14 +180,86 @@ def add_letters(font, out, page, slots, title):
         x, line = x + w + 2, max(line, h)
 
 
+# la fuente chica (opciones, leyenda del mapa, combate): solo mayúsculas de un trazo, de 6 filas
+SMALL_CAPS = {"Á": ("A", ("...f..", "..f...")), "É": ("E", ("...f.", "..f..")), "Í": ("I", ("..f", ".f.")),
+              "Ó": ("O", ("...f.", "..f..")), "Ú": ("U", ("...f.", "..f..")), "Ü": ("U", (".....", ".f.f.")),
+              "Ñ": ("N", (".ff.f", "f..f."))}
+
+
+def add_small_caps(font, out, used):
+    """Dibuja Á É Í Ó Ú Ü Ñ en la zona libre de la fuente chica y devuelve su tabla nueva.
+
+    El punto no se puede agregar: el juego no dibuja letras anteriores al 0 en esta fuente.
+    """
+    offset, pw, ph = font.pages[0]
+    x, y = 1, free_row(font, 0) + 1
+    spare = [c for c in sorted(font.pairs) if 0x3041 <= c < 0x30A0 and chr(c) not in used][:len(SMALL_CAPS)]
+    pairs = {c: g for c, g in font.pairs.items() if c not in spare}
+    for ch, old in zip(SMALL_CAPS, spare, strict=True):
+        letter, mark = SMALL_CAPS[ch]
+        g, body, _ = art(font, letter)
+        rows = [[int(c, 16) if c != "." else 0 for c in r] for r in mark]
+        rows += [[0] * len(body[0])] + body + [[0] * len(body[0])]
+        for j, r in enumerate(rows):
+            for i, v in enumerate(r):
+                p = texel(x + i, y + j, pw)
+                o = offset + p // 2
+                out[o] = out[o] & (0x0F if p & 1 else 0xF0) | v << (4 * (p & 1))
+        uv = [x * 0x8000 // pw - 1, (x + len(rows[0])) * 0x8000 // pw - 1,
+              (ph - y) * 0x8000 // ph - 1, (ph - y - len(rows)) * 0x8000 // ph - 1]
+        slot = font.pairs[old]
+        struct.pack_into("<BbbB4B4H", out, font.glyphs + 16 * slot, 0, 0, g["left"], len(rows) - 1, g["w"],
+                         len(rows), g["advance"], 0, *uv)
+        pairs[ord(ch)] = slot
+        x += len(rows[0]) + 2
+    return pairs
+
+
+def write_pairs(font, out, pairs):
+    for i, (c, g) in enumerate(sorted(pairs.items())):  # la tabla va ordenada por letra
+        struct.pack_into("<HH", out, font.map + 4 * i, c, g)
+
+
+def add_latin(data, keep=""):
+    """La fuente japonesa con A-Z, a-z, cifras y signos en la chica y en la de títulos.
+
+    Esas dos solo traen las letras anchas (Ａ), con el mismo avance para todas. Cada letra normal usa
+    el dibujo de la ancha, recortado a su trazo, en la entrada de un kana o símbolo que no está en keep.
+    """
+    out = bytearray(data)
+    text, small, titles = fonts(data)
+    used = set(keep)
+    for ch in TIGHT:
+        out[text.glyphs + 16 * text.index(ch) + 6] -= 1
+    for f, space, gap, room in ((small, range(0x30A0, 0x30FB), 1, 0), (titles, range(0xA0, 0x3100), 2, 1)):
+        letters = [c for c in LATIN if f.index(c) == NONE and f.index(chr(ord(c) + 0xFEE0)) != NONE]
+        spare = [c for c in sorted(f.pairs) if c in space and not 0x2200 <= c < 0x2300 and chr(c) not in used]
+        pairs = dict(f.pairs)
+        for ch, old in zip(letters, spare[:len(letters)], strict=True):
+            i = f.index(chr(ord(ch) + 0xFEE0))
+            g, (page, left, top, right, bottom) = f.glyph(i), f.box(i)
+            ink = [x for x in range(left, right) if any(f.pixel(page, x, y) for y in range(top, bottom))]
+            pw = f.pages[page][1]
+            uv = [ink[0] * 0x8000 // pw - 1, (ink[-1] + 1) * 0x8000 // pw - 1, *g["uv"][2:]]
+            w = ink[-1] + 1 - ink[0]
+            slot = pairs.pop(old)
+            struct.pack_into("<BbbB4B4H", out, f.glyphs + 16 * slot, page, 0, room, g["base"], w, g["h"],
+                             w + gap + room, 0, *uv)
+            pairs[ord(ch)] = slot
+        write_pairs(f, out, pairs)
+        struct.pack_into("<I", out, f.first_at, min(pairs))
+    return bytes(out)
+
+
 def add_spanish(data, keep=""):
-    """GlobalKeepRes.res con las letras españolas en la fuente de los diálogos y en la de los títulos.
+    """GlobalKeepRes.res con las letras españolas en sus tres fuentes.
 
     No cambia ningún tamaño: cada letra ocupa la entrada de un kanji (o de un símbolo) que no
     está en keep, los caracteres que usa el juego.
     """
+    data = add_latin(data, keep)
     out = bytearray(data)
-    text, _, titles = fonts(data)
+    text, small, titles = fonts(data)
     used = set(keep)
     kanji = [c for c in range(0x9FA0, 0x4E00, -1) if text.index(chr(c)) != NONE and chr(c) not in used]
     kanji = kanji[:len(SPANISH)]
@@ -199,6 +275,6 @@ def add_spanish(data, keep=""):
     add_letters(titles, out, 0, slots, True)
     pairs = {c: g for c, g in titles.pairs.items() if c not in spare}
     pairs.update((ord(ch), slot) for ch, slot in zip(SPANISH, slots))
-    for i, (c, g) in enumerate(sorted(pairs.items())):  # la tabla va ordenada por letra
-        struct.pack_into("<HH", out, titles.map + 4 * i, c, g)
+    write_pairs(titles, out, pairs)
+    write_pairs(small, out, add_small_caps(small, out, used))
     return bytes(out)

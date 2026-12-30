@@ -18,16 +18,18 @@ Plantilla del kit: los números quedan; lo de cada regla se completa con lo que 
 
 ## Espacio
 
-- **T-3** La caja: ningún renglón puede pasar del ancho que permite el juego. Si el límite medido es el del original y no el de la pantalla, el aviso no obliga a recortar: se permiten abreviaturas reconocibles, pero nunca se quitan palabras ni se acorta de forma que se pierda el sentido. Si la forma completa no cabe, va completa y con su aviso, y se revisa en el juego. [IVA] (`caja`)
-  - Diálogos (`map/`, `battle/`): 2 renglones de 344 píxeles en cada parte entre pausas. Los demás tipos, en `BOXES` y `NAMES` de `tools/layout.py`: son los máximos del inglés, no los de la pantalla. En el juego, los 344 píxeles llenan el globo.
-  - Avisos y opciones de menú (`keep/menus`, `keep/system`): 500 píxeles; el recuadro central deja unos 515.
-  - Etiquetas de la ficha, del mapa y de la barra de botones (`LABELS` en `tools/layout.py`): no tienen lugar libre al lado, así que el límite de cada una es el ancho de la inglesa. Se busca una palabra más corta o una abreviatura reconocible.
+- **T-3** La caja: ningún texto puede salirse de su cuadro. [DECISIONS 2026-12-30] Si la forma completa no cabe, se usa una palabra más corta o una abreviatura reconocible, sin perder el sentido. (`caja`)
+  - Diálogos (`map/`, `battle/`): 2 renglones de 344 píxeles en cada parte entre pausas. Los demás tipos, en `BOXES` y `NAMES` de `tools/layout.py`: donde no se midió en la pantalla, el máximo es el del inglés.
+  - Lo visto en el juego está en `MEASURED` y `SMALL` de `tools/layout.py`. Nombres de zona: 242 píxeles. Registros del jugador: 200, alineados a la derecha. Medallas: 180.
+  - Avisos y preguntas: 500 píxeles; el recuadro central deja unos 515. La barra de ayuda de abajo desplaza sola los textos largos.
+  - Las demás etiquetas cortas: el ancho de la inglesa más un 35 %; las de la ficha, el mapa y la barra de botones (`LABELS`), el de la inglesa.
+  - Estas medidas son del juego con el parche en inglés, que movió etiquetas. Sobre la japonesa se vuelven a medir (T-10).
   - Un nombre que inserta el juego se cuenta como 60 píxeles.
 - **T-4** Los textos con largo máximo en bytes (`max` en el lote) no pueden pasarlo: es un límite duro. En este juego no hay largo máximo conocido: los textos van en UTF-16 (2 bytes por letra) y el adaptador rearma las tablas con el tamaño nuevo. Con todos los textos alargados, el juego carga y funciona. (`bytes`)
 
 ## Caracteres
 
-- **T-5** Solo se usan caracteres que tiene la fuente del juego. El adaptador agrega á é í ó ú ü ñ, sus mayúsculas, ¿ y ¡ a la fuente de los diálogos y a la de los títulos (`tools/font.py`), en la zona libre de sus páginas y con la entrada de kanji o símbolos que el juego no usa. No hay « »: se usan las comillas “ ”. Tampoco están ä, ū, ™ ni los números romanos de un solo carácter (Ⅱ): se escriben con letras. La tercera fuente, chica, solo trae kana, cifras y mayúsculas; falta ver dónde se usa. (`caracteres`)
+- **T-5** Solo se usan caracteres que tiene la fuente del juego. Son tres (`tools/font.py`): la de los diálogos; la de los títulos, y la chica, que es la de las opciones, el combate («CÁMARA») y la leyenda del mapa. La versión japonesa solo trae letras latinas normales en la primera, así que el adaptador las agrega en las otras dos, y en las tres las españolas. No hay « »: se usan las comillas “ ”. Tampoco están ♥, ä, ū, ™ ni los números romanos de un solo carácter (Ⅱ). La chica solo tiene mayúsculas, cifras y dos puntos: el juego borra sin avisar lo que falta, y no dibuja el punto. (`caracteres`, `caja`)
 
 ## Qué se traduce
 
@@ -35,3 +37,10 @@ Plantilla del kit: los números quedan; lo de cada regla se completa con lo que 
 - **T-7** Solo se traducen los textos que ve el jugador. Los nombres internos (archivos, etiquetas) no se exportan y no se tocan.
 - **T-8** Toda línea del lote se traduce completa: ninguna queda vacía, igual al original ni con frases del original (o de la versión de apoyo) mezcladas. (`vacia`, `sin_traducir`, `ingles_mezclado`, `japones_mezclado`)
 - **T-9** Copias: el parche usa a veces el mismo inglés para textos distintos en japonés, y `loc.py save` copia la traducción a todos. Al cerrar un lote, `tools/copies.py list` da las copias por revisar; se revisan con `loc.py prepare --review --keys` y se aplican con `tools/copies.py apply`, no con `loc.py edits`, que cambiaría también la línea original.
+
+## Base de la entrega
+
+- **T-10** El juego se arma sobre la versión japonesa sin parche (`CTR-P-ADJJ`), no sobre la del parche en inglés, que solo sirve de original para traducir. [DECISIONS 2026-12-30] Visto el 2026-12-30 en Azahar: arranca, carga la partida y muestra el español. Falta:
+  - Programa: el parche en inglés cambió unos 300 puntos de `.code` para acomodar las letras latinas. Sin eso, algunos textos salen apretados («MAPADEZONA», «VDA»), corridos o cortados (el número junto a «Año» y «Día», «Bit»). Hacen falta ajustes propios, como parche de `.code`.
+  - Iconos: los del menú del Digivice, los de la barra lateral, los del combate y algunos carteles están dibujados en japonés, casi todos dentro de `Keep/GlobalKeepRes.res`.
+  - Lo que falta traducir se ve en japonés.

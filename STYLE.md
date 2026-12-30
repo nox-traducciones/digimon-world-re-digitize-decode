@@ -85,7 +85,7 @@ Aquí no se agrega ninguna regla sin fuente.
 
 - **E-20** Modismos, juegos de palabras, humor, sarcasmo, referencias culturales e insultos llevan un equivalente natural; no se conserva lo literal por fidelidad a las palabras. *idiot*, *moron* → *idiota*, *imbécil*; *tonto* solo para un *silly* o *dumb* suave. [Encargo §2] [THL]
 - **E-21** Cada personaje habla como en el original: formalidad, vocabulario, humor, trato y peculiaridades. No todos hablan igual; tiene que sonar espontáneo, no a texto traducido ni demasiado formal. Lo de cada uno está en su ficha ([characters/](characters)). [Encargo §3]
-- **E-22** Los tics van según el original: cortes, tartamudeos, jerga, muletillas y groserías. Las groserías no se suavizan ni se intensifican: igualan la intensidad del original. En este juego la intensidad es la del japonés, más leve que la del parche. [THL] [DECISIONS 2026-12-29]
+- **E-22** Los tics van según el original: cortes, tartamudeos, jerga, muletillas y groserías. Las groserías no se suavizan ni se intensifican: igualan la intensidad del original. En este juego la intensidad es la del japonés, más leve que la del parche. Una frase que el japonés escribe entera en katakana (voz de máquina o rara) va en mayúsculas. [THL] [DECISIONS 2026-12-29, 2026-12-30]
 - **E-23** Frases delicadas (juegos de palabras, muletillas, referencias, acertijos): se traducen desde el original con una solución provisional y se anotan en [PENDING.md](PENDING.md). No se agregan datos que el original no tiene. [THL]
 
 ## Trato

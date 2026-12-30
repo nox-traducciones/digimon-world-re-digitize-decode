@@ -600,7 +600,7 @@ Palabras comunes que solo a veces son un término: `loc.py` no las controla, y a
 | Weight | Peso | crianza |
 | LIFE | VIDA | crianza |
 | Life | Vida | crianza |
-| Poop | popó | crianza |
+| Poop | Maldición | crianza: el indicador (のろい). El popó de verdad (ウンチ) es «popó» |
 | Raised | Crianza | crianza |
 | Training | Entrenamiento | crianza |
 | Active Hours | Horario de sueño | crianza |

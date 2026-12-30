@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-30",
  "status": "translation",
- "stage": "Piloto",
+ "stage": "Prueba técnica",
  "version": null,
  "lines": 52399,
  "done": 4111,
@@ -53,7 +53,7 @@
   {
    "n": 1,
    "name": "Prueba técnica",
-   "state": "done",
+   "state": "in_progress",
    "note": null
   },
   {

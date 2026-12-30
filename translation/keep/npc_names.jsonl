@@ -274,63 +274,63 @@
 {"key": "keep/npc_names#3024", "es": "Coliseo (Zona de combate)"}
 {"key": "keep/npc_names#3031", "es": "Coliseo"}
 {"key": "keep/npc_names#3032", "es": "Coliseo (Piso 10 - Vestíbulo)"}
-{"key": "keep/npc_names#3033", "es": "Coliseo (Piso 10 - Zona de combate)"}
+{"key": "keep/npc_names#3033", "es": "Coliseo (Piso 10 - Combate)"}
 {"key": "keep/npc_names#3034", "es": "Coliseo (Pasillo)"}
 {"key": "keep/npc_names#3035", "es": "Coliseo (Sala de control)"}
 {"key": "keep/npc_names#3036", "es": "Brecha Dimensional"}
 {"key": "keep/npc_names#3037", "es": "Coliseo (Piso 20 - Vestíbulo)"}
-{"key": "keep/npc_names#3038", "es": "Coliseo (Piso 20 - Zona de combate)"}
+{"key": "keep/npc_names#3038", "es": "Coliseo (Piso 20 - Combate)"}
 {"key": "keep/npc_names#3039", "es": "Coliseo (Piso 30 - Vestíbulo)"}
-{"key": "keep/npc_names#3040", "es": "Coliseo (Piso 30 - Zona de combate)"}
+{"key": "keep/npc_names#3040", "es": "Coliseo (Piso 30 - Combate)"}
 {"key": "keep/npc_names#3041", "es": "Coliseo (Piso 40 - Vestíbulo)"}
-{"key": "keep/npc_names#3042", "es": "Coliseo (Piso 40 - Zona de combate)"}
-{"key": "keep/npc_names#3043", "es": "※ Mapa para combates al cruzarse"}
+{"key": "keep/npc_names#3042", "es": "Coliseo (Piso 40 - Combate)"}
+{"key": "keep/npc_names#3043", "es": "※ Mapa de combates al cruzarse"}
 {"key": "keep/npc_names#3044", "es": "Coliseo (Sótano)"}
 {"key": "keep/npc_names#3051", "es": "Llanura del Ferrocarril"}
 {"key": "keep/npc_names#3052", "es": "Llanura del Ferrocarril (Costa)"}
 {"key": "keep/npc_names#3053", "es": "Llanura del Ferrocarril (Estación)"}
 {"key": "keep/npc_names#3054", "es": "Llanura del Ferrocarril (Cueva)"}
-{"key": "keep/npc_names#3055", "es": "Llanura del Ferrocarril (Gran pradera)"}
+{"key": "keep/npc_names#3055", "es": "Llanura del Ferrocarril (Pradera)"}
 {"key": "keep/npc_names#3056", "es": "Llanura del Ferrocarril (Afueras)"}
 {"key": "keep/npc_names#3057", "es": "Llanura del Ferrocarril"}
 {"key": "keep/npc_names#3058", "es": "Depósito de Trenes"}
 {"key": "keep/npc_names#3059", "es": "Interior del tren"}
 {"key": "keep/npc_names#3061", "es": "Bosque de las Señales"}
-{"key": "keep/npc_names#3062", "es": "Bosque de las Señales (Costa)"}
-{"key": "keep/npc_names#3063", "es": "Bosque de las Señales (Noroeste)"}
-{"key": "keep/npc_names#3064", "es": "Bosque de las Señales (Centro)"}
-{"key": "keep/npc_names#3065", "es": "Bosque de las Señales (Zona pantanosa)"}
-{"key": "keep/npc_names#3066", "es": "Bosque de las Señales (Final del camino)"}
+{"key": "keep/npc_names#3062", "es": "Bosque de Señales (Costa)"}
+{"key": "keep/npc_names#3063", "es": "Bosque de Señales (Noroeste)"}
+{"key": "keep/npc_names#3064", "es": "Bosque de Señales (Centro)"}
+{"key": "keep/npc_names#3065", "es": "Bosque de Señales (Ciénaga)"}
+{"key": "keep/npc_names#3066", "es": "Bosque de Señales (Afueras)"}
 {"key": "keep/npc_names#3067", "es": "Bosque de las Señales"}
 {"key": "keep/npc_names#3071", "es": "Capital Sumergida"}
 {"key": "keep/npc_names#3072", "es": "Capital Sumergida (Sabana)"}
-{"key": "keep/npc_names#3073", "es": "Capital Sumergida (Pared rocosa)"}
-{"key": "keep/npc_names#3074", "es": "Capital Sumergida (Centro de las olas)"}
+{"key": "keep/npc_names#3073", "es": "Capital Sumergida (Risco)"}
+{"key": "keep/npc_names#3074", "es": "Capital Sumergida (Centro)"}
 {"key": "keep/npc_names#3075", "es": "Capital Sumergida (Bosque)"}
 {"key": "keep/npc_names#3076", "es": "Capital Sumergida (Mar abierto)"}
 {"key": "keep/npc_names#3077", "es": "Capital Sumergida"}
 {"key": "keep/npc_names#3078", "es": "Muelle de Whamon"}
 {"key": "keep/npc_names#3081", "es": "Pantano de Huesos Antiguos"}
-{"key": "keep/npc_names#3082", "es": "Pantano de Huesos Antiguos (Bosque)"}
-{"key": "keep/npc_names#3083", "es": "Pantano de Huesos Antiguos (Nido de huesos)"}
-{"key": "keep/npc_names#3084", "es": "Pantano de Huesos Antiguos (Centro)"}
-{"key": "keep/npc_names#3085", "es": "Pantano de Huesos Antiguos (Estómago del dragón)"}
-{"key": "keep/npc_names#3086", "es": "Pantano de Huesos Antiguos (Costillas del dragón)"}
-{"key": "keep/npc_names#3087", "es": "Pantano de Huesos Antiguos (Cañón)"}
-{"key": "keep/npc_names#3088", "es": "Pantano de Huesos Antiguos (Canal)"}
+{"key": "keep/npc_names#3082", "es": "Pantano de Huesos (Bosque)"}
+{"key": "keep/npc_names#3083", "es": "Pantano de Huesos (Osario)"}
+{"key": "keep/npc_names#3084", "es": "Pantano de Huesos (Centro)"}
+{"key": "keep/npc_names#3085", "es": "Pantano de Huesos (Estómago)"}
+{"key": "keep/npc_names#3086", "es": "Pantano de Huesos (Costillas)"}
+{"key": "keep/npc_names#3087", "es": "Pantano de Huesos (Cañón)"}
+{"key": "keep/npc_names#3088", "es": "Pantano de Huesos (Canal)"}
 {"key": "keep/npc_names#3089", "es": "Mirador de Cherry"}
-{"key": "keep/npc_names#3090", "es": "Pantano de Huesos Antiguos (Nido)"}
+{"key": "keep/npc_names#3090", "es": "Pantano de Huesos (Nido)"}
 {"key": "keep/npc_names#3091", "es": "Laberinto de Alcantarillas"}
-{"key": "keep/npc_names#3092", "es": "Laberinto de Alcantarillas (Bosque)"}
-{"key": "keep/npc_names#3093", "es": "Laberinto de Alcantarillas (Centro oeste)"}
-{"key": "keep/npc_names#3094", "es": "Laberinto de Alcantarillas (Pantano)"}
-{"key": "keep/npc_names#3095", "es": "Laberinto de Alcantarillas (Centro)"}
+{"key": "keep/npc_names#3092", "es": "Alcantarillas (Bosque)"}
+{"key": "keep/npc_names#3093", "es": "Alcantarillas (Centro oeste)"}
+{"key": "keep/npc_names#3094", "es": "Alcantarillas (Pantano)"}
+{"key": "keep/npc_names#3095", "es": "Alcantarillas (Centro)"}
 {"key": "keep/npc_names#3096", "es": "Sala del Gran Caldero"}
 {"key": "keep/npc_names#3097", "es": "Laberinto de Alcantarillas"}
 {"key": "keep/npc_names#3101", "es": "Cueva Fluorescente"}
 {"key": "keep/npc_names#3102", "es": "Cueva Fluorescente (Pradera)"}
 {"key": "keep/npc_names#3103", "es": "Cueva Fluorescente (Musgo azul)"}
-{"key": "keep/npc_names#3104", "es": "Cueva Fluorescente (Musgo amarillo)"}
+{"key": "keep/npc_names#3104", "es": "Cueva Fluorescente (Musgo ocre)"}
 {"key": "keep/npc_names#3105", "es": "Cueva Fluorescente (Centro)"}
 {"key": "keep/npc_names#3106", "es": "Cueva Fluorescente (Desierto)"}
 {"key": "keep/npc_names#3107", "es": "Cueva Fluorescente (Pasaje)"}
@@ -339,7 +339,7 @@
 {"key": "keep/npc_names#3112", "es": "Cañón Nocturno (Pantano)"}
 {"key": "keep/npc_names#3113", "es": "Cañón Nocturno (Sur)"}
 {"key": "keep/npc_names#3114", "es": "Cañón Nocturno (Ladera)"}
-{"key": "keep/npc_names#3115", "es": "Cañón Nocturno (Montañas nevadas)"}
+{"key": "keep/npc_names#3115", "es": "Cañón Nocturno (Monte nevado)"}
 {"key": "keep/npc_names#3116", "es": "Cañón Nocturno (Vertedero)"}
 {"key": "keep/npc_names#3117", "es": "Cañón Nocturno"}
 {"key": "keep/npc_names#3118", "es": "Túnel del Taladro"}
@@ -348,9 +348,9 @@
 {"key": "keep/npc_names#3122", "es": "Acantilado Nevado (Cañón)"}
 {"key": "keep/npc_names#3123", "es": "Acantilado Nevado (Zona helada)"}
 {"key": "keep/npc_names#3124", "es": "Acantilado Nevado (Grieta)"}
-{"key": "keep/npc_names#3125", "es": "Acantilado Nevado (Pasaje de cristal)"}
+{"key": "keep/npc_names#3125", "es": "Acantilado Nevado (Cristales)"}
 {"key": "keep/npc_names#3126", "es": "Acantilado Nevado"}
-{"key": "keep/npc_names#3127", "es": "Acantilado Nevado (Valle resplandeciente)"}
+{"key": "keep/npc_names#3127", "es": "Acantilado Nevado (Valle de luz)"}
 {"key": "keep/npc_names#3128", "es": "Buque del Mar Helado"}
 {"key": "keep/npc_names#3131", "es": "Páramo de Grava"}
 {"key": "keep/npc_names#3132", "es": "Páramo de Grava (Suroeste)"}
@@ -527,7 +527,7 @@
 {"key": "keep/npc_names#4213", "es": "Tazón de prímulas"}
 {"key": "keep/npc_names#4214", "es": "Gochuhielo"}
 {"key": "keep/npc_names#4215", "es": "Oden frío"}
-{"key": "keep/npc_names#4216", "es": "Digimaki perfectamente enrollado"}
+{"key": "keep/npc_names#4216", "es": "Digimaki enrollado con esmero"}
 {"key": "keep/npc_names#4217", "es": "Raspado de nieve"}
 {"key": "keep/npc_names#4218", "es": "Omelet de amor"}
 {"key": "keep/npc_names#4219", "es": "Filete fantasma con hueso"}

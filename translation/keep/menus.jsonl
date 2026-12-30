@@ -6,11 +6,11 @@
 {"key": "keep/menus#8", "es": "¡Recibiste datos de combate de StreetPass!"}
 {"key": "keep/menus#100", "es": "ＴＯＲＮＥＯ"}
 {"key": "keep/menus#101", "es": "ＣＯＭＢＡＴＥ ＬＩＢＲＥ"}
-{"key": "keep/menus#102", "es": "Requisitos de participación"}
+{"key": "keep/menus#102", "es": "Requisitos"}
 {"key": "keep/menus#103", "es": "Participantes"}
 {"key": "keep/menus#104", "es": "Comentario"}
 {"key": "keep/menus#105", "es": "RESULTADO"}
-{"key": "keep/menus#106", "es": "Resultado del combate"}
+{"key": "keep/menus#106", "es": "Resultado"}
 {"key": "keep/menus#107", "es": "Premio obtenido"}
 {"key": "keep/menus#108", "es": "Comentario"}
 {"key": "keep/menus#110", "es": "Victoria"}
@@ -90,8 +90,8 @@
 {"key": "keep/menus#216", "es": "Básico"}
 {"key": "keep/menus#217", "es": "Intermedio"}
 {"key": "keep/menus#218", "es": "Avanzado"}
-{"key": "keep/menus#220", "es": "Empezar a entrenar"}
-{"key": "keep/menus#221", "es": "Explicación del entrenamiento"}
+{"key": "keep/menus#220", "es": "Entrenar"}
+{"key": "keep/menus#221", "es": "Explicación"}
 {"key": "keep/menus#222", "es": "Quizá en otra ocasión."}
 {"key": "keep/menus#225", "es": "Entrenamiento normal"}
 {"key": "keep/menus#226", "es": "Entrenamiento intermedio"}
@@ -434,10 +434,10 @@
 {"key": "keep/menus#4002", "es": "Habitación 202"}
 {"key": "keep/menus#4003", "es": "Habitación 301"}
 {"key": "keep/menus#4004", "es": "Habitación 302"}
-{"key": "keep/menus#4005", "es": "Habitación de tatami"}
+{"key": "keep/menus#4005", "es": "Hab. de tatami"}
 {"key": "keep/menus#4006", "es": "Habitación europea"}
-{"key": "keep/menus#4007", "es": "Habitación gimnasio"}
-{"key": "keep/menus#4008", "es": "Habitación basurero"}
+{"key": "keep/menus#4007", "es": "Hab. gimnasio"}
+{"key": "keep/menus#4008", "es": "Hab. basurero"}
 {"key": "keep/menus#4009", "es": "Habitación de mansión"}
 {"key": "keep/menus#4050", "es": "¿Quieres invitar a este Digimon a la Mansión DoReMiFa?"}
 {"key": "keep/menus#4051", "es": "¡<x0> se mudó a la Mansión DoReMiFa!"}
@@ -592,7 +592,7 @@
 {"key": "keep/menus#5007", "es": "¿Qué harás?"}
 {"key": "keep/menus#5010", "es": "Comprobando los datos guardados..."}
 {"key": "keep/menus#5011", "es": "¿Quieres guardar?"}
-{"key": "keep/menus#5012", "es": "Guardar la partida completada"}
+{"key": "keep/menus#5012", "es": "Guardar partida completada"}
 {"key": "keep/menus#5013", "es": "Borrar datos"}
 {"key": "keep/menus#5014", "es": "Volver al título"}
 {"key": "keep/menus#5020", "es": "Comprobando los datos guardados..."}
@@ -610,15 +610,15 @@
 {"key": "keep/menus#10093", "es": "H"}
 {"key": "keep/menus#10094", "es": "M"}
 {"key": "keep/menus#10100", "es": "Digimon World Re:Digitize"}
-{"key": "keep/menus#10101", "es": "Tiempo jugado:"}
+{"key": "keep/menus#10101", "es": "Jugado:"}
 {"key": "keep/menus#10102", "es": "Jugador:"}
-{"key": "keep/menus#10103", "es": "Compañero:"}
+{"key": "keep/menus#10103", "es": "Digimon:"}
 {"key": "keep/menus#10104", "es": "Lugar:"}
 {"key": "keep/menus#10105", "es": "H"}
 {"key": "keep/menus#10106", "es": "M"}
 {"key": "keep/menus#10107", "es": "S"}
-{"key": "keep/menus#10108", "es": "NUEVOS DATOS GUARDADOS"}
-{"key": "keep/menus#10109", "es": "DATOS DE INSTALACIÓN"}
+{"key": "keep/menus#10108", "es": "NUEVA PARTIDA"}
+{"key": "keep/menus#10109", "es": "INSTALACIÓN"}
 {"key": "keep/menus#10110", "es": "Datos de instalación de Digimon World Re:Digitize"}
 {"key": "keep/menus#10112", "es": "Elige una ranura de guardado para Nueva partida+."}
 {"key": "keep/menus#10113", "es": "Elige la dificultad."}
@@ -681,14 +681,14 @@
 {"key": "keep/menus#10190", "es": " parece haber perdido la conexión."}
 {"key": "keep/menus#10191", "es": "Se cortó la conexión."}
 {"key": "keep/menus#10192", "es": "Se canceló el combate."}
-{"key": "keep/menus#10194", "es": "Esperando a que se unan las visitas."}
+{"key": "keep/menus#10194", "es": "Esperando a que alguien más se una."}
 {"key": "keep/menus#10195", "es": "Esperando a que se una quien creó la sala."}
 {"key": "keep/menus#10196", "es": "Esperando a que todos estén listos."}
 {"key": "keep/menus#10197", "es": "Esperando a que empiece el combate."}
 {"key": "keep/menus#10199", "es": "Presiona el botón B para volver a la pantalla de selección."}
 {"key": "keep/menus#10200", "es": "Elige si quieres crear una sala o unirte a una."}
 {"key": "keep/menus#10201", "es": "Espera un momento..."}
-{"key": "keep/menus#10202", "es": "Visita"}
+{"key": "keep/menus#10202", "es": "Entra"}
 {"key": "keep/menus#10203", "es": "Aceptar"}
 {"key": "keep/menus#10204", "es": "Cancelar"}
 {"key": "keep/menus#10205", "es": " entró a la sala."}
@@ -758,7 +758,7 @@
 {"key": "keep/menus#10303", "es": "¿Quieres registrar los datos de Digimon World Re:Digitize Decode en StreetPass?"}
 {"key": "keep/menus#10304", "es": "Registrar"}
 {"key": "keep/menus#10305", "es": "No registrar"}
-{"key": "keep/menus#10306", "es": "Se registró en StreetPass"}
+{"key": "keep/menus#10306", "es": "Registro hecho"}
 {"key": "keep/menus#10307", "es": "Puedes registrarte cuando quieras desde el Digialmacén."}
 {"key": "keep/menus#10308", "es": "¿Quieres conectarte a Internet?"}
 {"key": "keep/menus#10309", "es": "Conectando a Internet. Espera un momento... (B para cancelar)"}
