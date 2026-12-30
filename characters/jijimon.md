@@ -1,12 +1,12 @@
 # Jijimon
 
 - **Género:** masculino. Se llama a sí mismo ジジイ, «este viejo» (`map/tow41#26.100`, `26.280`, `52.1`), y otros lo comparan con su abuelo, おじいちゃん (`keep/messages#1248`, `#1260`). El inglés usa *he* (`map/tow42#13.2`).
-- **Trato** (propuesta, por aprobar):
+- **Trato**:
   - **Jugador (`<n1001>`):** *tú*, siempre. Usa おぬし y formas llanas, sin una sola línea en です/ます. Alguna vez dice おまえさん (`map/tow41#7.200`), お主 (`35.410`) o, en tono solemne, そなた (`57.7`): son variantes de la misma confianza de viejo y no cambian el trato.
   - **Otros humanos:** *tú* si habla a uno solo. Con Niko y Akiho mantiene la misma llaneza (`map/tow41#26.190`, `26.395`).
   - **Varios a la vez** (おぬしたち, お前たち): *ustedes* (`map/are07#11.100`, `map/are41#72.500`, `map/tow41#9.100`, `26.330`, `68.1`). El inglés a veces lo esconde: `map/tow41#15.100` dice *lad*, pero el japonés es plural.
   - **Dr. Petrov:** no le habla directamente en lo leído; lo nombra con su título (`map/tow41#57.6`). Si aparece una línea dirigida a él, queda pendiente.
-  - **Digimon:** no hay líneas suyas dirigidas a uno en concreto. Habla de ellos con familiaridad de vecino, ベタモンのやつ, あやつ (`map/tow41#10.210`, `15.210`). Propuesta: *tú*.
+  - **Digimon:** no hay líneas suyas dirigidas a uno en concreto. Habla de ellos con familiaridad de vecino, ベタモンのやつ, あやつ (`map/tow41#10.210`, `15.210`). *Tú*.
   - **Cómo lo tratan a él:** Niko y Akiho, de *tú* (`map/tow41#26.110`, `26.240`).
 - **Registro:** de viejo sabio y campechano. Habla llano, con giros de otra época, y mezcla el consejo con el entusiasmo.
   - **Japonés de anciano** (わし, じゃ, のう, ておる, ぞい): en español pasa al ritmo y a un vocabulario con años, no a un arcaísmo de caballero andante. Ni *vos* ni *vosotros*, ni palabras de pueblo de ningún país, ni faltas de pronunciación.
@@ -15,7 +15,7 @@
   - **Humor:** se ríe de su edad, se entusiasma con las novedades y presume un poco de ellas (`map/tow41#12.330`, `12.380`, `17.100`, `26.100`).
   - **Solemne:** cuando agradece o confía algo importante baja el ritmo y habla con frases más nobles (`map/are41#72.100` a `72.500`, `map/tow41#73.2`, `73.3`).
   - **Instructor:** en las explicaciones del juego es ordenado y claro, con la voz más contenida (`map/tra01#18.1` a `18.7`, `map/tow41#65.1`). Primero se entiende el dato; el personaje asoma al abrir y al cerrar.
-- **Muletillas y tics:** las soluciones son propuestas (E-22, E-23). Cada una va donde la línea la trae: con una marca por cuadro basta, y no se añade ninguna donde no hay (E-3).
+- **Muletillas y tics:** soluciones aprobadas (E-22, E-23). Cada una va donde la línea la trae: con una marca por cuadro basta, y no se añade ninguna donde no hay (E-3).
   - **じゃ, ておる, ぞい, ぞよ:** están en casi todo lo que dice y no tienen equivalente. No se marcan con una palabra fija: van al tono general, y ぞい y ぞよ, también a la exclamación (`map/tow41#61.1`, `72.2`).
   - **ジジイ** (*this old Jijimon*, *this old man*): «este viejo», hablando de sí mismo en tercera persona (`map/tow41#26.100`, `26.280`, `52.1`). Es su rasgo más reconocible, pero solo sale tres veces: no se extiende a cada わし, que es un simple *yo*.
   - **Risa** ふぉっふぉっ, ほっほ (*Fuhaha*, *Ohoho*, *Hoho*): «jo, jo», siempre igual aunque el inglés la cambie (`map/tow41#18.100`, `26.370`, `26.395`).

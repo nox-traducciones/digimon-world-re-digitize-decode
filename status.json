@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-29",
  "status": "preparation",
- "stage": "Glosario y fichas",
+ "stage": "Piloto",
  "version": null,
  "lines": 52399,
  "done": 0,
@@ -65,14 +65,14 @@
   {
    "n": 3,
    "name": "Glosario y fichas",
-   "state": "in_progress",
+   "state": "done",
    "note": null
   },
   {
    "n": 4,
    "name": "Set de oro",
-   "state": "pending",
-   "note": null
+   "state": "done",
+   "note": "14 de 15 (oro-001)"
   },
   {
    "n": 5,

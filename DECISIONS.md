@@ -21,3 +21,11 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
   - Tipo 魔王型: «Digimon Señor Demonio». Reglas de torneo: «Solo Novato», «Solo tipo Fuego». «Agumon Line» y parecidos: «Línea de Agumon». Alimentos con «Digi-»: «Digi» pegado a la palabra en español («Digihongo»).
   - `keep/system#5611` y `#5612`: el parche cruzó los nombres; van «Habilidades de Naturaleza» y «Habilidades de Aire», según el japonés.
   - Etiquetas donde no cabe el español: las abreviaturas propuestas, que se miran en el juego ([PENDING.md](PENDING.md)).
+- **2026-12-29** Errores del parche: si el inglés contradice al japonés, manda el japonés, y solo en esos casos (STYLE E-1).
+- **2026-12-29** Groserías: con la intensidad del japonés, más leve que la del parche (STYLE E-22).
+- **2026-12-29** Género del jugador: puede ser Taiga o Rina con el mismo texto, así que nunca se marca, ni en sus respuestas ni en lo que le dicen (STYLE E-41).
+- **2026-12-29** Fichas aprobadas: Mirei, Yuuya, Akiho, Niko, Jijimon, Lili y Taiga. *Tú* en todas; solo Mirei trata de *usted* al Dr. Petrov.
+- **2026-12-29** Niko: el ruso se recupera donde lo trae el japonés: «¡Jarashó!» (ハラショー), «Spasiba» (スパシーバ) e «Izviniche» (イズヴィニーチェ).
+- **2026-12-29** Lili: el francés se conserva solo donde lo trae el inglés, y bien escrito. Su nombre completo es «Emilie de Rochefort». «Catherine» lleva femenino.
+- **2026-12-29** Set de oro aprobado: 15 casos (`golden.jsonl`).
+- **2026-12-29** Prueba `oro-001` aceptada por el usuario con 14 de 15: los agentes acertaron en todos y el caso O-12 estaba mal planteado (en `keep/system#46` sí cabe «Felicidad»). Si el set se vuelve a pasar, O-12 se cambia por `keep/system#16`, «Definit.» (54 píxeles de 63; «Definitivo» ocupa 71).

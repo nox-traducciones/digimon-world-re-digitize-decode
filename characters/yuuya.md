@@ -1,7 +1,7 @@
 # Yuuya
 
 - **Género:** masculino. Lo marca el japonés: 息子 («hijo»: `map/are_npc460#2.700`, `keep/news_texts#5`), ユウヤ君 (`keep/news_texts#5`) y 彼 en boca de Mirei (`map/for04#10.1200`). Habla de sí mismo siempre con 僕.
-- **Trato:** *tú* con todos y *ustedes* a varios. **Propuesta, pendiente de aprobar** (STYLE E-30).
+- **Trato:** *tú* con todos y *ustedes* a varios. (STYLE E-30).
   - **Por qué:** en japonés usa です／ます con las personas, pero es una cortesía de superioridad, no de respeto: menos de la mitad de sus líneas la llevan, la mezcla con formas llanas en el mismo parlamento y da órdenes secas (`map/mgm00#301.500`). La distancia va en el vocabulario y el tono, no en el *usted*.
   - **Alternativa:** *usted* con las personas y *tú* con los Digimon. Marcaría más la distancia, pero sonaría raro entre chicos de su edad y chocaría con las órdenes y los insultos.
   - **Jugador (`<n1001>`):** *tú*. En japonés alterna あなた y キミ／君 durante todo el juego (`map/gro03#5.100`, `map/sno01#0.200`); en español no cambia. Lo llama por su nombre.
