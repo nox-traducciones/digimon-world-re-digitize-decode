@@ -19,7 +19,10 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 ### De los lotes 008 a 011
 
-- [ ] Nombres de objetos y accesorios que ya salen en `keep/messages` y todavía no tienen fila en el glosario: accesorios (`#995` a `#1000`), discos y otros objetos (`#926` a `#942`, `#1085`, `#1272`, `#1276`, `#1314`). Se fijan al traducir Objetos y equipo, y estas líneas se igualan.
+- [ ] Nombres de Objetos y equipo: están en `translation/keep/*_names.jsonl`, pero no tienen fila en el glosario, así que `loc.py` no los pone en los lotes de correos y diálogos. Propuesta: agregar los que se repiten en otros textos, antes de Secundarias e Historia.
+- [ ] Estadísticas a media frase: las descripciones de objetos escriben «Ataque» y «Defensa», como el glosario; los emblemas (`keep/key_item_texts#57` a `#63`) y los ataques, en minúscula (E-59). Propuesta: mayúscula solo cuando se nombra el valor de la ficha («sube 10 la Defensa»).
+- [ ] `GranKuwagamon` (`keep/library_names#279`) y `GrandKuwagamon` (`keep/digimon_names#231`): el parche usa los dos. Se fija al traducir Criaturas.
+- [ ] Datos que solo trae el japonés y que se quitaron por E-1: que un objeto se usa solo en combate o que sube «mucho» (`keep/item_texts#11`, `#16` a `#22`, `#94`, `#163`, `#165`, `#166`, `#243` a `#249`, `#263` a `#265`, `#418`, `#419`). Propuesta: volver a ponerlos, porque ayudan a jugar.
 - [ ] `keep/messages#1032`: «¡Ya puedes pagar la cuenta de la mercancía que compraste!»; no está claro a qué función del juego se refiere 精算.
 - [ ] `keep/messages#1042`: ハヤブサ → «salto doble cruzado», de cuerda; el parche dice «somersault» (voltereta).
 
@@ -117,3 +120,57 @@ Líneas delicadas (E-23): la solución ya está puesta y es provisional.
 ### interfaz-011
 
 - [ ] `keep/messages#1169` (delicadas, término): «Hey, I want to try getting lost. I'm curious about the "lost phenomenon".» → «Uy, quiero probar eso de “perderse”. El fenómeno de los perdidos me da curiosidad~». Mismo término que en `interfaz-010`: se decide junto con `#1057`. Alternativa: «Uy, quiero probar eso de “desconectarse”. El fenómeno de la desconexión me da curiosidad~».
+
+### objetos-001
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional. Las parejas cambian juntas, y los diálogos y recetas que mencionan estos objetos se igualan al traducirlos.
+
+- [ ] `keep/item_names#43` (delicadas, juego de palabras): «Cherry Radish» → «Rábano canario». El japonés es el rábano de la isla Sakurajima, con el signo de isla (島) cambiado por el de pájaro (鳥), que se le parece; «canario» es a la vez un pájaro y lo que viene de unas islas. No tiene que ver con cerezas, como puso el parche. Alternativa: «Rábano Sakuradori».
+- [ ] `keep/item_names#44`, `#266` (delicadas, juego de palabras): «Scratchy Grass», «Juicy Grass» → «Hierbabuenabuena» y «Hierbabuenísima». El japonés toma una hierba común (*penpen-gusa*) y le repite una sílaba de más; en la segunda, más potente, cambia el sonido (*ponponpon*). Aquí se hace lo mismo con la hierbabuena. Alternativa, solo con el sonido: «Hierba tintintín» y «Hierba tantantán».
+- [ ] `keep/item_names#49` (delicadas, juego de palabras): «Smiling Apple» → «Manzanrisa». Junta manzana y risa, como el japonés, y termina igual que «sonrisa». Alternativa: «Manzana risueña», como `#409` («Bebida risueña»).
+- [ ] `keep/item_names#54` (delicadas, juego de palabras): «Super Veggie» → «Mondrágora». El japonés es «mandrágora» con *mon* de Digimon al comienzo, y en español basta cambiar la misma letra. Alternativa: «Digimandrágora».
+- [ ] `keep/item_names#81`, `#417` (delicadas, juego de palabras): «Chain Melon», «Chain Marron» → «Melón encadenado» y «Castaña encadenada». En japonés, «con cadenas» suena igual que «medio podrido»; en el nombre va lo claro, y el juego puede ir en la descripción (`keep/item_texts#81`): «No está caducado, sino encadenado». El parecido entre *melon* y *marron* se pierde, porque «marrón» se lee como color. Alternativa, que mezcla decadente y cadena: «Melón decadenado» y «Castaña decadenada».
+- [ ] `keep/item_names#414` (delicadas, juego de palabras): «Alrau Mandrake» → «Mandragondulante». El japonés encima *Alraune* (mandrágora, en alemán) con «ondular»; aquí se enciman mandrágora y ondulante. Alternativa, más corta, pero parece una errata de «Mondrágora»: «Ondrágora».
+- [ ] `keep/item_names#350` (delicadas, referencia): «CHO Alloy» → «Superaleación». *Chogokin* (超合金, «superaleación») es el metal de *Mazinger Z* y la línea de juguetes que salió de ahí; «CHO» solo no dice nada en español. Alternativa: «Aleación Chogokin».
+- [ ] `keep/item_names#416`, `#420` (delicadas, referencia): «Super Dengeki Lemon», «Dengeki Digicatfish» → «Superlimón Dengeki» y «Digibagre Dengeki». Son regalos de la revista *Dengeki Nintendo*, y la marca queda, como en los de *Famitsu* (`#400` a `#403`). *Dengeki* también es «descarga eléctrica»: ese chiste ya está en la descripción. Alternativa para el limón: «Limón electrizante Dengeki».
+- [ ] `keep/key_item_names#108`, `#101` (delicadas, juego de palabras): «High-High Potion», «High-High Recipe» → «Poción Arriba-Arriba» y «Receta: Arriba-Arriba». Es una bebida que levanta el ánimo, y quien la pide está triste y quiere algo *hai-hai*; «¡arriba, arriba!» anima igual y sirve en ese diálogo. La receta va sin «poción» para que quepa. Alternativa: «Poción Yupi-Yupi» y «Receta: poción Yupi-Yupi».
+- [ ] `keep/accessory_names#173` (delicadas, referencia): «Pegasus Mix Mori» → «Peinado Pegascenso». El nombre completo es el de un peinado altísimo que fue meme en Japón y está en la descripción; el del objeto es una versión revuelta de ese, con «Pegaso» y «ascenso» en una palabra. Alternativa: «Copete Pegaso Mix».
+- [ ] `keep/skill_names#26`, `#25` (corrector, E-50): los nombres oficiales «Espiral mágico» y «Súper trueno» tienen un error; propuesta: «Espiral mágica» y «Supertrueno», y su fila del glosario.
+- [ ] `keep/accessory_names#54` a `#59` (*Goggles*): «Lentes de Tai» y parecidos, porque «gogles» es regional. Se confunden un poco con los anteojos; alternativa: «Visor de Tai».
+- [ ] `keep/skill_names#134`: parece un hueco de los programadores («Hueco de jefe aprendiz»), no un texto que se vea; propuesta: pasarlo a los rellenos (T-6).
+- [ ] Nombres que no caben con la forma del glosario y van abreviados (T-3): «Tarjeta de almac. α» y las demás tarjetas, «Tormenta ígnea» (`keep/finisher_names#7`), «Tormenta tóxica» (`#28`), «Comp. con pérdida» (`#61`) y «Muerte leche-sésamo» (`keep/skill_names#155`).
+
+### objetos-002
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/item_texts#81` (delicadas, juego de palabras): «Just before rotting away, this melon absorbed and took on chains instead...» → «Un melón legendario: no está caducado, sino encadenado...». El japonés juega con *kusarikake* (medio podrido) y *kusari* (cadena); aquí riman «caducado» y «encadenado», y encaja con «Melón encadenado» (`keep/item_names#81`): si cambia el nombre, cambia la descripción. Alternativa: «no está pasado, sino encadenado».
+
+### objetos-003
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/item_texts#379` (delicadas, juego de palabras): «The author of this Manual seems to be named "Mr. Handy".» → «Parece que su autor se llama “Manuel Práctico”.». El autor se llama como su manual, y en español «Manual práctico» da un nombre de persona con cambiar una letra. Alternativa, más cerca del original: «“Don Práctico”».
+- [ ] `keep/item_texts#384` (delicadas, juego de palabras): «Semi-finished Parts.» → «Piezas perfectas a medias.». El japonés se contradice a propósito («perfectas de un modo incompleto»); se quedó la solución de quien tradujo, que hace lo mismo y explica el nombre «Piezas semiperfectas». Alternativa: «Piezas perfectamente incompletas.».
+
+### objetos-004
+
+- [ ] `keep/key_item_texts#46` (delicadas, juego de palabras): «Power is POWER!» → «¡La fuerza hace la fuerza!». El japonés repite la misma palabra, la segunda vez en inglés, como si fuera un gran lema; aquí se le hace lo mismo a «la unión hace la fuerza». Alternativa, como el parche: «¡El poder es PODER!».
+
+### objetos-005
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/accessory_texts#16` (delicadas, referencia): «Blue cat! No, Wanyamon is a Digimon, not a cat. Or is it...?» → «¡Un gato azul! No, Wanyamon es un Digimon, no un gato... De verdad que no.». Parece un guiño a *Doraemon*, y «gato azul» basta para pensar en él. En el remate manda el japonés: insiste en que no lo es, sin mucha convicción. Alternativa: «... Que no, que no lo es.».
+- [ ] `keep/accessory_texts#59` (delicadas, referencia): «Will you become someone who saves the weak?» → «¿Quizá ya no puedas quedarte de brazos cruzados ante nada?». Manda el japonés: es lo que dice siempre Mikey (*hottokenai*, «no puedo dejarlo así»). Falta comprobar cómo lo dice en el doblaje latino. Alternativa: «¿Quizá ya no puedas dejar a nadie a su suerte?».
+- [ ] `keep/accessory_texts#102` (delicadas, juego de palabras): «The so-called "beaglepuss", also known as "Groucho glasses"...» → «Los llamados “lentes con bigote”. Por cierto, los “lentes de nariz” son otros...». El japonés aclara dos nombres que se confunden, uno con «bigote» y otro con «nariz»; con los de broma, que traen las dos cosas, la confusión también funciona aquí. Alternativa, con el nombre exacto de los segundos, pero sin el parecido: «los “quevedos” son otros».
+- [ ] `keep/accessory_texts#118` (delicadas, referencia): «T-This knit hat... Could it be that legendary...?» → «¡E-Este gorro de lana...! ¿No será... aquel legendario...?». Por el nombre («Gorro World»), apunta al primer *Digimon World*; como en el original, no se dice. Alternativa, sin «legendario», que solo está en el parche: «¿No será... aquel...?».
+- [ ] `keep/accessory_texts#173` (delicadas, referencia): «The formal name is actually "Ascension Pegasus Mix Mori". Indeed an ascending experience is awaiting you.» → «Su nombre oficial es “Peinado Pegaso en Ascenso Mix”. Te espera una experiencia como para tocar el cielo con las manos.». Es el nombre completo del peinado que fue meme en Japón, y de ahí sale «Pegascenso»; el dicho japonés de subir al cielo de felicidad tiene su igual en español, y sirve para un peinado tan alto. Alternativa: «Te espera una experiencia celestial.».
+
+### objetos-006
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/skill_texts#102` (delicadas, nombre): «its katana "Dan Kon"» → «su puñal, “Otokodama”». Es la lectura oficial de *Time Stranger* (G-1); la del parche es otra lectura de los mismos signos. Significa «alma de hombre» y se repite en `keep/library_texts#103`, sin traducir: si se aprueba, falta su fila en el glosario. Alternativa, con el sentido: «“Alma de Hombre”».
+- [ ] `keep/skill_texts#104` (delicadas, término): «Throw a single piece of poop which underwent the "Platina" refinement process...» → «Lanza un solo trozo del residuo (popó) que deja el refinado de la “platina”.». *Platina* es la forma oficial de *Time Stranger* («Mina Platina», «refinamiento de "platina"»), y el paréntesis del japonés es el chiste. Se repite en `keep/library_texts#102`, sin traducir. Alternativa: «Lanza un popó que sobró de refinar la “platina”.».
+- [ ] `keep/finisher_texts#44` (delicadas, referencia): «Improve. Adapt. Overcome. Raise all of the user's stats.» → «Mejorar. Adaptarse. Vencer. Aumenta todas sus estadísticas.». El parche cambia una palabra del lema de los marines («Improvise. Adapt. Overcome.») para que calce con el ataque, «Mejora»; en infinitivo suena a lema y no se confunde con lo que hace el ataque. Alternativa, como el japonés, que no trae el lema: «Aumenta todas sus estadísticas.».

@@ -4,7 +4,7 @@
  "stage": "Piloto",
  "version": null,
  "lines": 52399,
- "done": 4874,
+ "done": 6738,
  "sections": [
   {
    "name": "Interfaz",
@@ -15,7 +15,7 @@
   {
    "name": "Objetos y equipo",
    "lines": 1858,
-   "done": 8,
+   "done": 1858,
    "common": true
   },
   {
@@ -33,7 +33,7 @@
   {
    "name": "Secundarias",
    "lines": 1965,
-   "done": 244,
+   "done": 258,
    "common": true
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "9,3 %"
+   "note": "12,9 %"
   },
   {
    "n": 7,

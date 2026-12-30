@@ -1,2 +1,422 @@
 {"key": "keep/item_names#0", "es": "Nada"}
+{"key": "keep/item_names#1", "es": "Disco de PS pequeño"}
+{"key": "keep/item_names#2", "es": "Disco de PS mediano"}
+{"key": "keep/item_names#3", "es": "Disco de PS grande"}
+{"key": "keep/item_names#4", "es": "Superdisco de PS"}
+{"key": "keep/item_names#5", "es": "Disco de PM"}
+{"key": "keep/item_names#6", "es": "Disco de PM mediano"}
+{"key": "keep/item_names#7", "es": "Disco de PM grande"}
+{"key": "keep/item_names#8", "es": "Disco doble"}
+{"key": "keep/item_names#9", "es": "Disco curativo"}
+{"key": "keep/item_names#10", "es": "Disco universal"}
+{"key": "keep/item_names#11", "es": "Disco antialteración"}
+{"key": "keep/item_names#12", "es": "Disco de reanimación"}
+{"key": "keep/item_names#13", "es": "Superdisco de reanimación"}
+{"key": "keep/item_names#14", "es": "Curita"}
+{"key": "keep/item_names#15", "es": "Curita DX"}
+{"key": "keep/item_names#16", "es": "Complemento de ataque"}
+{"key": "keep/item_names#17", "es": "Complemento de defensa"}
+{"key": "keep/item_names#18", "es": "Complemento de velocidad"}
+{"key": "keep/item_names#19", "es": "Complemento universal"}
+{"key": "keep/item_names#20", "es": "Complemento de ataque S"}
+{"key": "keep/item_names#21", "es": "Complemento de defensa S"}
+{"key": "keep/item_names#22", "es": "Complemento de velocidad S"}
+{"key": "keep/item_names#23", "es": "Piloto automático"}
+{"key": "keep/item_names#24", "es": "Chip de ataque"}
+{"key": "keep/item_names#25", "es": "Chip de defensa"}
+{"key": "keep/item_names#26", "es": "Chip de inteligencia"}
+{"key": "keep/item_names#27", "es": "Chip de velocidad"}
+{"key": "keep/item_names#28", "es": "Chip de PS"}
+{"key": "keep/item_names#29", "es": "Chip de PM"}
+{"key": "keep/item_names#30", "es": "Chip diabólico A"}
+{"key": "keep/item_names#31", "es": "Chip diabólico D"}
+{"key": "keep/item_names#32", "es": "Chip diabólico E"}
+{"key": "keep/item_names#33", "es": "Baño portátil"}
+{"key": "keep/item_names#34", "es": "Manual de entrenamiento"}
+{"key": "keep/item_names#35", "es": "Almohada de sueño"}
+{"key": "keep/item_names#36", "es": "Amuleto antienemigos"}
+{"key": "keep/item_names#37", "es": "Señal atraeenemigos"}
+{"key": "keep/item_names#38", "es": "Sandalias saludables"}
+{"key": "keep/item_names#39", "es": "Carne"}
+{"key": "keep/item_names#40", "es": "Carne gigante"}
+{"key": "keep/item_names#41", "es": "Carne suprema"}
+{"key": "keep/item_names#42", "es": "Zanahoria desafío"}
+{"key": "keep/item_names#43", "es": "Rábano canario"}
+{"key": "keep/item_names#44", "es": "Hierbabuenabuena"}
+{"key": "keep/item_names#45", "es": "Digihongo"}
+{"key": "keep/item_names#46", "es": "Hongo rompenieves"}
+{"key": "keep/item_names#47", "es": "Hongo de lujo"}
+{"key": "keep/item_names#48", "es": "Piña de Digipino"}
+{"key": "keep/item_names#49", "es": "Manzanrisa"}
+{"key": "keep/item_names#50", "es": "Limón superelectromagnético"}
+{"key": "keep/item_names#51", "es": "Bellota de oro"}
+{"key": "keep/item_names#52", "es": "Fresa pesada"}
+{"key": "keep/item_names#53", "es": "Castaña celestial"}
+{"key": "keep/item_names#54", "es": "Mondrágora"}
+{"key": "keep/item_names#55", "es": "Cactus comestible"}
+{"key": "keep/item_names#56", "es": "Naranja-plátano"}
+{"key": "keep/item_names#57", "es": "Fruto de fuerza"}
+{"key": "keep/item_names#58", "es": "Fruto de dureza"}
+{"key": "keep/item_names#59", "es": "Fruto de ligereza"}
+{"key": "keep/item_names#60", "es": "Fruto de sabiduría"}
+{"key": "keep/item_names#61", "es": "Fruto de vigor"}
+{"key": "keep/item_names#62", "es": "Fruto de calma"}
+{"key": "keep/item_names#63", "es": "Digianchoa"}
+{"key": "keep/item_names#64", "es": "Digicarpín"}
+{"key": "keep/item_names#65", "es": "Digitrucha"}
+{"key": "keep/item_names#66", "es": "Digitrucha negra"}
+{"key": "keep/item_names#67", "es": "Digibagre"}
+{"key": "keep/item_names#68", "es": "Digilubina"}
+{"key": "keep/item_names#69", "es": "Digimedaka"}
+{"key": "keep/item_names#70", "es": "Digipez dorado"}
+{"key": "keep/item_names#71", "es": "Digicarpa"}
+{"key": "keep/item_names#72", "es": "Digicarpa negra"}
+{"key": "keep/item_names#73", "es": "Digiamarguillo"}
+{"key": "keep/item_names#74", "es": "Digisalmón"}
+{"key": "keep/item_names#75", "es": "Digilocha"}
+{"key": "keep/item_names#76", "es": "Digianguila"}
+{"key": "keep/item_names#77", "es": "Digiarowana"}
+{"key": "keep/item_names#78", "es": "Digipirarucú"}
+{"key": "keep/item_names#79", "es": "Carne podrida"}
+{"key": "keep/item_names#80", "es": "Hongo del azar"}
+{"key": "keep/item_names#81", "es": "Melón encadenado"}
+{"key": "keep/item_names#82", "es": "Objeto sin usar"}
+{"key": "keep/item_names#83", "es": "Objeto sin usar"}
+{"key": "keep/item_names#84", "es": "Estrella de mar gigante"}
+{"key": "keep/item_names#85", "es": "Estrella de mar diminuta"}
+{"key": "keep/item_names#86", "es": "Estrella de mar puntiaguda"}
+{"key": "keep/item_names#87", "es": "Estrella de mar redondita"}
+{"key": "keep/item_names#88", "es": "Estrella de mar lisa"}
+{"key": "keep/item_names#89", "es": "Estrella de mar rugosa"}
+{"key": "keep/item_names#90", "es": "Mineral gigante"}
+{"key": "keep/item_names#91", "es": "Guijarro común"}
+{"key": "keep/item_names#92", "es": "Digihongo verde"}
+{"key": "keep/item_names#93", "es": "Objeto muy sucio"}
+{"key": "keep/item_names#94", "es": "Disco RE"}
+{"key": "keep/item_names#95", "es": "Objeto sin usar"}
+{"key": "keep/item_names#96", "es": "Objeto sin usar"}
+{"key": "keep/item_names#97", "es": "Objeto sin usar"}
+{"key": "keep/item_names#98", "es": "Objeto sin usar"}
+{"key": "keep/item_names#99", "es": "Objeto sin usar"}
+{"key": "keep/item_names#100", "es": "Garra gigante"}
+{"key": "keep/item_names#101", "es": "Fragmento de llama"}
+{"key": "keep/item_names#102", "es": "Alas llameantes"}
+{"key": "keep/item_names#103", "es": "Alas diabólicas"}
+{"key": "keep/item_names#104", "es": "Melena justiciera"}
+{"key": "keep/item_names#105", "es": "Túnica inmaculada"}
+{"key": "keep/item_names#106", "es": "Ala de bestia mítica"}
+{"key": "keep/item_names#107", "es": "Yelmo de acero"}
+{"key": "keep/item_names#108", "es": "Sangre de serpiente marina"}
+{"key": "keep/item_names#109", "es": "Pelaje de mithril"}
+{"key": "keep/item_names#110", "es": "Cuerno feroz"}
+{"key": "keep/item_names#111", "es": "Fruto solar"}
+{"key": "keep/item_names#112", "es": "Guante de bestia"}
+{"key": "keep/item_names#113", "es": "Virus carmesí"}
+{"key": "keep/item_names#114", "es": "Hierba gatera sagrada"}
+{"key": "keep/item_names#115", "es": "Armadura de hierro integral"}
+{"key": "keep/item_names#116", "es": "Cuerno de mithril"}
+{"key": "keep/item_names#117", "es": "Piezas metálicas"}
+{"key": "keep/item_names#118", "es": "Piezas prototipo"}
+{"key": "keep/item_names#119", "es": "Brazo arrasador de dragón oscuro"}
+{"key": "keep/item_names#120", "es": "Peluche del amor"}
+{"key": "keep/item_names#121", "es": "Plátano rey"}
+{"key": "keep/item_names#122", "es": "Alas sagradas doradas"}
+{"key": "keep/item_names#123", "es": "Armadura dorada"}
+{"key": "keep/item_names#124", "es": "Cuerno filo de trueno"}
+{"key": "keep/item_names#125", "es": "Plátano de metal"}
+{"key": "keep/item_names#126", "es": "Alas de ángel y demonio"}
+{"key": "keep/item_names#127", "es": "Revólver gigante"}
+{"key": "keep/item_names#128", "es": "Semilla de lila"}
+{"key": "keep/item_names#129", "es": "Puños relámpago"}
+{"key": "keep/item_names#130", "es": "Invitación nocturna"}
+{"key": "keep/item_names#131", "es": "Grandes alas plateadas"}
+{"key": "keep/item_names#132", "es": "Alas negras de dama"}
+{"key": "keep/item_names#133", "es": "Hojas gemelas gigantes"}
+{"key": "keep/item_names#134", "es": "Mano de mithril"}
+{"key": "keep/item_names#135", "es": "Arco sagrado"}
+{"key": "keep/item_names#136", "es": "Llama azul"}
+{"key": "keep/item_names#137", "es": "Cuerno de rey"}
+{"key": "keep/item_names#138", "es": "Alas del firmamento"}
+{"key": "keep/item_names#139", "es": "Cuerno de bestia marina"}
+{"key": "keep/item_names#140", "es": "Agua bendita angelical"}
+{"key": "keep/item_names#141", "es": "Prueba del valor"}
+{"key": "keep/item_names#142", "es": "Horquilla seductora"}
+{"key": "keep/item_names#143", "es": "Pistolas infernales"}
+{"key": "keep/item_names#144", "es": "Alma del caos"}
+{"key": "keep/item_names#145", "es": "Materia oscura"}
+{"key": "keep/item_names#146", "es": "Uniforme de la justicia"}
+{"key": "keep/item_names#147", "es": "Gema de amor y belleza"}
+{"key": "keep/item_names#148", "es": "Prueba de caballero sagrado"}
+{"key": "keep/item_names#149", "es": "Grandes alas solares"}
+{"key": "keep/item_names#150", "es": "Garras de luna llena"}
+{"key": "keep/item_names#151", "es": "Anticuerpo X del valor"}
+{"key": "keep/item_names#152", "es": "Lanza sagrada perfecta"}
+{"key": "keep/item_names#153", "es": "Metal de hielo"}
+{"key": "keep/item_names#154", "es": "Cañón bestial"}
+{"key": "keep/item_names#155", "es": "Espada demoledora gigante"}
+{"key": "keep/item_names#156", "es": "Gran lanza del emperador dragón"}
+{"key": "keep/item_names#157", "es": "Alas celestiales doradas"}
+{"key": "keep/item_names#158", "es": "Pelaje de tundra"}
+{"key": "keep/item_names#159", "es": "Diginúcleo misterioso"}
+{"key": "keep/item_names#160", "es": "Agua iónica digital"}
+{"key": "keep/item_names#161", "es": "Complemento de firmeza"}
+{"key": "keep/item_names#162", "es": "Disco RE reforzado"}
+{"key": "keep/item_names#163", "es": "Disco de movimiento especial"}
+{"key": "keep/item_names#164", "es": "Disco sedante"}
+{"key": "keep/item_names#165", "es": "Complemento de frenesí"}
+{"key": "keep/item_names#166", "es": "Complemento de celeridad"}
+{"key": "keep/item_names#167", "es": "Señuelo de carne"}
+{"key": "keep/item_names#168", "es": "Señuelo de carne gigante"}
+{"key": "keep/item_names#169", "es": "Señuelo de carne suprema"}
+{"key": "keep/item_names#170", "es": "Objeto sin usar"}
+{"key": "keep/item_names#171", "es": "Objeto sin usar"}
+{"key": "keep/item_names#172", "es": "Cola ferroviaria"}
+{"key": "keep/item_names#173", "es": "Té de luz entre hojas"}
+{"key": "keep/item_names#174", "es": "Té de la antigua capital"}
+{"key": "keep/item_names#175", "es": "Café antiguo"}
+{"key": "keep/item_names#176", "es": "Té subterráneo"}
+{"key": "keep/item_names#177", "es": "Té oolong fluorescente"}
+{"key": "keep/item_names#178", "es": "Bebida neón"}
+{"key": "keep/item_names#179", "es": "Soda digital"}
+{"key": "keep/item_names#180", "es": "Té calentito"}
+{"key": "keep/item_names#181", "es": "Jugo helado"}
+{"key": "keep/item_names#182", "es": "Soda File"}
+{"key": "keep/item_names#183", "es": "Agua infinita"}
+{"key": "keep/item_names#184", "es": "Digicalamar"}
+{"key": "keep/item_names#185", "es": "Digiatún"}
+{"key": "keep/item_names#186", "es": "Digicangrejo"}
+{"key": "keep/item_names#187", "es": "Digiballena"}
+{"key": "keep/item_names#188", "es": "Pequeño rey Digianchoa"}
+{"key": "keep/item_names#189", "es": "Rey común Digicarpín"}
+{"key": "keep/item_names#190", "es": "Rey de huevas Digitrucha"}
+{"key": "keep/item_names#191", "es": "Rey negro Digitrucha negra"}
+{"key": "keep/item_names#192", "es": "Rey sísmico Digibagre"}
+{"key": "keep/item_names#193", "es": "Dios pez Digilubina"}
+{"key": "keep/item_names#194", "es": "Príncipe Digimedaka"}
+{"key": "keep/item_names#195", "es": "Rey de oro Digipez dorado"}
+{"key": "keep/item_names#196", "es": "Gran rey Digicarpa"}
+{"key": "keep/item_names#197", "es": "Rey fuerte Digicarpa negra"}
+{"key": "keep/item_names#198", "es": "Rey raro Digiamarguillo"}
+{"key": "keep/item_names#199", "es": "Rey gélido Digisalmón"}
+{"key": "keep/item_names#200", "es": "Rey barbudo Digilocha"}
+{"key": "keep/item_names#201", "es": "Rey sabroso Digianguila"}
+{"key": "keep/item_names#202", "es": "Rey dragón Digiarowana"}
+{"key": "keep/item_names#203", "es": "Rey tirano Digipirarucú"}
+{"key": "keep/item_names#204", "es": "Gran rey Digicalamar"}
+{"key": "keep/item_names#205", "es": "Rey destructor Digiatún"}
+{"key": "keep/item_names#206", "es": "Rey Digicangrejo"}
+{"key": "keep/item_names#207", "es": "Titán divino Digiballena"}
+{"key": "keep/item_names#208", "es": "Objeto sin usar"}
+{"key": "keep/item_names#209", "es": "Guantes de cactus"}
+{"key": "keep/item_names#210", "es": "Alas de hoja de hada"}
+{"key": "keep/item_names#211", "es": "Garra fósil"}
+{"key": "keep/item_names#212", "es": "Metal negro"}
+{"key": "keep/item_names#213", "es": "Cañón electromagnético oxidado"}
+{"key": "keep/item_names#214", "es": "Objeto sin usar"}
+{"key": "keep/item_names#215", "es": "Objeto sin usar"}
+{"key": "keep/item_names#216", "es": "Anticuerpo X carmesí"}
+{"key": "keep/item_names#217", "es": "Anticuerpo X definitivo"}
+{"key": "keep/item_names#218", "es": "Anticuerpo X supremo"}
+{"key": "keep/item_names#219", "es": "Carne bien cocida"}
+{"key": "keep/item_names#220", "es": "Objeto sin usar"}
+{"key": "keep/item_names#221", "es": "Objeto sin usar"}
+{"key": "keep/item_names#222", "es": "Objeto sin usar"}
+{"key": "keep/item_names#223", "es": "Alas de dragón bravío"}
+{"key": "keep/item_names#224", "es": "Armadura dorada del milagro"}
+{"key": "keep/item_names#225", "es": "Bola de nieve"}
+{"key": "keep/item_names#226", "es": "Basura de la Mansión DoReMiFa"}
+{"key": "keep/item_names#227", "es": "Disquete de PS"}
+{"key": "keep/item_names#228", "es": "Disquete de PS mediano"}
+{"key": "keep/item_names#229", "es": "Disquete de PS grande"}
+{"key": "keep/item_names#230", "es": "Superdisquete de PS"}
+{"key": "keep/item_names#231", "es": "Disquete de PM"}
+{"key": "keep/item_names#232", "es": "Disquete de PM mediano"}
+{"key": "keep/item_names#233", "es": "Disquete de PM grande"}
+{"key": "keep/item_names#234", "es": "Disquete doble"}
+{"key": "keep/item_names#235", "es": "Disquete curativo"}
+{"key": "keep/item_names#236", "es": "Disquete RE"}
+{"key": "keep/item_names#237", "es": "Disquete universal"}
+{"key": "keep/item_names#238", "es": "Disquete antialteración"}
+{"key": "keep/item_names#239", "es": "Disquete de reanimación"}
+{"key": "keep/item_names#240", "es": "Superdisquete de reanimación"}
+{"key": "keep/item_names#241", "es": "Venda"}
+{"key": "keep/item_names#242", "es": "Venda infinita"}
+{"key": "keep/item_names#243", "es": "Memoria de ataque"}
+{"key": "keep/item_names#244", "es": "Memoria de defensa"}
+{"key": "keep/item_names#245", "es": "Memoria de velocidad"}
+{"key": "keep/item_names#246", "es": "Memoria universal"}
+{"key": "keep/item_names#247", "es": "Memoria de ataque S"}
+{"key": "keep/item_names#248", "es": "Memoria de defensa S"}
+{"key": "keep/item_names#249", "es": "Memoria de velocidad S"}
+{"key": "keep/item_names#250", "es": "Baño portátil"}
+{"key": "keep/item_names#251", "es": "Piloto infinito"}
+{"key": "keep/item_names#252", "es": "Fruta de 3 dimensiones"}
+{"key": "keep/item_names#253", "es": "Fruta de 6 dimensiones"}
+{"key": "keep/item_names#254", "es": "Fruta de 12 dimensiones"}
+{"key": "keep/item_names#255", "es": "Fruta de 24 dimensiones"}
+{"key": "keep/item_names#256", "es": "Megacarne"}
+{"key": "keep/item_names#257", "es": "Gigacarne"}
+{"key": "keep/item_names#258", "es": "Teracarne"}
+{"key": "keep/item_names#259", "es": "Hongo infinito"}
+{"key": "keep/item_names#260", "es": "Disquete RE reforzado"}
+{"key": "keep/item_names#261", "es": "Disquete de movimiento especial"}
+{"key": "keep/item_names#262", "es": "Disquete sedante"}
+{"key": "keep/item_names#263", "es": "Memoria de frenesí"}
+{"key": "keep/item_names#264", "es": "Memoria de celeridad"}
+{"key": "keep/item_names#265", "es": "Memoria de firmeza"}
+{"key": "keep/item_names#266", "es": "Hierbabuenísima"}
+{"key": "keep/item_names#267", "es": "Objeto sin usar"}
+{"key": "keep/item_names#268", "es": "Objeto sin usar"}
+{"key": "keep/item_names#269", "es": "Objeto sin usar"}
+{"key": "keep/item_names#270", "es": "Objeto sin usar"}
+{"key": "keep/item_names#271", "es": "Objeto sin usar"}
+{"key": "keep/item_names#272", "es": "Fragmento carmesí"}
+{"key": "keep/item_names#273", "es": "Fragmento del valor"}
+{"key": "keep/item_names#274", "es": "Fragmento definitivo"}
+{"key": "keep/item_names#275", "es": "Fragmento supremo"}
+{"key": "keep/item_names#276", "es": "Objeto sin usar"}
+{"key": "keep/item_names#277", "es": "Anchoa infinita"}
+{"key": "keep/item_names#278", "es": "Carpín infinito"}
+{"key": "keep/item_names#279", "es": "Trucha infinita"}
+{"key": "keep/item_names#280", "es": "Bagre infinito"}
+{"key": "keep/item_names#281", "es": "Lubina infinita"}
+{"key": "keep/item_names#282", "es": "Medaka infinito"}
+{"key": "keep/item_names#283", "es": "Pez dorado infinito"}
+{"key": "keep/item_names#284", "es": "Carpa infinita"}
+{"key": "keep/item_names#285", "es": "Carpa negra infinita"}
+{"key": "keep/item_names#286", "es": "Amarguillo infinito"}
+{"key": "keep/item_names#287", "es": "Salmón infinito"}
+{"key": "keep/item_names#288", "es": "Locha infinita"}
+{"key": "keep/item_names#289", "es": "Anguila infinita"}
+{"key": "keep/item_names#290", "es": "Arowana infinita"}
+{"key": "keep/item_names#291", "es": "Pirarucú infinito"}
+{"key": "keep/item_names#292", "es": "Calamar infinito"}
+{"key": "keep/item_names#293", "es": "Atún infinito"}
+{"key": "keep/item_names#294", "es": "Cangrejo infinito"}
+{"key": "keep/item_names#295", "es": "Ballena infinita"}
+{"key": "keep/item_names#296", "es": "Pequeño rey anchoa infinita"}
+{"key": "keep/item_names#297", "es": "Rey común carpín infinito"}
+{"key": "keep/item_names#298", "es": "Rey de huevas trucha infinita"}
+{"key": "keep/item_names#299", "es": "Rey sísmico bagre infinito"}
+{"key": "keep/item_names#300", "es": "Dios pez lubina infinita"}
+{"key": "keep/item_names#301", "es": "Príncipe medaka infinito"}
+{"key": "keep/item_names#302", "es": "Rey de oro pez dorado infinito"}
+{"key": "keep/item_names#303", "es": "Gran rey carpa infinita"}
+{"key": "keep/item_names#304", "es": "Rey fuerte carpa negra infinita"}
+{"key": "keep/item_names#305", "es": "Rey raro amarguillo infinito"}
+{"key": "keep/item_names#306", "es": "Rey gélido salmón infinito"}
+{"key": "keep/item_names#307", "es": "Rey barbudo locha infinita"}
+{"key": "keep/item_names#308", "es": "Rey sabroso anguila infinita"}
+{"key": "keep/item_names#309", "es": "Rey dragón arowana infinita"}
+{"key": "keep/item_names#310", "es": "Rey tirano pirarucú infinito"}
+{"key": "keep/item_names#311", "es": "Gran rey calamar infinito"}
+{"key": "keep/item_names#312", "es": "Rey destructor atún infinito"}
+{"key": "keep/item_names#313", "es": "Rey cangrejo infinito"}
+{"key": "keep/item_names#314", "es": "Titán divino ballena infinita"}
+{"key": "keep/item_names#315", "es": "Garrote de hueso de ogro"}
+{"key": "keep/item_names#316", "es": "Cordón de cascabel zorruno"}
+{"key": "keep/item_names#317", "es": "Prueba de V-Tamer"}
+{"key": "keep/item_names#318", "es": "Tratado del insecto asesino"}
+{"key": "keep/item_names#319", "es": "Protometal"}
+{"key": "keep/item_names#320", "es": "Tijeras gigantes"}
+{"key": "keep/item_names#321", "es": "Abono para carnívoras"}
+{"key": "keep/item_names#322", "es": "Rama seca de gran árbol"}
+{"key": "keep/item_names#323", "es": "Yelmo de hierro de centauro"}
+{"key": "keep/item_names#324", "es": "Trapo maldito"}
+{"key": "keep/item_names#325", "es": "Guantes bomba"}
+{"key": "keep/item_names#326", "es": "Armadura de metal S"}
+{"key": "keep/item_names#327", "es": "Talismán hechicero"}
+{"key": "keep/item_names#328", "es": "Dos almas ancestrales"}
+{"key": "keep/item_names#329", "es": "Cuerno filo de dragón alado"}
+{"key": "keep/item_names#330", "es": "Metal sangriento"}
+{"key": "keep/item_names#331", "es": "Tijeras siniestras"}
+{"key": "keep/item_names#332", "es": "Masa de hueso oscuro"}
+{"key": "keep/item_names#333", "es": "Árbol colosal del bosque"}
+{"key": "keep/item_names#334", "es": "Mano negra"}
+{"key": "keep/item_names#335", "es": "Lanza de hada"}
+{"key": "keep/item_names#336", "es": "Misteriosa pistola de rayos"}
+{"key": "keep/item_names#337", "es": "Huevo oscuro"}
+{"key": "keep/item_names#338", "es": "Fuego infernal destructor"}
+{"key": "keep/item_names#339", "es": "Turbina veloz"}
+{"key": "keep/item_names#340", "es": "Melena noble"}
+{"key": "keep/item_names#341", "es": "Peluche maligno"}
+{"key": "keep/item_names#342", "es": "Falsa prueba de realeza"}
+{"key": "keep/item_names#343", "es": "Báculo de sacerdotisa"}
+{"key": "keep/item_names#344", "es": "Viejo cañón del dragón emperador"}
+{"key": "keep/item_names#345", "es": "Espada Omega"}
+{"key": "keep/item_names#346", "es": "Círculo mágico azabache"}
+{"key": "keep/item_names#347", "es": "Armadura azul de celeridad"}
+{"key": "keep/item_names#348", "es": "Tijeras del diablo"}
+{"key": "keep/item_names#349", "es": "Metal infinito"}
+{"key": "keep/item_names#350", "es": "Superaleación"}
+{"key": "keep/item_names#351", "es": "Máscara de payaso"}
+{"key": "keep/item_names#352", "es": "Marioneta maldita"}
+{"key": "keep/item_names#353", "es": "Piezas terminadas"}
+{"key": "keep/item_names#354", "es": "Vieja barba gris codiciosa"}
+{"key": "keep/item_names#355", "es": "Jabalina de la Santa Madre"}
+{"key": "keep/item_names#356", "es": "Hacha de guerra del pesar"}
+{"key": "keep/item_names#357", "es": "Colmillos de león antiguo"}
+{"key": "keep/item_names#358", "es": "Platino multicolor"}
+{"key": "keep/item_names#359", "es": "Metal carmesí"}
+{"key": "keep/item_names#360", "es": "Anticuerpo X de celeridad"}
+{"key": "keep/item_names#361", "es": "Anticuerpo X de la gula"}
+{"key": "keep/item_names#362", "es": "Anticuerpo X del milagro"}
+{"key": "keep/item_names#363", "es": "Objeto sin usar"}
+{"key": "keep/item_names#364", "es": "Campo reductor de X"}
+{"key": "keep/item_names#365", "es": "Datos de porquería"}
+{"key": "keep/item_names#366", "es": "Hoja ósea rencorosa del dios ogro"}
+{"key": "keep/item_names#367", "es": "Leña Janbari"}
+{"key": "keep/item_names#368", "es": "Chip del valor"}
+{"key": "keep/item_names#369", "es": "Chip de la amistad"}
+{"key": "keep/item_names#370", "es": "Chip del amor"}
+{"key": "keep/item_names#371", "es": "Chip del conocimiento"}
+{"key": "keep/item_names#372", "es": "Chip de la sinceridad"}
+{"key": "keep/item_names#373", "es": "Chip de la confiabilidad"}
+{"key": "keep/item_names#374", "es": "Chip de la esperanza"}
+{"key": "keep/item_names#375", "es": "Chip de la luz"}
+{"key": "keep/item_names#376", "es": "Chip V"}
+{"key": "keep/item_names#377", "es": "Chip azul"}
+{"key": "keep/item_names#378", "es": "Chip bancho"}
+{"key": "keep/item_names#379", "es": "Manual práctico"}
+{"key": "keep/item_names#380", "es": "Fragmento del milagro"}
+{"key": "keep/item_names#381", "es": "Fragmento de celeridad"}
+{"key": "keep/item_names#382", "es": "Fragmento de la gula"}
+{"key": "keep/item_names#383", "es": "Anticuerpo X azabache"}
+{"key": "keep/item_names#384", "es": "Piezas semiperfectas"}
+{"key": "keep/item_names#385", "es": "Código explosivo"}
+{"key": "keep/item_names#386", "es": "Código escudo"}
+{"key": "keep/item_names#387", "es": "Código acelerador"}
+{"key": "keep/item_names#388", "es": "Código cerebral"}
+{"key": "keep/item_names#389", "es": "Código técnico"}
+{"key": "keep/item_names#390", "es": "Escama de vieja serpiente"}
 {"key": "keep/item_names#391", "es": "Decodificador Larva"}
+{"key": "keep/item_names#392", "es": "Diginúcleo en blanco"}
+{"key": "keep/item_names#393", "es": "Voluntad de destrucción"}
+{"key": "keep/item_names#394", "es": "Voluntad del guardián"}
+{"key": "keep/item_names#395", "es": "Voluntad de celeridad"}
+{"key": "keep/item_names#396", "es": "Voluntad del sabio"}
+{"key": "keep/item_names#397", "es": "Voluntad del experto"}
+{"key": "keep/item_names#400", "es": "Potenciador Famitsu"}
+{"key": "keep/item_names#401", "es": "USB Famitsu"}
+{"key": "keep/item_names#402", "es": "Filete Famitsu"}
+{"key": "keep/item_names#403", "es": "Pez de lujo Famitsu"}
+{"key": "keep/item_names#404", "es": "Carne saciante"}
+{"key": "keep/item_names#405", "es": "Carne de ánimo"}
+{"key": "keep/item_names#406", "es": "Disco de oferta"}
+{"key": "keep/item_names#407", "es": "Disco triple"}
+{"key": "keep/item_names#408", "es": "Disco de contraataque"}
+{"key": "keep/item_names#409", "es": "Bebida risueña"}
+{"key": "keep/item_names#410", "es": "Bebida de disciplina"}
+{"key": "keep/item_names#411", "es": "Hongo adelgazante"}
+{"key": "keep/item_names#412", "es": "Hongo anciano"}
+{"key": "keep/item_names#413", "es": "Ultracurita"}
+{"key": "keep/item_names#414", "es": "Mandragondulante"}
+{"key": "keep/item_names#415", "es": "Bellota de platino"}
+{"key": "keep/item_names#416", "es": "Superlimón Dengeki"}
+{"key": "keep/item_names#417", "es": "Castaña encadenada"}
+{"key": "keep/item_names#418", "es": "Complemento de ataque-defensa"}
+{"key": "keep/item_names#419", "es": "Complemento MÁX"}
+{"key": "keep/item_names#420", "es": "Digibagre Dengeki"}
+{"key": "keep/item_names#421", "es": "Digiballena blanca dios marino"}
+{"key": "keep/item_names#422", "es": "Chip de tesón"}
+{"key": "keep/item_names#423", "es": "Chip de brío"}

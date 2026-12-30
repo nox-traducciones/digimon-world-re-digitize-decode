@@ -56,6 +56,8 @@ MEASURED = {
 }
 # lo que se vio con la fuente chica: opciones, combate y leyenda del mapa, en píxeles de esa fuente
 SMALL = {**dict.fromkeys(range(210, 220), 50), 310: 32, 1130: 40, **dict.fromkeys(range(7100, 7108), 44)}
+# salto que solo parte un renglón; los de una lista («2x Digihongo») y el que la abre (tras dos puntos) se conservan
+SOFT = re.compile(r"(?<![\n:])\n(?!\n|\d+x )")
 CODE = re.compile(r"<([a-zA-Z])\d*>|%[-+0-9.]*[sdifxXu]")
 
 
@@ -134,10 +136,8 @@ def fit(key, text):
         if any(width(x) > limit for x in lines):
             if rows:  # caja chica: se une y se parte de nuevo
                 lines = wrap(" ".join(x.strip() for x in lines), limit)
-            else:  # texto largo: cada párrafo por su lado
-                lines = ["\n".join(wrap(" ".join(x.strip() for x in p.split("\n")), limit))
-                         for p in re.split(r"\n{2,}", body)]
-                lines = "\n\n".join(lines).split("\n")
+            else:  # texto largo: cada párrafo y cada línea de lista por su lado
+                lines = [x for p in re.sub(SOFT, " ", body).split("\n") for x in wrap(p.strip(), limit)]
         out.append("\n".join(lines) + tail)
     return "".join(out)
 
