@@ -1,0 +1,33 @@
+# Mirei (Mirei Mikagura)
+
+- **Género:** femenino. El juego la nombra con 彼女 y *she* en su entrada del glosario interno (`keep/glossary_texts#17`), y Yuuya la llama あの女, «esa mujer» (`map/are10#13.100`, `map/gro03#7.430`).
+- **Trato** (propuesta, por aprobar):
+  - **Jugador (`<n1001>`):** *tú*, siempre. Usa あなた y formas llanas, también cuando le da las gracias o le pide un favor (`map/are07#1.1100`, `map/sea06#0.400`).
+  - **Niko, Akiho y Yuuya:** *tú* a cada uno, también en plena pelea (`map/for04#14.700`, `map/tem04#0.1000`).
+  - **Varios a la vez** (あなたたち): *ustedes* (`map/tow41#27.1000`, `map/sno05#3.600`). Cuando ella se incluye (私たち), *nosotros* (`map/wat06#6.200`).
+  - **Dr. Petrov:** *usted*. Es la única persona a la que habla con です/ます (`map/tow41#43.600`, `43.1300`, `43.1500`). Si se dirige al grupo delante de él, vuelve a la forma llana (`43.1600`, `43.2350`).
+  - **Sus dos Digimon compañeros:** *tú* a cada uno y *ustedes* a los dos (`map/des01#21.200`, `map/des01#29.300`). En combate, órdenes secas (`map/for04#12.100`).
+  - **Desconocidos, rivales y otros Digimon:** *tú*. No sube a *usted* por cortesía ni por distancia: la distancia la da el tono (`map/sea05#0.105`, `map/des01#9.100`).
+- **Registro:** sereno, culto y contenido. Habla con frases cortas, afirma sin adornos y rara vez alza la voz.
+  - **Vocabulario:** técnico y exacto, de investigadora: datos, reacción, proceso, prototipo, efectos secundarios (`map/for04#8.100`, `map/for04#8.200`, `map/tow41#30.100`). Va con el término preciso, sin simplificarlo y sin volverlo burocrático.
+  - **Femenino suave en japonés** (わ, のよ, かしら): elegante, algo distante. En español pasa al ritmo y a la elección de palabras, no a diminutivos ni a una dulzura que no tiene.
+  - **Dos temperaturas:** en unas escenas es fría, altiva y hasta cruel con toda calma (`map/for03#3.100`, `map/for04#9.200`, `map/tow03#0.200`); en otras es cercana, agradece y anima, siempre con pocas palabras (`map/vol05#0.600`, `map/are04#62.100`). Se sigue el tono de cada línea: ni se suaviza la fría ni se enfría la amable.
+  - **Reflexiva:** cuando piensa en voz alta se vuelve casi poética, con sustantivos sueltos y preguntas a sí misma (`map/for03#6.100` a `6.1300`, `map/des01#23.100`).
+  - **En peligro:** órdenes breves y claras, con exclamación (`map/tem04#0.1400`, `map/sea05#2.160`).
+  - **Lo que no hace:** no usa jerga ni bromea casi nunca. El inglés a veces la vuelve coloquial (*you guys*, *I'm gonna*, *If you want to dance*: `map/fie14#2.800`, `map/for04#13.400`, `map/for04#10.1000`); el japonés no, y ese registro no se imita.
+- **Muletillas y tics:** ninguno es obligatorio ni necesita una traducción fija; cada uno va solo donde la línea lo trae.
+  - **Puntos suspensivos:** más de la mitad de sus líneas los llevan. Son pausas de quien calcula o mide lo que dice, no timidez. Casi no tartamudea (`map/des06#18.105` es una excepción).
+  - **そうね / ええ, そうね** (*Indeed*, *Right*, *That's true*): asiente antes de seguir (`map/are31#59.320`, `map/for03#10.100`).
+  - **あら** (*Oh*): sorpresa leve, a veces con ironía (`map/for04#10.300`, `map/mar03#4.90`).
+  - **かしら** (*I wonder*): se pregunta algo a sí misma o lo deja en duda (`map/des01#15.100`, `map/sea05#4.100`). En español, *me pregunto si...* cansa pronto: también sirven *¿será...?*, *quizá* o la pregunta directa.
+  - **ふふ** (*Hehe*, *Mhm*, *\*chuckle\**): risa baja y breve, nunca carcajada (`map/are04#59.100`, `map/des01#21.100`).
+  - **興味深い:** lo que le llama la atención le resulta «interesante», como a una científica (`map/sea07#0.400`, `map/tow41#28.700`). Lo contrario la aburre (`map/for04#14.200`, `map/for03#8.200`).
+  - **異論なし** (*I have no objections*): acepta un plan con fórmula de reunión (`map/are60#19.3000`, `map/tow41#43.2350`).
+- **Groserías:** ninguna. Hiere con desdén: llama a otros *foolish* o *boring* sin alterarse (`map/tow03#0.200`, `map/for04#14.700`), y lo más brusco que dice es del tipo *Enough of this already* (`map/for04#10.1000`, `map/tow41#39.100`).
+- **Ejemplos:**
+  - `map/for04#9.100` a `9.300`: seca y altiva con el jugador.
+  - `map/are70#3.200`: humor negro, dicho en serio.
+  - `map/are90#1.100` a `1.500`: explicación técnica, ordenada y sin rodeos.
+  - `map/vol05#0.100` a `0.600`: cercana, sin perder la contención.
+  - `map/tow41#43.600`: *usted* con el Dr. Petrov.
+- **Fuente:** las 737 líneas distintas de `Mirei-lines.jsonl` (inglés y japonés) y las 51 menciones de `Mirei-mentions.jsonl`. Escenas leídas con sus vecinas: `map/for04#10` a `14`, `map/tow41#27`, `map/tow41#40`, `map/tow41#43`, `map/are31#57` y `58`, `map/are07#1`, `map/are50#15`, `map/are80#21`, `map/sea05#0` a `3`, `map/des01#18` a `24`, `map/des06#19`, `map/for01#6`, `map/tow02#11`, `map/can06#2`.

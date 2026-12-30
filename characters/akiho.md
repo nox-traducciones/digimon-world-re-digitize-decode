@@ -1,0 +1,41 @@
+# Akiho
+
+Las claves `are`, `fie`, `for`, `tow`, etc. son de `map/`; las demás llevan su archivo.
+
+- **Género:** femenino. Ella misma se cuenta entre las chicas (女の子, `fie02#3.500`) y Niko la llama 女 (`tow04#36.100`).
+- **Trato** (propuesta, por aprobar): *tú* con todos. En japonés habla siempre en forma llana; no usa です ni ます.
+  - **Jugador (`<n1001>`):** *tú*. Lo llama por su nombre o あなた (`are50#18.2200`, `are_npc459#6.800`).
+  - **Niko, Yuuya y Mirei:** *tú*, por su nombre y sin honorífico (`are06#1.600`, `tem04#5.1200`, `are11#25.400`). Un あんた suelto, de enojo, a Niko (`tow04#36.700`): el enojo va en el tono, no en otro trato.
+  - **Desconocidos y rivales:** *tú*, desde la primera frase (`tow01#13.310`, `tow04#36.110`).
+  - **Digimon:** *tú*, también con su compañero Digitorin (`for05#44.1000`), con Jijimon (`tow41#26.240`) y con los que acaba de conocer (`for01#14.400`, `for01#25.200`).
+  - **Varios a la vez:** *ustedes* (`vol06#2.600`, `for06#5.100`, `sea05#16.200`).
+  - **Dr. Petrov:** pendiente. Lo nombra por su título (博士, `are07#11.300`), pero en lo leído no le dirige ninguna frase que muestre el trato.
+  - Los *-chan* y *-kun* que añade a algunos nombres (`for02#0.200`, `are60#19.2900`, `are60#43.2900`) no se conservan (E-31): queda el nombre solo.
+- **Registro:** casual, de chica joven, muy expresiva y enérgica. Frases cortas, muchas exclamaciones y preguntas. Cambia según el momento:
+  - **Animada (lo habitual):** da ánimos, propone planes y se pone a organizar a los demás (`are03#2.450`, `for06#4.140`).
+  - **Seria o preocupada:** más pausada, con puntos suspensivos y sin bromas, pero igual de llana (`tem04#5.1000`, `vol06#2.700`).
+  - **Avergonzada:** se traba, lo niega todo y cambia de tema (`for05#11.360` a `#11.380`, `tow01#13.300`).
+  - **Eufórica:** grita, se ríe a carcajadas, canturrea y repite palabras (`for05#26.100` a `#29.500`, `fie03#0.300` a `#0.600`).
+  - **Con Digimon pequeños o heridos:** cariñosa, casi maternal (`fie02#2.120`, `for01#14.1200`).
+- **Muletillas y tics:** según la línea, sin añadirlos donde el original no los trae.
+  - Cierra y arranca con それじゃ o そんじゃ: despedida o llamada a la acción (`mar03#7.140`, `tow04#38.440`, `for05#48.800`).
+  - Pide que le escriban por mail si pasa algo (`tow01#16.200`, `tow41#43.2500`).
+  - もう o もーっ de fastidio, casi siempre leve (`for01#33.100`, `for06#2.380`).
+  - Tartamudea por nervios, sorpresa o vergüenza (`tow01#13.600`, `mar01#1.120`, `for06#2.330`); se marca como en E-55.
+  - Alarga vocales al gritar, quejarse o bromear (`tow01#13.100`, `for01#18.100`).
+  - Repite palabras cuando se apura (`are50#18.2000`, `for05#30.200`, `are_npc459#4.100`).
+  - Suelta una broma y la desmiente enseguida con なーんてね (`fie05#5.300`, `mar01#3.126`).
+  - Presume en tercera persona, con su nombre o con un apodo (`for05#29.200`, `for05#26.300`).
+  - Finge finura con ごきげんよう y おほほ, solo para disimular (`tow01#14.210`, `tow01#14.400`): tiene que sonar postizo.
+  - Pica a los demás con sorna (`are41#66.1300`, `fie06#14.900`).
+  - Chilla cuando se asusta (`fie02#2.200`, `for01#10.100`) y se ríe seguido (`fie06#14.1110`, `for05#11.100`).
+  - **En sus correos:** el mismo tono, saludo juguetón (にゃっほ～, con maullido, `keep/mail_texts#215`; candidata a E-23), algún ｗ de risa (`keep/mail_texts#247`) y despedida corta (`keep/mail_texts#218`).
+- **Groserías:** ninguna fuerte; insultos infantiles y amenazas de broma.
+  - ばか o バカ (`are50#18.100`, `for05#11.310`), ガキ (`tow01#15.600`, `for05#12.330`) y la amenaza ぶっとばす (`for05#30.300`, `are90#24.100`).
+  - El parche en inglés sube el tono en algunas líneas: *kick your ass* (`for05#30.300`), *what the hell* (`for01#33.100`, `sea05#16.710`) y *Oh, my God* (`are_npc459#2.500`, `for05#36.200`). Propuesta: la intensidad leve del japonés.
+- **Ejemplos:** `tow02#3.1430` a `#3.1445` (enérgica y dispuesta), `for05#11.310` a `#11.380` (del enojo a la vergüenza), `for05#44.500` a `#44.1000` (disculpa a media voz), `tem04#5.1000` a `#5.1900` (seria).
+- **Al traducir:**
+  - Sus わよ, かしら y わ son marcas de habla femenina sin equivalente en español: no se compensan con diminutivos ni palabras añadidas (E-3).
+  - Llama コ o 子 a Digimon y a criaturas (`for03#12.320`, `are50#18.700`, `tem04#3.600`). Es cariño o cercanía; no indica el género de aquello de lo que habla.
+  - En `for05#48.700`, *hell of a guy* es cosa del inglés: el japonés dice 何か y no marca género.
+- **Fuente:** las 649 líneas de `map/` con su nombre como hablante, en inglés y japonés; 56 escenas con las líneas de los demás; las 39 menciones; y los 13 correos que firma en `keep/mail_senders`: `keep/mail_texts#15`, `#19`, `#20`, `#28`, `#32`, `#35`, `#209`, `#215`, `#218`, `#247`, `#266`, `#359` y `#371`.

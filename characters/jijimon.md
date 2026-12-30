@@ -1,0 +1,42 @@
+# Jijimon
+
+- **Género:** masculino. Se llama a sí mismo ジジイ, «este viejo» (`map/tow41#26.100`, `26.280`, `52.1`), y otros lo comparan con su abuelo, おじいちゃん (`keep/messages#1248`, `#1260`). El inglés usa *he* (`map/tow42#13.2`).
+- **Trato** (propuesta, por aprobar):
+  - **Jugador (`<n1001>`):** *tú*, siempre. Usa おぬし y formas llanas, sin una sola línea en です/ます. Alguna vez dice おまえさん (`map/tow41#7.200`), お主 (`35.410`) o, en tono solemne, そなた (`57.7`): son variantes de la misma confianza de viejo y no cambian el trato.
+  - **Otros humanos:** *tú* si habla a uno solo. Con Niko y Akiho mantiene la misma llaneza (`map/tow41#26.190`, `26.395`).
+  - **Varios a la vez** (おぬしたち, お前たち): *ustedes* (`map/are07#11.100`, `map/are41#72.500`, `map/tow41#9.100`, `26.330`, `68.1`). El inglés a veces lo esconde: `map/tow41#15.100` dice *lad*, pero el japonés es plural.
+  - **Dr. Petrov:** no le habla directamente en lo leído; lo nombra con su título (`map/tow41#57.6`). Si aparece una línea dirigida a él, queda pendiente.
+  - **Digimon:** no hay líneas suyas dirigidas a uno en concreto. Habla de ellos con familiaridad de vecino, ベタモンのやつ, あやつ (`map/tow41#10.210`, `15.210`). Propuesta: *tú*.
+  - **Cómo lo tratan a él:** Niko y Akiho, de *tú* (`map/tow41#26.110`, `26.240`).
+- **Registro:** de viejo sabio y campechano. Habla llano, con giros de otra época, y mezcla el consejo con el entusiasmo.
+  - **Japonés de anciano** (わし, じゃ, のう, ておる, ぞい): en español pasa al ritmo y a un vocabulario con años, no a un arcaísmo de caballero andante. Ni *vos* ni *vosotros*, ni palabras de pueblo de ningún país, ni faltas de pronunciación.
+  - **Con autoridad, sin mandar en seco:** es el anciano de la ciudad y da encargos, avisos y consejos como quien cuida (`map/tow41#25.300`, `50.5`, `61.1`). El inglés los llena de *please*; el japonés usa imperativos cálidos (てくれ, てくれい). No hace falta un «por favor» en cada uno.
+  - **Reconoce lo que no sabe,** sin perder la dignidad (`map/tow41#9.300`, `26.280`, `26.420`).
+  - **Humor:** se ríe de su edad, se entusiasma con las novedades y presume un poco de ellas (`map/tow41#12.330`, `12.380`, `17.100`, `26.100`).
+  - **Solemne:** cuando agradece o confía algo importante baja el ritmo y habla con frases más nobles (`map/are41#72.100` a `72.500`, `map/tow41#73.2`, `73.3`).
+  - **Instructor:** en las explicaciones del juego es ordenado y claro, con la voz más contenida (`map/tra01#18.1` a `18.7`, `map/tow41#65.1`). Primero se entiende el dato; el personaje asoma al abrir y al cerrar.
+- **Muletillas y tics:** las soluciones son propuestas (E-22, E-23). Cada una va donde la línea la trae: con una marca por cuadro basta, y no se añade ninguna donde no hay (E-3).
+  - **じゃ, ておる, ぞい, ぞよ:** están en casi todo lo que dice y no tienen equivalente. No se marcan con una palabra fija: van al tono general, y ぞい y ぞよ, también a la exclamación (`map/tow41#61.1`, `72.2`).
+  - **ジジイ** (*this old Jijimon*, *this old man*): «este viejo», hablando de sí mismo en tercera persona (`map/tow41#26.100`, `26.280`, `52.1`). Es su rasgo más reconocible, pero solo sale tres veces: no se extiende a cada わし, que es un simple *yo*.
+  - **Risa** ふぉっふぉっ, ほっほ (*Fuhaha*, *Ohoho*, *Hoho*): «jo, jo», siempre igual aunque el inglés la cambie (`map/tow41#18.100`, `26.370`, `26.395`).
+  - **うむ, ふむ, む** (*Hmm*, *Um*, *Yes*): «hum...» cuando piensa; うむ como respuesta es un «sí» con peso, «así es» (`map/tow41#26.140`, `26.160`, `26.250`, `map/tra01#23.1`).
+  - **おお** (*Oh*): «¡oh!», «¡ah!» o «¡vaya!», según salude, celebre o lamente (`map/tow41#15.230`, `46.1`, `52.1`).
+  - **なんと, なんじゃ** (*Good heavens!*): «¡santo cielo!», «¡válgame!», «¿cómo?» (`map/tow41#6.100`, `10.230`).
+  - **のう, かのう** al final: duda o piensa en voz alta. Puede ser «¿eh?», «¿verdad?», «quizá» o los puntos suspensivos (`map/tow41#11.120`, `25.280`, `56.100`).
+  - **〜んじゃなかったかの？** (*weren't you...?*): recuerda al jugador adónde iba, como si hiciera memoria. Fórmula fija, «¿No ibas a...?», para toda la serie (`map/tow41#58.1` a `61.1`, `64.1`, `65.1`, `67.1`, `69.1`).
+  - **〜がよい** (*you should*, *feel free*): permiso o consejo de mayor, «más vale que...», «te conviene...», «puedes...» (`map/tow41#21.200`, `45.1`, `map/tra01#18.7`).
+  - **〜のじゃな？** (*Are you sure...?*): confirma antes de actuar. Fórmula estable, del tipo «¿Seguro que...?» o «Entonces, ¿...?» (`map/tra01#4.1`, `6.1`, `7.1`, `10.1`, `11.1`).
+  - **ではの！** al despedirse: breve y afable, «¡hasta la vista!» (`map/tow41#12.420`).
+  - ***Lad*, *my boy*:** los añade el inglés donde el japonés dice solo おぬし (`map/tow41#10.90`, `46.2`). «Muchacho» encaja con su voz; solo donde el inglés lo trae y habla a uno.
+  - **Esfuerzo y grito** (`map/tow41#47.2`, `47.3`): onomatopeyas, con sus pausas `<w300>`.
+- **Groserías:** ninguna. Lo más áspero es llamar *cocky* (生意気) a alguien (`map/tow41#7.100`) o *peculiar fellow* (物好きなやつ) (`48.1`), y suena a regaño de abuelo. ジジイ dicho por él es cariñoso; dicho por otros puede ser despectivo (`map/tow41#26.380`).
+- **Ejemplos:**
+  - `map/tow41#26.100`: el viejo exaltado, en tercera persona.
+  - `map/tow41#56.100`: sermonea, duda y acaba cambiando de opinión.
+  - `map/tow41#12.310` a `12.420`: entusiasmo, instrucciones y despedida.
+  - `map/tow41#46.1` a `49.1`: regaño amable y ayuda.
+  - `map/are41#72.100` a `72.500`: solemne, de *ustedes*.
+- **Fuente:** las 235 líneas distintas de `Jijimon-lines.jsonl` (inglés y japonés) y las 93 menciones de `Jijimon-mentions.jsonl`. Escenas leídas con sus vecinas: `map/tow41#6` a `11`, `13`, `15` a `28`, `33` a `35`, `46` a `56`, `map/are41#72`, `map/are07#11`, `map/fie04#21`, `map/fie14#0`, `map/tow42#13`.
+  - **No son su voz**, aunque lleven su nombre: las opciones del jugador `map/tra01#4.2`, `4.3`, `5.2`, `5.3`, `7.2`, `7.3`, `9.2`, `12.2` y `12.3`. Van neutras.
+  - **Sin `speaker`, pero suyas:** los correos `keep/mail_texts#13`, `#116` y `#187`, donde se nombra en el texto o en el asunto, y `#14`, que cumple lo que promete en `map/tow41#26.370`. Siguen esta ficha.
+  - **Probables, por confirmar:** `keep/mail_texts#40`, `#110`, `#292` y `keep/messages#511`, `#518`, `#904` a `#908`, `#910`. Tienen su habla y varias mencionan «mi casa», pero otros Digimon viejos hablan igual (`keep/messages#140`, `#338`, `map/tow46#23.200`).

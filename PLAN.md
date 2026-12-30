@@ -55,8 +55,9 @@ En Criaturas, 269 de las 589 fichas (177.000 caracteres, unos 14 lotes) tienen e
 
 ### Fase 3. Glosario y fichas
 
-- [x] Glosario: el terminólogo propone las filas. (2026-12-29: 302 oficiales en GLOSSARY.md; 71 por decidir, en 11 bloques, en PENDING.md.)
+- [x] Glosario: el terminólogo propone las filas. (2026-12-29: 302 oficiales en GLOSSARY.md; las 71 propuestas, aprobadas por el usuario.)
 - [ ] Fichas de personajes: el perfilador, antes de cada sección.
+  - Hechas (2026-12-29): Mirei, Yuuya, Akiho, Niko, Jijimon, Lili y Taiga. Las demás, antes de Secundarias e Historia; Interfaz, Objetos y equipo, y Criaturas no tienen personajes con nombre.
 - [ ] DECISIONS.md y PENDING.md al día.
 
 ### Fase 4. Set de oro

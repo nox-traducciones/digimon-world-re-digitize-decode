@@ -362,6 +362,313 @@ El español sale del nombre japonés, no del inglés del parche: por eso a veces
 | Mirei | Mirei | oficial (G-1), 2026-12-29 |  |
 | Mirei Mikagura | Mirei Mikagura | oficial (G-1), 2026-12-29 |  |
 
+### Estadísticas y estados
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| MP | PM | decidido, 2026-12-29 |  |
+| BRN | INT | decidido, 2026-12-29 |  |
+| Brains | Inteligencia | decidido, 2026-12-29 |  |
+
+### Crianza
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Care Mistakes | Errores de crianza | decidido, 2026-12-29 |  |
+| reincarnation | reencarnación | decidido, 2026-12-29 |  |
+| reincarnate | reencarnar | decidido, 2026-12-29 |  |
+
+### Elementos y personalidad
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Combi A | Dúo A | decidido, 2026-12-29 |  |
+| Combi B | Dúo B | decidido, 2026-12-29 |  |
+
+### Combate
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Dot | Pixelación | decidido, 2026-12-29 |  |
+| Summoning Skill | Habilidad de invocación | decidido, 2026-12-29 |  |
+| Team Battle | Combate en equipo | decidido, 2026-12-29 |  |
+| Target Link | Enlace de objetivo | decidido, 2026-12-29 |  |
+| Special Assist | Asistencia especial | decidido, 2026-12-29 |  |
+| Success Zone | Zona de éxito | decidido, 2026-12-29 |  |
+| Free Battle | Combate libre | decidido, 2026-12-29 |  |
+| Ranking Battle | Combate de clasificación | decidido, 2026-12-29 |  |
+| Log Splitting | Rompetroncos | decidido, 2026-12-29 |  |
+| Giant Roulette | Ruleta gigante | decidido, 2026-12-29 |  |
+| Punch Blocking | Bloqueo de golpes | decidido, 2026-12-29 |  |
+| Bomb Evasion | Esquivabombas | decidido, 2026-12-29 |  |
+| 3D Ghost Leg | Escalera 3D | decidido, 2026-12-29 |  |
+| Dice Matching | Dados iguales | decidido, 2026-12-29 |  |
+
+### Mundo e historia
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| DigiEgg | Digihuevo | decidido, 2026-12-29 |  |
+| Real World | Mundo Real | decidido, 2026-12-29 |  |
+| Demon Lord | Señor Demonio | decidido, 2026-12-29 |  |
+| Garbage Data | Datos Basura | decidido, 2026-12-29 |  |
+| Dummy Garbage | Datos Basura falsos | decidido, 2026-12-29 |  |
+| Decode Level | Nivel de decodificación | decidido, 2026-12-29 |  |
+| Decode Ability | Capacidad de decodificación | decidido, 2026-12-29 |  |
+| Re:Digitize | Re:Digitalizar | decidido, 2026-12-29 |  |
+| GIGO | GIGO | decidido, 2026-12-29 |  |
+| Vitium | Vitium | decidido, 2026-12-29 |  |
+| Gospel | Gospel | decidido, 2026-12-29 |  |
+| Blackening Incident | Fenómeno de ennegrecimiento | decidido, 2026-12-29 |  |
+| Digital Life Form | Forma de vida digital | decidido, 2026-12-29 |  |
+| Digital Divide | Brecha Digital | decidido, 2026-12-29 |  |
+| Dimensional Distortion | Distorsión dimensional | decidido, 2026-12-29 |  |
+| Dimensional Collapse | Colapso dimensional | decidido, 2026-12-29 |  |
+| Larva Decoder | Decodificador Larva | decidido, 2026-12-29 |  |
+| X-Reduction Field | Campo reductor de X | decidido, 2026-12-29 |  |
+| X-Evolution | Digievolución X | decidido, 2026-12-29 |  |
+| Death-X-Evolution | Digievolución Death-X | decidido, 2026-12-29 |  |
+| DigiEggs | Digihuevos | decidido, 2026-12-29 |  |
+| Yggdrasill | Yggdrasill | decidido, 2026-12-29 |  |
+| Memorial Stela | Estela Conmemorativa | decidido, 2026-12-29 |  |
+| Memorial Stella | Estela Conmemorativa | decidido, 2026-12-29 |  |
+| D-Brigade | Brigada D | decidido, 2026-12-29 |  |
+| Big Death Stars | Big Death-Stars | decidido, 2026-12-29 |  |
+| Big Death-Stars | Big Death-Stars | decidido, 2026-12-29 |  |
+| Digitter | Digitter | decidido, 2026-12-29 |  |
+
+### Lugares
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Railroad Plains | Llanura del Ferrocarril | decidido, 2026-12-29 |  |
+| Signpost Forest | Bosque de las Señales | decidido, 2026-12-29 |  |
+| Fluorescent Cave | Cueva Fluorescente | decidido, 2026-12-29 |  |
+| Sunken Capital | Capital Sumergida | decidido, 2026-12-29 |  |
+| Gravel Wasteland | Páramo de Grava | decidido, 2026-12-29 |  |
+| Night Canyon | Cañón Nocturno | decidido, 2026-12-29 |  |
+| Sewer Maze | Laberinto de Alcantarillas | decidido, 2026-12-29 |  |
+| Bonkeno Volcano | Volcán Bonkeno | decidido, 2026-12-29 |  |
+| Powdery Cliff | Acantilado Nevado | decidido, 2026-12-29 |  |
+| Binary Castle | Castillo Binario | decidido, 2026-12-29 |  |
+| Ancient Bone Swamp | Pantano de Huesos Antiguos | decidido, 2026-12-29 |  |
+| Digitower | Digitorre | decidido, 2026-12-29 |  |
+| Dimension Breach | Brecha Dimensional | decidido, 2026-12-29 |  |
+| Heavenly Hall | Salón Celestial | decidido, 2026-12-29 |  |
+| Sky Arena | Arena Celeste | decidido, 2026-12-29 |  |
+| Digimon Arena | Arena Digimon | decidido, 2026-12-29 |  |
+| Train Garage | Depósito de Trenes | decidido, 2026-12-29 |  |
+| Cherry's Observatory | Mirador de Cherry | decidido, 2026-12-29 |  |
+| Big Cauldron Hall | Sala del Gran Caldero | decidido, 2026-12-29 |  |
+| Drill Tunnel | Túnel del Taladro | decidido, 2026-12-29 |  |
+| Frozen Sea Tanker | Buque del Mar Helado | decidido, 2026-12-29 |  |
+| Whamon's Wharf | Muelle de Whamon | decidido, 2026-12-29 |  |
+| Clock Tower | Torre del Reloj | decidido, 2026-12-29 |  |
+| Training Gym | Gimnasio | decidido, 2026-12-29 |  |
+| Angel Clinic | Clínica Ángel | decidido, 2026-12-29 |  |
+| Treasure Hunting Shop | Tienda del Buscatesoros | decidido, 2026-12-29 |  |
+| Secret Item Shop | Tienda secreta | decidido, 2026-12-29 |  |
+| Card Collector | Coleccionista de cartas | decidido, 2026-12-29 |  |
+| Birdra Transport | Transportes Birdra | decidido, 2026-12-29 |  |
+| Accessory Shop | Tienda de accesorios | decidido, 2026-12-29 |  |
+| Parrot Carrier | Viajes Parrot | decidido, 2026-12-29 |  |
+| DoReMiFa Mansion | Mansión DoReMiFa | decidido, 2026-12-29 |  |
+| Master Bar | Bar de Master | decidido, 2026-12-29 |  |
+| Fortune-telling shop | Casa del Adivino | decidido, 2026-12-29 |  |
+| Digi-Trade | Digicomercio | decidido, 2026-12-29 |  |
+| Meat Field | Campo de carne | decidido, 2026-12-29 |  |
+| Digi-Storage | Digialmacén | decidido, 2026-12-29 |  |
+| Digital Storage | Digialmacén | decidido, 2026-12-29 |  |
+| File City | Ciudad File | decidido, 2026-12-29 |  |
+| Jijimon's House | Casa de Jijimon | decidido, 2026-12-29 |  |
+
+### Personas y apodos
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Nyanko Tamer | Nyanko Tamer | decidido, 2026-12-29 |  |
+| V-Tamer | V-Tamer | decidido, 2026-12-29 |  |
+| Akiho Rindo | Akiho Rindou | decidido, 2026-12-29 |  |
+| Takeru Takaishi | T.K. Takaishi | decidido, 2026-12-29 |  |
+
+### Dinero, objetos y comida
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Giant Meat | Carne gigante | decidido, 2026-12-29 |  |
+| Sirloin | Carne suprema | decidido, 2026-12-29 |  |
+| Storage Card α | Tarjeta de almacenamiento α | decidido, 2026-12-29 |  |
+| Crown Digimon | Digimon con corona | decidido, 2026-12-29 |  |
+| Bit | Bit | decidido, 2026-12-29 |  |
+| Bits | Bits | decidido, 2026-12-29 |  |
+
+### Ataques sin nombre oficial
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Flame Bomber | Bombardero de llamas | decidido, 2026-12-29 |  |
+| Bad Message | Mensaje maligno | decidido, 2026-12-29 |  |
+| Rolling Upper | Gancho giratorio | decidido, 2026-12-29 |  |
+| Bada Boom | Noche de fuego | decidido, 2026-12-29 |  |
+| Fireball | Bola de fuego | decidido, 2026-12-29 |  |
+| Colorful Spark | Chispa colorida | decidido, 2026-12-29 |  |
+| Frozen Wind | Viento helado | decidido, 2026-12-29 |  |
+| Chaos Fire | Fuego del caos | decidido, 2026-12-29 |  |
+| Rising Destroyer | Destructor ascendente | decidido, 2026-12-29 |  |
+| Ice Phantom | Fantasma de hielo | decidido, 2026-12-29 |  |
+| Poseidon Force | Fuerza de Poseidón | decidido, 2026-12-29 |  |
+| Full Metal Breath | Aliento de metal | decidido, 2026-12-29 |  |
+| Trident Gaia | Gaia Tridente | decidido, 2026-12-29 |  |
+| Garbage Collection | Recolección de basura | decidido, 2026-12-29 |  |
+| Hades Force | Fuerza de Hades | decidido, 2026-12-29 |  |
+| Rosen Blood | Sangre de rosas | decidido, 2026-12-29 |  |
+| Baby Burner | Quemador bebé | decidido, 2026-12-29 |  |
+| Ice Spear | Lanza de hielo | decidido, 2026-12-29 |  |
+| Goma Milk Death | Muerte de leche y sésamo | decidido, 2026-12-29 |  |
+| Giant Crystal | Cristal gigante | decidido, 2026-12-29 |  |
+| Process F | Proceso F | decidido, 2026-12-29 |  |
+| Heartbreak Attack | Ataque rompecorazones | decidido, 2026-12-29 |  |
+| Dragon Wheel | Rueda de dragón | decidido, 2026-12-29 |  |
+| Cyclone Turbine | Turbina ciclónica | decidido, 2026-12-29 |  |
+| Master Fire | Fuego maestro | decidido, 2026-12-29 |  |
+| Metal Storm | Tormenta de metal | decidido, 2026-12-29 |  |
+| Fire Tower | Torre de fuego | decidido, 2026-12-29 |  |
+| Fire Wall | Muro de fuego | decidido, 2026-12-29 |  |
+| Spread Bomb | Bomba dispersa | decidido, 2026-12-29 |  |
+| Magma Bomb | Bomba de magma | decidido, 2026-12-29 |  |
+| Flame Storm | Tormenta de llamas | decidido, 2026-12-29 |  |
+| Bubble Breath | Aliento de burbujas | decidido, 2026-12-29 |  |
+| Heavy Rain | Lluvia intensa | decidido, 2026-12-29 |  |
+| Ice Statue | Estatua de hielo | decidido, 2026-12-29 |  |
+| Aurora Freeze | Aurora gélida | decidido, 2026-12-29 |  |
+| Electric Shoot | Disparo eléctrico | decidido, 2026-12-29 |  |
+| Wind Shoes | Zapatos de viento | decidido, 2026-12-29 |  |
+| Air Cutter | Tajo de aire | decidido, 2026-12-29 |  |
+| Electric Cloud | Nube eléctrica | decidido, 2026-12-29 |  |
+| Confuse Storm | Tormenta confusa | decidido, 2026-12-29 |  |
+| Poison Powder | Polvo venenoso | decidido, 2026-12-29 |  |
+| Earth Coat | Manto de tierra | decidido, 2026-12-29 |  |
+| Poison Circle | Círculo venenoso | decidido, 2026-12-29 |  |
+| Roots Bind | Atadura de raíces | decidido, 2026-12-29 |  |
+| Rock Fall | Caída de rocas | decidido, 2026-12-29 |  |
+| Land Slide | Derrumbe | decidido, 2026-12-29 |  |
+| Poison Storm | Tormenta venenosa | decidido, 2026-12-29 |  |
+| Sonic Jab | Golpe sónico | decidido, 2026-12-29 |  |
+| Muscle Charge | Carga muscular | decidido, 2026-12-29 |  |
+| Spin Attack | Ataque giratorio | decidido, 2026-12-29 |  |
+| Heavy Impact | Impacto pesado | decidido, 2026-12-29 |  |
+| War Cry | Grito de guerra | decidido, 2026-12-29 |  |
+| Charge Attack | Ataque cargado | decidido, 2026-12-29 |  |
+| Fighting Aura | Aura de lucha | decidido, 2026-12-29 |  |
+| Dark Spirit | Espíritu oscuro | decidido, 2026-12-29 |  |
+| Light Soul | Alma de luz | decidido, 2026-12-29 |  |
+| Loose Cloud | Nube cegadora | decidido, 2026-12-29 |  |
+| Evil Squall | Chubasco maligno | decidido, 2026-12-29 |  |
+| Holy Sunshine | Sol sagrado | decidido, 2026-12-29 |  |
+| Mechanical Claw | Garra mecánica | decidido, 2026-12-29 |  |
+| Energy Ball | Bola de energía | decidido, 2026-12-29 |  |
+| Anti-Attack Field | Campo antiataques | decidido, 2026-12-29 |  |
+| Heavy Laser | Láser pesado | decidido, 2026-12-29 |  |
+| Machine Fall | Caída de chatarra | decidido, 2026-12-29 |  |
+| DG Dimension V2 | Dimensión DG V2 | decidido, 2026-12-29 |  |
+| Dirty Kick | Patada sucia | decidido, 2026-12-29 |  |
+| Poop Trap | Trampa de popó | decidido, 2026-12-29 |  |
+| Poop Barrier | Barrera de popó | decidido, 2026-12-29 |  |
+| Random Poop Toss | Popó al azar | decidido, 2026-12-29 |  |
+| Poop Fall | Lluvia de popó | decidido, 2026-12-29 |  |
+| Ultimate Poop Hell | Infierno de popó | decidido, 2026-12-29 |  |
+| Deadly Counter | Contraataque letal | decidido, 2026-12-29 |  |
+| Data Wave | Onda de datos | decidido, 2026-12-29 |  |
+| Access Block | Bloqueo de acceso | decidido, 2026-12-29 |  |
+| Lossy Compression | Compresión con pérdida | decidido, 2026-12-29 |  |
+
+### Según el contexto
+
+Palabras comunes que solo a veces son un término: `loc.py` no las controla, y aquí se busca cuál usar.
+
+| Término | Español | De qué es |
+|---|---|---|
+| Attack | Ataque | estadísticas y estados |
+| Defense | Defensa | estadísticas y estados |
+| Speed | Velocidad | estadísticas y estados |
+| Happiness | Felicidad | crianza |
+| Discipline | Disciplina | crianza |
+| PRAISE | ELOGIAR | crianza |
+| SCOLD | REGAÑAR | crianza |
+| SLEEP | DORMIR | crianza |
+| Fatigue | fatiga | crianza |
+| Weight | Peso | crianza |
+| LIFE | VIDA | crianza |
+| Life | Vida | crianza |
+| Poop | popó | crianza |
+| Raised | Crianza | crianza |
+| Training | Entrenamiento | crianza |
+| Active Hours | Horario de sueño | crianza |
+| Active | Sueño | crianza |
+| Special | Elemento | elementos y personalidad |
+| Fire | Fuego | elementos y personalidad |
+| Ice | Hielo | elementos y personalidad |
+| Air | Aire | elementos y personalidad |
+| Nature | Naturaleza | elementos y personalidad |
+| Combat | Lucha | elementos y personalidad |
+| Machine | Máquina | elementos y personalidad |
+| Filth | Suciedad | elementos y personalidad |
+| Nothingness | Nulo | elementos y personalidad |
+| Lively | Animado | elementos y personalidad |
+| Brave | Valiente | elementos y personalidad |
+| Hardy | Tenaz | elementos y personalidad |
+| Relaxed | Relajado | elementos y personalidad |
+| Clever | Listo | elementos y personalidad |
+| Quiet | Sereno | elementos y personalidad |
+| Calm | Paciente | elementos y personalidad |
+| Strategist | Estratégico | elementos y personalidad |
+| Timid | Tímido | elementos y personalidad |
+| Schemer | Astuto | elementos y personalidad |
+| Burst | Explosivo | elementos y personalidad |
+| Build | Build | elementos y personalidad |
+| Crafty | Taimado | elementos y personalidad |
+| Slow | Lentitud | combate |
+| Noise | Ruido | combate |
+| Summon | Invocar | combate |
+| Combo | Combo | combate |
+| aptitude | aptitud | mundo e historia |
+| Digitize | Digitalizar | mundo e historia |
+| Digitization | Digitalización | mundo e historia |
+| Warehouse | Almacén | lugares |
+| Restaurant | Restaurante | lugares |
+| Medal | Medalla | dinero, objetos y comida |
+| Accessory | Accesorio | dinero, objetos y comida |
+| Disc | Disco | dinero, objetos y comida |
+| Floppy | Disquete | dinero, objetos y comida |
+| Plugin | Complemento | dinero, objetos y comida |
+| Chip | Chip | dinero, objetos y comida |
+| Memory | Memoria | dinero, objetos y comida |
+| Code | Código | dinero, objetos y comida |
+| Piece | Fragmento | dinero, objetos y comida |
+| Lure | Señuelo | dinero, objetos y comida |
+| Small | pequeño | dinero, objetos y comida |
+| Medium | mediano | dinero, objetos y comida |
+| Large | grande | dinero, objetos y comida |
+| Super | súper | dinero, objetos y comida |
+| Infinity | infinito | dinero, objetos y comida |
+| Meat | Carne | dinero, objetos y comida |
+| Excrement | Excremento | ataques sin nombre oficial |
+| Reduction | Reducción | ataques sin nombre oficial |
+| Refactoring | Refactorización | ataques sin nombre oficial |
+| Mine | Mina | ataques sin nombre oficial |
+| Hailstone | Granizo | ataques sin nombre oficial |
+| Splash | Salpicadura | ataques sin nombre oficial |
+| Waterfall | Cascada | ataques sin nombre oficial |
+| Thunderstorm | Tormenta eléctrica | ataques sin nombre oficial |
+| Hurricane | Huracán | ataques sin nombre oficial |
+| Flash | Destello | ataques sin nombre oficial |
+| Judgment | Juicio | ataques sin nombre oficial |
+| Upgrade | Mejora | ataques sin nombre oficial |
+| Bubbles | Burbujas | ataques sin nombre oficial |
+| MB | MB | dinero, objetos y comida |
+| RP | PC (puntos de clasificación) | dinero, objetos y comida |
+| Nature (性格) | Personalidad | elementos y personalidad |
+
 ### Etiquetas de menú
 
 Textos de menú que coinciden con uno oficial. La tabla empieza por la clave para que `loc.py` no la lea: palabras como *Back* o *No* darían avisos falsos en los diálogos.
