@@ -83,7 +83,7 @@ def fonts(data):
 
 SPANISH = "áéíóúüñÁÉÍÓÚÜÑ¿¡"
 # letras de los diálogos con un píxel de sobra a la derecha: sin él entran los renglones en español
-TIGHT = "acxyLPTY127"
+TIGHT = "axyLPTY127"
 LATIN = "".join(map(chr, [*range(0x30, 0x3B), *range(0x41, 0x5B), *range(0x61, 0x7B)])) + "!%()+,-./?"
 
 # marcas dibujadas con la escala de grises del juego (0-f)
