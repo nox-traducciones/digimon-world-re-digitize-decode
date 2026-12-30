@@ -621,7 +621,7 @@ Palabras comunes que solo a veces son un término: `loc.py` no las controla, y a
 | Clever | Listo | elementos y personalidad |
 | Quiet | Sereno | elementos y personalidad |
 | Calm | Paciente | elementos y personalidad |
-| Strategist | Estratégico | elementos y personalidad |
+| Strategist | Estratega | elementos y personalidad |
 | Timid | Tímido | elementos y personalidad |
 | Schemer | Astuto | elementos y personalidad |
 | Burst | Explosivo | elementos y personalidad |

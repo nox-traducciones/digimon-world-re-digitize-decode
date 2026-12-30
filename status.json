@@ -4,42 +4,42 @@
  "stage": "Piloto",
  "version": null,
  "lines": 52399,
- "done": 580,
+ "done": 4111,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 4040,
-   "done": 468,
+   "done": 3302,
    "common": true
   },
   {
    "name": "Objetos y equipo",
    "lines": 1858,
-   "done": 0,
+   "done": 8,
    "common": true
   },
   {
    "name": "Criaturas",
    "lines": 2476,
-   "done": 0,
+   "done": 157,
    "common": true
   },
   {
    "name": "Historia",
    "lines": 39874,
-   "done": 112,
+   "done": 394,
    "common": true
   },
   {
    "name": "Secundarias",
    "lines": 1965,
-   "done": 0,
+   "done": 244,
    "common": true
   },
   {
    "name": "Torneos y combates",
    "lines": 2186,
-   "done": 0,
+   "done": 6,
    "common": false
   }
  ],
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "1,1 %"
+   "note": "7,8 %"
   },
   {
    "n": 7,

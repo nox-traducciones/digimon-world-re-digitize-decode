@@ -10,6 +10,14 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 - [ ] Créditos (`camp/EndrollPack.pack` y `map/fie14.res`): propuesta, dejarlos sin traducir. El adaptador no los exporta.
 - [ ] Trato con el Dr. Petrov de Akiho, Yuuya y Jijimon: no hay líneas que lo muestren; se decide si aparece una.
 
+### De los lotes 002 a 007
+
+- [ ] «popó» o «maldición» (`keep/system#31` y `#48`, `keep/glossary_names#55`, `keep/glossary_texts#55`, `keep/menus#480`): el parche dice *Poop*, pero el japonés llama のろい, «maldición», a lo que sube cuando el Digimon no usa el baño. Hoy las etiquetas dicen «popó», y los textos, «maldición». Propuesta: «Maldición» en todos; en la ficha, «Mald.», que se pasa por 4 píxeles.
+- [ ] *Host* y *Guest* de las salas: «SEDE» y «VISITA» (`keep/system#62`, `#65`), para no marcar el género del jugador. Suenan a deporte. Propuesta: «CREA» y «ENTRA», si se ven como etiquetas junto a cada jugador.
+- [ ] Voz de máquina: el japonés la escribe en katakana (`keep/messages#103`, `#291`, `#321`, `#332`, `#452`, `#461`, `#478`). Hoy unas van en mayúsculas y otras no. Propuesta: mayúsculas en todas.
+- [ ] «Maestro» (マスター), como llama Sashenka a Niko, en unas 40 líneas de `map/`. Falta también la ficha de Sashenka.
+- [ ] Clases del jugador (`keep/system#7500` a `#7530`): van como conceptos, para no marcar género («Ruptura», «Guardia», «Hechicería»). La más dudosa, `#7518`: «Servicio».
+
 ## Para la prueba en el juego
 
 Se deciden al ver la pantalla.
@@ -29,30 +37,56 @@ Se deciden al ver la pantalla.
 
 Líneas delicadas (E-23): la solución ya está puesta y es provisional. Si una no gusta, se cambia por su alternativa o por otra.
 
-Dos sirven para todo el juego:
-
-- [ ] Muletilla «bake» (delicadas, muletilla), en unos 940 textos (200 distintos: `map/Apartment` y sus copias, `map/are01`, `map/gro41`, el correo 82...) → queda **«bake»**. Se lee igual que en japonés (バケ) y sale del nombre, *Bakemon*, que se ve en pantalla. Además sirve para las líneas que son solo eso («¡Bake, bake!») y ocupa poco. Cómo se usa: donde la pone el original, en minúscula, después de una coma y dentro de los signos («¿Quieres cambiar, bake?»); sola, «¡Bake!»; repetida, «¡Bake, bake!»; la risa, «¡Bakekeke!»; el estornudo (バッケショイ), «¡Bakechís!». Alternativa: «bu», que suena más a fantasma, pero pierde el nombre y no sirve para las líneas que son solo «bake». La traducción oficial de *Time Stranger* le pone «glup» en Latinoamérica y «bu» en España, en líneas donde el japonés no tiene muletilla; G-1 toma de ahí solo los términos.
-- [ ] «Nume nume» (delicadas, muletilla), `keep/messages#214` y `map/are_npc348#0.4` → **«¡Nume, nume!»**. También sale del nombre, *Numemon*, y el ataque oficial ya se llama «Nume lodos». Alternativa: un ruido viscoso, «¡Chof, chof!», que se entiende solo pero no recuerda al nombre.
-
-Línea por línea:
-
 - [ ] `keep/messages#200` (delicadas, referencia): «I AM THE KING! I'M THE KING OF BEETLES! I'M HERCULESKABUTERIMON!» → «¡YO SOY EL REY! ¡EL REY DE LOS ESCARABAJOS! ¡SOY HERCULESKABUTERIMON!». *The King of Beetles* es como se conoce *MushiKing* fuera de Japón, y HerculesKabuterimon es un escarabajo; el parche no contradice al japonés («rey de los bichos»). Alternativa, con el inglés japonizado que el parche no trae: «¡AI AM DE KING! ¡EL REY DE LOS ESCARABAJOS! ¡AI AM HERCULESKABUTERIMON!».
 - [ ] `keep/messages#204` (delicadas, onomatopeya): «It stinks! It stinks so bad my nose is squeaking!» → «¡Apesta, apesta! ¡Apesta tanto que me chilla la nariz!». El japonés hace «chuu chuu», la voz del ratón, y en español los ratones chillan. Alternativa: «¡Apesta tanto que la nariz me hace chu, chu!», más cerca de *Chuumon*.
 - [ ] `keep/messages#208` (delicadas, juego de palabras): «BAKE BAKE! BAKEEE BAKE BAKE!» → «¡Vengo a espantarte, bakeee! ¡Soooy uuun fantaaasmaaa!». El japonés sí dice algo («¡me aparecí!, ¡soy un fantasma!», con las vocales estiradas) y juega con *bake*, que está en las dos palabras: va el sentido del japonés y se queda la muletilla. `keep/messages#120` tiene la misma frase: «¡Buuu! ¡Soooy uuun fantaaasmaaa!». Alternativa: «¡Bake, bake! ¡Bakeee, bake, bake!», como el parche.
 - [ ] `keep/messages#213` (delicadas, juego de palabras): «It stinks, but I'm getting slowly used to it!» → «¡Apesta, pero le voy tomando el gusto a este olor!». El japonés juega con *kusai* (apestar) y *kuse ni naru* (volverse vicio); aquí el juego es tomarle el gusto a un olor. Alternativa: «¡Apesta, pero este olor como que envicia!».
-- [ ] `keep/messages#214` (delicadas, muletilla): «*Nume nume!* I'm gonna cover you in poop!» → «¡Nume, nume! ¡Te voy a embarrar de popó!». Ver arriba. Alternativa: «¡Nume, nume! ¡Te voy a ensuciar!», como el japonés, que no nombra el popó.
-- [ ] `keep/messages#217` (delicadas, muletilla): «It doesn't matter whenever it's day or night here, this is a nice play to live, bake!» → «Aquí da igual que sea de día o de noche, ¡es un gran lugar para vivir, bake!». Ver arriba. Alternativa: la misma con «bu».
 - [ ] `keep/messages#221` (delicadas, muletillas): «Let's have a match, you and me! *Ook ook*» → «¡Un duelo! ¡Tú contra míii! ¡Uki, uki!». En japonés se dice «mí» en inglés (ミー) y estira las palabras; «tú contra míii» suena parecido, es correcto en español y no imita un acento. «Uki» es el grito de mono que el parche ya usa en `map/fie01`. Alternativa: «¡Un duelo, tú y yo! ¡Uh, uh, ah, ah!».
-- [ ] `keep/messages#224` (delicadas, juego de palabras): «I'm a filth and I will introduce you to death!» → «¡Yo, inmundo! ¡Tú, al otro mundo!». En japonés, *obutsu* (inmundicia) está dentro de *odabutsu* (morirse); en español, «mundo» está en las dos. «Inmundo» es quien habla, que usa el *yo* masculino (おれ); al jugador no se le marca género. Alternativa: «¡Yo, excremento! ¡Tú, sin aliento!».
 - [ ] `keep/messages#225` (delicadas, mala pronunciación): «ME HEYT U! HUH? IS IT SPELLED HATE?» → «¡YO OTIAR TÚ! ¿EH? ¿O SE DICE ODIAR?». La palabra sale mal y duda, como en los dos originales. Alternativa: «¡YO OLIAR TÚ! ¿EH? ¿O SE DICE ODIAR?», mezclada con *oler*, porque ahí todo apesta.
 - [ ] `keep/messages#226` (delicadas, fórmula de fantasma): «I'm spookin' around in this place, from mornin' till night! Boo!» → «¡Ando espantando por aquí, de la mañana a la noche! ¡Buuu!». *Urameshiya* es lo que dicen los fantasmas japoneses; en español dicen «buuu». Alternativa: «¡Aquí, de la mañana a la noche: buuu, buuu!».
-- [ ] `keep/messages#230` (delicadas, modismo): «It's been 100 years since we last met! I want to see you!» → «¡Cien años esperando este momento! ¡Ai guant yuuu!». El parche tradujo literal un modismo de duelo («por fin te encuentro, hasta aquí llegaste»); la frase es la típica de quien espera su revancha y conserva los cien años. Lo segundo es «I want you» escrito como suena, igual que en japonés. Alternativa: «¡Por fin nos vemos las caras! ¡Ai guant yuuu!».
 - [ ] `keep/messages#233` (delicadas, muletilla): «I'm enjoying this metal body to the fullest!» → «¡Este cuerpazo de metal! ¡Saboréalo con kiaaalma!». Manda el japonés: le dice al jugador que lo pruebe bien, no que lo disfruta quien habla. Ahí el chillido de mono reemplaza una sílaba (*ajiwainasai* → *ajiwainakyai*), y aquí igual: «calma» → «kialma», con el «kia» de `keep/messages#212`. Alternativa: «¡Saboréalo bien, kiaaa!».
 - [ ] `keep/messages#234` (delicadas, referencia): «I'm from the future and I was sent... to eliminate you!» → «Vengo del futuro y me enviaron... ¡para exterminarte!». Parece un guiño a *Terminator*, que en parte de Latinoamérica se llamó *El exterminador*; «exterminar» también es lo que dice el japonés (抹殺). Alternativa: «¡para eliminarte!».
-- [ ] `keep/messages#253` (delicadas, referencia): «Flap your wings like a Birdramon! Soar like a Birdramon!» → «¡Flota como Birdramon! ¡Y además, flota como Birdramon!». Es «flota como mariposa, pica como abeja», y el chiste del japonés es que la segunda mitad repite la primera. Sin artículo, como la frase conocida. Su pareja es `keep/messages#312`: «¡Pica como Togemon! ¡Y además, pica como Togemon!». Alternativa: «¡Aletea como Birdramon! ¡Vuela como Birdramon!», como el parche.
-- [ ] `keep/messages#254` (delicadas, juego de palabras): «A Kabuterimon wearing a Kabuto Helmet. How ridiculous!» → «¡Un Kabuterimon con un kabuto en la kabeza! ¡Qué ridiculez!». El japonés encadena *Kabuterimon*, *kabuto* y *kabuttoru* (llevar puesto en la cabeza); la «k» de «kabeza» es a propósito. Alternativa: «Un Kabuterimon con casco kabuto. ¡Qué ridiculez!», sin la falta de ortografía.
 - [ ] `keep/messages#255` (delicadas, referencia): «Keep still! Don't move...just like a Guardromon!» → «Inmóvil... ¡como un Guardromon!». Es el lema de Sun Tzu «inmóvil como la montaña», con un Guardromon en vez de la montaña. Alternativa: «Firme... ¡como un Guardromon!».
 
-### Lote interfaz-001 (2026-12-30)
+### Lote interfaz-002 (2026-12-30)
 
-- [ ] `keep/personalities#7` (reviewer, sin regla): «Estratégico» → «Estratega». El aviso de caja es cierto (83 px; máximo en inglés, 72): «Estratega» ocupa 70, es sustantivo como せんりゃくか y no marca género, pero el glosario fija «Estratégico» y cambiarlo pide decisión del usuario.
+- [ ] `keep/system#3520` (proofreader, sin regla): «Alegría» → «Alegrarse». La serie de animaciones mezcla sustantivos (Alegría, Negación) con infinitivos (Atacar, Defender).
+- [ ] `keep/system#3521` (proofreader, sin regla): «Negación» → «Negar». Misma serie que #3520: queda pareja con Atacar y Defender.
+
+### interfaz-003
+
+Líneas delicadas (E-23): nombres de platos del restaurante; ningún otro texto los menciona. La solución ya está puesta y es provisional.
+
+- [ ] `keep/npc_names#4214` (delicadas, juego de palabras): «Kachin Gochujang» → «Gochuhielo». El japonés funde *kachinkochin* (duro de tan congelado) con *kochujan* (gochujang, la pasta de chile coreana); aquí se funden gochujang y hielo. Alternativa, más clara y sin el juego: «Gochujang congelado».
+- [ ] `keep/npc_names#4233` (delicadas, refrán): «Digiflower Dumpling» → «Menos flores y más digidango». Es el refrán japonés «mejor dango que flores» (lo práctico antes que lo bonito) con un «digi»; aquí se entiende igual, y «flores» también son los halagos. Alternativa, con un refrán nuestro que cambia el sentido: «A falta de pan, digidango».
+- [ ] `keep/npc_names#4240` (delicadas, juego de palabras): «Thunder Kinpira» → «Kinpirita reluciente». El japonés no habla de truenos: mezcla *kinpika* (dorado y reluciente) con *kinpira*, un salteado de raíces; aquí se mezcla con pirita, el mineral que brilla como el oro. Alternativa: «Kinpira reluciente».
+- [ ] `keep/npc_names#4243` (delicadas, referencia): «Cookie Mousse» → «Ratón Galletito». El japonés dice *mouse*, no *mousse*, y suena a *Mickey Mouse*; aquí suena al ratón Miguelito. El aviso `regional` por «ratón» no aplica: es el animal. Alternativa, como el parche: «Mousse de galleta».
+- [ ] `keep/npc_names#4249` (delicadas, juego de palabras): «Darkness-infused Bibimbap» → «Bibimbap de oscuridad adictiva». El japonés escribe *yamitsuki* (que envicia) con el signo de *yami* (oscuridad); aquí van las dos ideas juntas. Alternativa: «Bibimbap de oscuro vicio».
+- [ ] `keep/npc_names#4252` (delicadas, juego de palabras): «White Croissant» → «Blanquinegruasán». El japonés encadena *shirokuro* (blanco y negro) con *kurowassan* (cruasán), y el parche perdió el negro; aquí se encadenan blanquinegro y cruasán. Alternativa, sin el juego: «Cruasán blanquinegro».
+
+### interfaz-004
+
+Líneas delicadas (E-23): se quedó la solución de quien tradujo, que ya funciona.
+
+- [ ] `keep/menus#170` (delicadas, juego de palabras): «Tyrannotastic» → «Tiranosabroso». Es un sabor que, en japonés, «te hace sentir un tirano»; por el orden de la lista parece el de `keep/npc_names#4220`, que en japonés es de tiranosaurio. La palabra junta tiranosaurio, tirano y sabroso. Alternativa, más cerca del japonés: «Para sentirse tirano».
+- [ ] `keep/menus#370` (delicadas, referencia): «Don't mix» → «No mezclar». Es una bebida que se llama como la advertencia de los envases de cloro, y en español esa advertencia dice lo mismo. Alternativa, con el «peligro» que trae el japonés: «Peligro: no mezclar».
+
+### interfaz-006
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/messages#68` (delicadas, juego de palabras): «Little Mame is what they call me... I'll show them who's little!» → «¡No me tomes por un frijolito solo porque soy chiquito!». El japonés dice «no me menosprecies» y le cambia una sílaba para que suene a *mame* (frijol) y a *Mamemon*; aquí queda el frijol, con rima. Alternativa: «¡Chiquito, sí, pero no me confundas con un frijol!».
+- [ ] `keep/messages#96` (delicadas, juego de palabras): «THIS... IS... BEETLELAND!» → «¡ESTO... ES... BICHIDO!». El japonés funde *mushi* (bicho) con *bushido*, y las dos versiones suenan a «¡Esto es Esparta!», por eso va sin artículo. Alternativa: «ESTO... ES... ¡EL BICHIDO!».
+- [ ] `keep/messages#97` (delicadas, referencia): «Caution: Flammable. Prevent contact with fire. At all times!» → «¡Prohibido encender fuego! ¡Di no a las llamas!». El japonés cita el lema de su campaña contra las drogas; aquí se oye «Di no a las drogas». Alternativa: «¡Prohibido el fuego! ¡Di no! ¡Jamás!».
+- [ ] `keep/messages#345` (delicadas, referencia): «They call me the Black Slasher!» → «¡Me llaman Black el Destripador!». El japonés cambia el *Jack* de Jack el Destripador por *Black*, y en español funciona igual. Alternativa: «¡Black el Destripador, ese soy yo!».
+
+### interfaz-007
+
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
+
+- [ ] `keep/messages#353` (delicadas, juego de palabras): «You are just a blank piece of paper! I'll snip you with my scissors! Victory!» → «¡Tienes la cabeza de papel! ¡Y yo, tijera: chas! ¡Gané!». En japonés *paa* es el papel del juego y también «bobo»; «cabeza de papel» insulta y pierde contra la tijera. Alternativa: «¡Qué papelón haces! ¡Y yo, tijera: chas! ¡Gané!».
+- [ ] `keep/messages#400` (delicadas, referencia): «I'll teach you the difference between me and a WarGrowlmon!» → «¡El WarGrowlmon que sabe lo que es bueno, ese soy yo!». Manda el japonés, que parodia un anuncio de café («el hombre que sabe distinguir»); «saber lo que es bueno» también suena a anuncio. Alternativa: «¡Un WarGrowlmon de paladar exigente, ese soy yo!».
+- [ ] `keep/messages#477` (delicadas, referencia): «The sea sure is a big place... Hey! What do you think you're looking at?!» → «La maaar estaba sereeena... ¡¿Y tú qué miras, eh?!». El japonés canta una canción infantil sobre el mar y se corta al ver que lo miran; aquí canta una nuestra. Alternativa, con la letra japonesa: «El maaar, qué ancho eees... ¡¿Y tú qué miras, eh?!».
+- [ ] `keep/messages#512`, `#513`, `#514` (delicadas, muletilla): «toge» → «toge», igual que «bake»: sale de *Togemon*, va donde la pone el original, en minúscula, después de una coma y dentro de los signos («¡Adelante, toge!»). Se repite en `map/tow46` y en otros textos; si se aprueba, `#299` («Togueee...») pasaría a «Togeee...». Alternativa: «togue», que se lee como en japonés pero se aleja del nombre.
+- [ ] `keep/messages#520` (delicadas, término): «Master... Please calm down.» → «Maestro... Por favor, cálmate.». La línea no trae hablante, pero en el resto del juego solo Sashenka llama マスター a alguien, y siempre a Niko: por eso el masculino; *Time Stranger* usa «maestro» para *Master*, aunque allí el japonés es 師匠. Falta decidirlo como término: sale en unas 40 líneas de `map/`. Alternativa: «Jefe...», más de compañero que de alumno.
+- [ ] `keep/messages#521`, `#522`, `#523`, `#531`, `#539` (delicadas, referencia): なう («now», la moda de Twitter en Japón; el parche usa etiquetas como «#AkihoIsAboutToFall») → «#Ahora: ...» al comienzo, como en las redes de Latinoamérica: «#Ahora: Akiho se cayó♪», y la respuesta, «¡Nada de “#ahora♪”!». En `#521` manda el japonés: ya se cayó. Serviría igual en `#605` y `#1232`, sin traducir. Alternativa: «en vivo» («Akiho en el suelo, en vivo♪»), que suena más a video.

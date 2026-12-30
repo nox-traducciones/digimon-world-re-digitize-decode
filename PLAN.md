@@ -72,6 +72,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 
 - [ ] Un primer lote de cada tipo de texto con el equipo completo.
   - `interfaz-001` (2026-12-30): 341 líneas, 11.952 caracteres; etiquetas, avisos, ayudas, tutoriales y frases de Digimon. Gastó unos 434.000 tokens: 268.000 entre traductor, revisor y corrector (la estimación de la fase 2 era 174.000), 117.000 las delicadas y 47.000 el editor.
+  - `interfaz-002` a `interfaz-007` y `copias-001` (2026-12-30): 2.497 líneas, 84.900 caracteres, unos 2,0 M de tokens: 24.000 por cada 1.000 caracteres, contra 36.000 del primero, porque el revisor, el corrector y el editor toman dos o tres lotes en un solo encargo. A ese ritmo, lo que falta del juego serían unos 36 M.
 - [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
