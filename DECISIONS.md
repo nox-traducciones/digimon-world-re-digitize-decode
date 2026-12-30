@@ -41,3 +41,7 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** Entrega sobre la ROM japonesa, no sobre la del parche en inglés (TECH T-10). Los ajustes del programa y los dibujos con texto son propios, sin copiar los del parche, y se hacen antes de seguir traduciendo.
 - **2026-12-30** Ningún texto se sale de su cuadro (TECH T-3): donde no cabe la forma completa, va una más corta. Cambia lo decidido el 2026-12-29 sobre dejarla completa con aviso. Por eso hay etiquetas que no siguen el glosario al pie de la letra («Carácter» por *Personalidad*, «Nivel de decod.», «Ganancia»), y las subzonas usan el nombre corto de su lugar («Pantano de Huesos (Nido)»).
 - **2026-12-30** Chistes aprobados: «Gochuhielo», «Ratón Galletito», «Blanquinegruasán» y «¡ESTO... ES... BICHIDO!».
+- **2026-12-30** Fichas de criaturas: el nombre del ataque va entre comillas y sin artículo («Su movimiento especial es “Bomba de queso”»), y 必殺技 es siempre «movimiento especial», aunque el parche diga *Special Skill*.
+- **2026-12-30** Ficha de Tokomon (`keep/library_texts#9`): va la del parche, porque la japonesa trae por error la de Dorimon.
+- **2026-12-30** Ataques sin versión oficial encontrada: «Puñetazo bum bum», «Golpe contundente», «Embestida de metal» y «Mordida feroz». «Digimon familiar» (使い魔) queda como en el oficial.
+- **2026-12-30** Pedido del usuario: seis lotes seguidos (`criaturas-002` a `criaturas-007`), en una rama y un solo pull request.
