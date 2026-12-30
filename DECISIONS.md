@@ -9,3 +9,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-29** Nombres de los Digimon en inglés; ataques, objetos y términos, según una traducción oficial de la serie (G-1). Como fuente se revisa *Digimon Story: Time Stranger* cuando termine de descargarse.
 - **2026-12-29** Los acentos y formas de hablar marcadas de los Digimon son parte de la localización, pero cómo resolverlos se decide más adelante ([PENDING.md](PENDING.md)).
 - **2026-12-29** Pruebas en Azahar.
+- **2026-12-29** El repo sigue el mismo orden que los demás: reglas de GitHub comunes y la base de STYLE.md del kit tal como está.
