@@ -30,6 +30,8 @@ LOCAL = ROOT.parent / "local" / "digimon-world-re-digitize-decode"
 TITLE_ID = "00040000000AFC00"
 BUILD = LOCAL / "build"
 KEEP = "Keep/LanguageKeep_jp.res"
+# las letras que el juego acepta al escribir un nombre: no se traducen (si falta una, lo rechaza)
+NAME_LETTERS = ("keep/menus#10", "keep/menus#11")
 MAPS = "map/text/"
 TUTORIALS = ("BattleEvent/battleTutorial.bin", "BattleEvent/finisherTutorial.bin")
 
@@ -205,7 +207,10 @@ def translation():
 def build(es, dest):
     """Los dos archivos del juego con los textos partidos a su caja y las letras españolas."""
     a = Archive(LOCAL / "romfs")
-    files = apply(a, {k: layout.fit(k, s) for k, s in es.items()})
+    es = {k: layout.fit(k, s) for k, s in es.items() if k not in NAME_LETTERS}
+    letters = next(s for k, s, _ in rows(a) if k == NAME_LETTERS[0])
+    es[NAME_LETTERS[0]] = letters + "".join(c for c in font.SPANISH if c not in letters)
+    files = apply(a, es)
     files[font.FILE] = font.add_spanish(a.read(font.FILE), "".join(set("".join(es.values()))))
     info, data = a.build(files)
     dest = Path(dest)
@@ -238,7 +243,7 @@ if __name__ == "__main__":
         es = {}
         for line in open(LOCAL / "source.jsonl", encoding="utf-8"):
             r = json.loads(line)
-            if not r["key"].startswith("keep/passwords") and r["key"] != "keep/menus#11":
+            if not r["key"].startswith("keep/passwords") and r["key"] not in NAME_LETTERS:
                 es[r["key"]] = pseudo(r["en"])
         print(f"{len(es):,} textos de prueba en {build(es, BUILD / 'pseudo' / TITLE_ID / 'romfs')}")
     else:
