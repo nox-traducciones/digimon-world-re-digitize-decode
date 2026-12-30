@@ -14,16 +14,18 @@ Plantilla del kit: los números quedan; lo de cada regla se completa con lo que 
   - `<a…>`, `<y…>`, `<s…>`, `<W…>`: sin comprobar qué hacen; se copian igual.
   - El japonés trae además la lectura de los kanji (`<r2_…>`); el adaptador la quita del apoyo.
 - **T-2** Saltos de línea: los fijos (`fixed_break` en `loc.json`) van exactamente donde están en el original, ni más ni menos. Los demás, si el adaptador parte los renglones, los pone el adaptador. (`saltos`)
-  - Los saltos del inglés son los del parche, puestos a mano. Falta decidir, al medir la caja, si los pone el traductor o el adaptador.
+  - Los saltos de quien traduce se respetan si el renglón entra. Si uno se pasa, el adaptador une esa parte y la vuelve a partir al ancho de la caja (`tools/layout.py`). La pausa `<p>` no es un salto: es un código (T-1).
 
 ## Espacio
 
-- **T-3** La caja: ningún renglón puede pasar del ancho que permite el juego. Si el límite medido es el del original y no el de la pantalla, el aviso no obliga a recortar: se permiten abreviaturas reconocibles, pero nunca se quitan palabras ni se acorta de forma que se pierda el sentido. Si la forma completa no cabe, va completa y con su aviso, y se revisa en el juego. [IVA] (chequeo del proyecto, en `hooks`)
+- **T-3** La caja: ningún renglón puede pasar del ancho que permite el juego. Si el límite medido es el del original y no el de la pantalla, el aviso no obliga a recortar: se permiten abreviaturas reconocibles, pero nunca se quitan palabras ni se acorta de forma que se pierda el sentido. Si la forma completa no cabe, va completa y con su aviso, y se revisa en el juego. [IVA] (`caja`)
+  - Diálogos (`map/`, `battle/`): 2 renglones de 344 píxeles en cada parte entre pausas. Los demás tipos, en `BOXES` y `NAMES` de `tools/layout.py`. Son los máximos del inglés, no los de la pantalla.
+  - Un nombre que inserta el juego se cuenta como 60 píxeles.
 - **T-4** Los textos con largo máximo en bytes (`max` en el lote) no pueden pasarlo: es un límite duro. En este juego no hay largo máximo conocido: los textos van en UTF-16 (2 bytes por letra) y el adaptador rearma las tablas con el tamaño nuevo. Falta comprobarlo en el juego. (`bytes`)
 
 ## Caracteres
 
-- **T-5** Solo se usan caracteres que tiene la fuente del juego. La de los diálogos (la primera de `Keep/GlobalKeepRes.res`) no tiene á é í ó ú ü ñ, ni sus mayúsculas, ni ¿ ¡ « »; sí tiene “ y —. Tiene 7.361 dibujos, casi todos kanji, y una tabla de letras que cubre del `0x21` al `0xFFE5`: se puede apuntar cada letra nueva a un dibujo que no se use. Falta ver las otras dos fuentes. (`caracteres`)
+- **T-5** Solo se usan caracteres que tiene la fuente del juego. El adaptador agrega á é í ó ú ü ñ, sus mayúsculas, ¿ y ¡ a la fuente de los diálogos y a la de los títulos (`tools/font.py`), en la zona libre de sus páginas y con la entrada de kanji o símbolos que el juego no usa. No hay « »: se usan las comillas “ ”. Tampoco están ä, ū, ™ ni los números romanos de un solo carácter (Ⅱ): se escriben con letras. La tercera fuente, chica, solo trae kana, cifras y mayúsculas; falta ver dónde se usa. (`caracteres`)
 
 ## Qué se traduce
 

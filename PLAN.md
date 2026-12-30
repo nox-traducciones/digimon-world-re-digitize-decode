@@ -19,8 +19,8 @@ Cada fase cierra con su pull request (sin firma; lo fusiona el usuario). `loc.py
 ### Fase 0. Decisiones
 
 - [x] Cerrar las decisiones de arriba con el usuario.
-- [ ] Revisar con el usuario la base de STYLE.md: lo que no aplique se borra.
-- [ ] Repo en GitHub con las reglas comunes (`loc.py repo --apply --github`, REPO.md del kit).
+- [x] Revisar con el usuario la base de STYLE.md: lo que no aplique se borra.
+- [x] Repo en GitHub con las reglas comunes (`loc.py repo --apply --github`, REPO.md del kit).
 
 ### Fase 1. Prueba técnica
 
@@ -29,9 +29,9 @@ Antes de esto no se decide nada más.
 - [x] Extraer los archivos del juego, a una carpeta fuera del repo.
 - [x] Adaptador: exportar el texto al formato común (`source` de `loc.json`) e importarlo de vuelta.
 - [x] Ida y vuelta idéntica: exportar e importar sin cambios da los mismos archivos.
-- [ ] Caracteres: la fuente de los diálogos no tiene las letras españolas. Hay que dibujarlas en huecos de kanji que no se usen (T-5).
-- [ ] Límites: bytes, ancho y renglones de cada tipo de texto (T-3, T-4), y sus chequeos en `hooks`.
-- [ ] Pseudolocalización: todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan.
+- [ ] Caracteres: letras españolas dibujadas en la fuente de los diálogos y en la de los títulos (T-5). Falta verlas en el juego.
+- [ ] Límites: ancho y renglones de cada tipo de texto medidos sobre el inglés, con sus chequeos en `hooks` (T-3, T-4). Falta confirmarlos en el juego.
+- [ ] Pseudolocalización (`tools/adapter.py pseudo`, ya armada; falta probarla): todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan.
 - [ ] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
 
 ### Fase 2. Inventario y costo

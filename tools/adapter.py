@@ -3,7 +3,9 @@
 
     python3 tools/adapter.py export      escribe source.jsonl (inglés) y support.jsonl (japonés)
     python3 tools/adapter.py roundtrip   comprueba que leer y volver a armar da los mismos bytes
-    python3 tools/adapter.py import      arma en BUILD los dos archivos del juego con translation/
+    python3 tools/adapter.py import      arma los dos archivos del juego con translation/
+    python3 tools/adapter.py pseudo      lo mismo, con todo el texto en inglés más largo y con letras
+                                         españolas, para ver en el juego qué se corta (fase 1)
 
 Trabaja con ../local/digimon-world-re-digitize-decode/: romfs/ es la copia con el parche en
 inglés y jp/romfs/ la japonesa. Nada de eso va en el repo.
@@ -18,12 +20,15 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import font  # noqa: E402
+import layout  # noqa: E402
 from arcv import Archive  # noqa: E402
 from btx import btx_read, btx_write, kcap_read, kcap_write, u32  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LOCAL = ROOT.parent / "local" / "digimon-world-re-digitize-decode"
-BUILD = LOCAL / "build" / "romfs"
+TITLE_ID = "00040000000AFC00"
+BUILD = LOCAL / "build"
 KEEP = "Keep/LanguageKeep_jp.res"
 MAPS = "map/text/"
 TUTORIALS = ("BattleEvent/battleTutorial.bin", "BattleEvent/finisherTutorial.bin")
@@ -197,14 +202,27 @@ def translation():
     return es
 
 
-def build(es, dest=BUILD):
+def build(es, dest):
+    """Los dos archivos del juego con los textos partidos a su caja y las letras españolas."""
     a = Archive(LOCAL / "romfs")
-    info, data = a.build(apply(a, es))
+    files = apply(a, {k: layout.fit(k, s) for k, s in es.items()})
+    files[font.FILE] = font.add_spanish(a.read(font.FILE), "".join(set("".join(es.values()))))
+    info, data = a.build(files)
     dest = Path(dest)
     dest.mkdir(parents=True, exist_ok=True)
     (dest / "ARCVINFO.BIN").write_bytes(info)
     (dest / "ARCV0.BIN").write_bytes(data)
     return dest
+
+
+def pseudo(text):
+    """El mismo texto un 15 % más largo y con letras españolas; los códigos no se tocan."""
+    swap = str.maketrans("aeiounAEIOUN", "áéíóúñÁÉÍÓÚÑ")
+    parts = re.split(f"({CODE.pattern})", text)
+    out = "".join(p if i % 2 else p.translate(swap) for i, p in enumerate(parts))
+    extra = max(1, round(len(CODE.sub("", text)) * 0.15) - 2)
+    end = re.search(r"\s*$", out).start()
+    return "¿¡" + out[:end] + " " + ("ñandú " * extra)[:extra].strip() + out[end:]
 
 
 if __name__ == "__main__":
@@ -215,6 +233,13 @@ if __name__ == "__main__":
         sys.exit(0 if roundtrip() else 1)
     elif cmd == "import":
         es = translation()
-        print(f"{len(es):,} textos traducidos en {build(es)}")
+        print(f"{len(es):,} textos traducidos en {build(es, BUILD / TITLE_ID / 'romfs')}")
+    elif cmd == "pseudo":
+        es = {}
+        for line in open(LOCAL / "source.jsonl", encoding="utf-8"):
+            r = json.loads(line)
+            if not r["key"].startswith("keep/passwords") and r["key"] != "keep/menus#11":
+                es[r["key"]] = pseudo(r["en"])
+        print(f"{len(es):,} textos de prueba en {build(es, BUILD / 'pseudo' / TITLE_ID / 'romfs')}")
     else:
         sys.exit(__doc__)
