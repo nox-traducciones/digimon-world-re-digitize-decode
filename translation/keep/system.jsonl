@@ -1,0 +1,223 @@
+{"key": "keep/system#1", "es": "Bit"}
+{"key": "keep/system#10", "es": "Tipo"}
+{"key": "keep/system#11", "es": "Etapa"}
+{"key": "keep/system#12", "es": "Apr. I"}
+{"key": "keep/system#13", "es": "Apr. II"}
+{"key": "keep/system#14", "es": "Novato"}
+{"key": "keep/system#15", "es": "Campeón"}
+{"key": "keep/system#16", "es": "Definit."}
+{"key": "keep/system#17", "es": "Mega"}
+{"key": "keep/system#18", "es": "Arm."}
+{"key": "keep/system#19", "es": "Elem."}
+{"key": "keep/system#130", "es": "Elige las habilidades que usará tu Digimon compañero."}
+{"key": "keep/system#131", "es": "Muestra las Digievoluciones que tuvo tu Digimon compañero y su historial de Digievolución."}
+{"key": "keep/system#132", "es": "Muestra el mapa completo de la isla File."}
+{"key": "keep/system#133", "es": "Elige los accesorios que usará tu Digimon compañero."}
+{"key": "keep/system#134", "es": "Muestra información diversa de tu ficha de entrenador."}
+{"key": "keep/system#135", "es": "Muestra tus cartas reunidas, los objetos clave y el glosario de este mundo."}
+{"key": "keep/system#136", "es": "Elige el Digimon que invocarás en combate."}
+{"key": "keep/system#137", "es": "Muestra los correos que recibiste."}
+{"key": "keep/system#138", "es": "Aquí puedes guardar, cargar y cambiar las opciones."}
+{"key": "keep/system#150", "es": "DIGITTER"}
+{"key": "keep/system#160", "es": "MAPA DE ZONA"}
+{"key": "keep/system#161", "es": "Ubicación actual"}
+{"key": "keep/system#305", "es": "Dinero obtenido"}
+{"key": "keep/system#600", "es": "Poder"}
+{"key": "keep/system#800", "es": "Dinero obtenido"}
+{"key": "keep/system#821", "es": "Sí"}
+{"key": "keep/system#822", "es": "No"}
+{"key": "keep/system#900", "es": "Depositar"}
+{"key": "keep/system#901", "es": "Retirar"}
+{"key": "keep/system#1000", "es": "Depositar"}
+{"key": "keep/system#1001", "es": "Retirar"}
+{"key": "keep/system#1002", "es": "Tienes"}
+{"key": "keep/system#1003", "es": "En el almacén"}
+{"key": "keep/system#1004", "es": "En el almacén:"}
+{"key": "keep/system#1006", "es": "En tu poder:"}
+{"key": "keep/system#1008", "es": "Elige cuántos quieres depositar"}
+{"key": "keep/system#1009", "es": "Elige cuántos quieres retirar"}
+{"key": "keep/system#1010", "es": "Espacio libre del almacén"}
+{"key": "keep/system#1011", "es": "Almacén"}
+{"key": "keep/system#1012", "es": "Objetos que llevas:"}
+{"key": "keep/system#1013", "es": "En el almacén:"}
+{"key": "keep/system#1014", "es": "Cantidad para depositar"}
+{"key": "keep/system#1015", "es": "Cantidad para retirar"}
+{"key": "keep/system#1100", "es": "Tú decides"}
+{"key": "keep/system#1101", "es": "Objeto"}
+{"key": "keep/system#1102", "es": "Moverse"}
+{"key": "keep/system#1103", "es": "Huye"}
+{"key": "keep/system#1104", "es": "Resiste"}
+{"key": "keep/system#1105", "es": "Objetivo"}
+{"key": "keep/system#1106", "es": "A fondo"}
+{"key": "keep/system#1107", "es": "Con calma"}
+{"key": "keep/system#1108", "es": "Aléjate"}
+{"key": "keep/system#1109", "es": "Habilidad 1"}
+{"key": "keep/system#1110", "es": "Habilidad 2"}
+{"key": "keep/system#1111", "es": "Habilidad 3"}
+{"key": "keep/system#1120", "es": "Deja el control del combate en manos de tu Digimon compañero."}
+{"key": "keep/system#1121", "es": "Elige un objeto para apoyar a tu compañero."}
+{"key": "keep/system#1122", "es": "Ordena a tu compañero moverse a un lugar indicado."}
+{"key": "keep/system#1123", "es": "Ordena a tu compañero huir del combate."}
+{"key": "keep/system#1124", "es": "Ordena adoptar una postura defensiva sin atacar en absoluto."}
+{"key": "keep/system#1125", "es": "Ordena atacar al objetivo indicado."}
+{"key": "keep/system#1126", "es": "Ordena atacar con la habilidad más poderosa."}
+{"key": "keep/system#1127", "es": "Ordena atacar con la habilidad que consume menos PM."}
+{"key": "keep/system#1128", "es": "Ordena mantener distancia del objetivo."}
+{"key": "keep/system#1130", "es": "CÁMARA"}
+{"key": "keep/system#1131", "es": "ESPECIAL"}
+{"key": "keep/system#1132", "es": "INVOCAR"}
+{"key": "keep/system#1133", "es": "GOSPEL"}
+{"key": "keep/system#1140", "es": "ALTO"}
+{"key": "keep/system#1200", "es": "RESULTADO DEL COMBATE"}
+{"key": "keep/system#1201", "es": "RESULTADO DEL ENTRENAMIENTO"}
+{"key": "keep/system#1202", "es": "RESULTADO DE LA COMIDA"}
+{"key": "keep/system#1210", "es": "Estadísticas"}
+{"key": "keep/system#1211", "es": "Habilidad aprendida"}
+{"key": "keep/system#1212", "es": "Objetos obtenidos"}
+{"key": "keep/system#1213", "es": "Dinero obtenido"}
+{"key": "keep/system#1214", "es": "¡<n2001> dominó <x0>!"}
+{"key": "keep/system#1300", "es": "MENÚ DE ENTRENAMIENTO"}
+{"key": "keep/system#1301", "es": "Efecto del entrenamiento"}
+{"key": "keep/system#1305", "es": "¡Oportunidad de golpe crítico!"}
+{"key": "keep/system#1306", "es": "¡Oportunidad de subir la guardia!"}
+{"key": "keep/system#1307", "es": "¡Oportunidad de subir la asistencia!"}
+{"key": "keep/system#1310", "es": "¡Detenlo en la zona de éxito!"}
+{"key": "keep/system#1311", "es": "¡Detenlo en la misma marca!"}
+{"key": "keep/system#1312", "es": "¡Bloquea en el momento justo!"}
+{"key": "keep/system#1313", "es": "¡Muévete para esquivar las bombas!"}
+{"key": "keep/system#1314", "es": "¿Cuál es la ruta correcta?"}
+{"key": "keep/system#1315", "es": "¿Cuál es igual a la muestra?"}
+{"key": "keep/system#1316", "es": "¡Apunta a la línea roja!"}
+{"key": "keep/system#1317", "es": "¡Apunta a la línea roja!"}
+{"key": "keep/system#1318", "es": "¡Apunta a la línea roja!"}
+{"key": "keep/system#1320", "es": "ALTO"}
+{"key": "keep/system#1325", "es": "ALTO"}
+{"key": "keep/system#1330", "es": "GUARDIA"}
+{"key": "keep/system#1335", "es": "IZQUIERDA"}
+{"key": "keep/system#1336", "es": "CENTRO"}
+{"key": "keep/system#1337", "es": "DERECHA"}
+{"key": "keep/system#1345", "es": "Uno"}
+{"key": "keep/system#1346", "es": "Dos"}
+{"key": "keep/system#1347", "es": "Tres"}
+{"key": "keep/system#1350", "es": "¡ALTO!"}
+{"key": "keep/system#1355", "es": "¡ALTO!"}
+{"key": "keep/system#1360", "es": "¡ALTO!"}
+{"key": "keep/system#1400", "es": "TOTAL"}
+{"key": "keep/system#1401", "es": "Porcentaje completado"}
+{"key": "keep/system#1500", "es": "Guardar"}
+{"key": "keep/system#1501", "es": "Cargar"}
+{"key": "keep/system#1502", "es": "Opciones"}
+{"key": "keep/system#1503", "es": "Volver al título"}
+{"key": "keep/system#1510", "es": "¿Quieres volver a la pantalla del título?"}
+{"key": "keep/system#1511", "es": "Sí"}
+{"key": "keep/system#1512", "es": "No"}
+{"key": "keep/system#1520", "es": "Se perderá todo lo que no hayas guardado. ¿Quieres continuar?"}
+{"key": "keep/system#1521", "es": "Sí"}
+{"key": "keep/system#1522", "es": "No"}
+{"key": "keep/system#1530", "es": "Guarda tu progreso actual."}
+{"key": "keep/system#1531", "es": "Carga los datos guardados anteriormente."}
+{"key": "keep/system#1532", "es": "Ajusta diversas opciones del juego."}
+{"key": "keep/system#1533", "es": "Vuelve a la pantalla del título."}
+{"key": "keep/system#1540", "es": "Tienes que elegir datos de una partida completada."}
+{"key": "keep/system#1550", "es": "Los datos guardados están dañados."}
+{"key": "keep/system#1551", "es": "Los datos dañados no se pueden cargar. Bórralos."}
+{"key": "keep/system#1600", "es": "Usos"}
+{"key": "keep/system#1601", "es": "ESPECIAL"}
+{"key": "keep/system#1602", "es": "Poder"}
+{"key": "keep/system#1620", "es": "¿Quieres sobrescribir los datos existentes?"}
+{"key": "keep/system#1621", "es": "Sí"}
+{"key": "keep/system#1622", "es": "No"}
+{"key": "keep/system#1630", "es": "¿Quieres guardar en esta ranura?"}
+{"key": "keep/system#1631", "es": "Sí"}
+{"key": "keep/system#1632", "es": "No"}
+{"key": "keep/system#1640", "es": "¿Quieres enviar <x0>?"}
+{"key": "keep/system#1641", "es": "Sí"}
+{"key": "keep/system#1642", "es": "No"}
+{"key": "keep/system#1650", "es": "¿Quieres cargar <x0>?"}
+{"key": "keep/system#1651", "es": "Sí"}
+{"key": "keep/system#1652", "es": "No"}
+{"key": "keep/system#1660", "es": "¡No se pueden transferir Digirrecuerdos de otros entrenadores!"}
+{"key": "keep/system#1700", "es": "LISTA DE OBJETOS"}
+{"key": "keep/system#1710", "es": "¿Qué harás con <x0>?"}
+{"key": "keep/system#1711", "es": "Usar"}
+{"key": "keep/system#1712", "es": "Moverse"}
+{"key": "keep/system#1713", "es": "Tirar"}
+{"key": "keep/system#1720", "es": "¿Quieres tirar <x0>?"}
+{"key": "keep/system#1721", "es": "Sí"}
+{"key": "keep/system#1722", "es": "No"}
+{"key": "keep/system#1730", "es": "Tiraste <x0>."}
+{"key": "keep/system#1731", "es": "<x0> no se puede tirar."}
+{"key": "keep/system#1740", "es": "no se puede usar."}
+{"key": "keep/system#1741", "es": "Atrás"}
+{"key": "keep/system#1750", "es": "¿Quieres ordenar tus objetos?"}
+{"key": "keep/system#1751", "es": "Sí"}
+{"key": "keep/system#1752", "es": "No"}
+{"key": "keep/system#1800", "es": "Accesorio"}
+{"key": "keep/system#1801", "es": "¿Quieres comprar <x0>?"}
+{"key": "keep/system#1802", "es": "Sí"}
+{"key": "keep/system#1803", "es": "No"}
+{"key": "keep/system#1900", "es": "ASUNTO"}
+{"key": "keep/system#1901", "es": "DE"}
+{"key": "keep/system#1920", "es": "Total:"}
+{"key": "keep/system#1921", "es": "Sin leer:"}
+{"key": "keep/system#1922", "es": "Resueltos:"}
+{"key": "keep/system#1930", "es": "¿Quieres abrir el archivo adjunto?"}
+{"key": "keep/system#1931", "es": "Sí"}
+{"key": "keep/system#1932", "es": "No"}
+{"key": "keep/system#2802", "es": "Moverse"}
+{"key": "keep/system#2816", "es": "Moverse"}
+{"key": "keep/system#2821", "es": "Estadísticas"}
+{"key": "keep/system#3711", "es": "Resueltos:"}
+{"key": "keep/system#3730", "es": "Sí"}
+{"key": "keep/system#3731", "es": "No"}
+{"key": "keep/system#3900", "es": "Pesca"}
+{"key": "keep/system#4031", "es": "Sí"}
+{"key": "keep/system#4032", "es": "No"}
+{"key": "keep/system#4101", "es": "Porcentaje completado"}
+{"key": "keep/system#4211", "es": "Sí"}
+{"key": "keep/system#4212", "es": "No"}
+{"key": "keep/system#4221", "es": "Sí"}
+{"key": "keep/system#4222", "es": "No"}
+{"key": "keep/system#4226", "es": "Sí"}
+{"key": "keep/system#4227", "es": "No"}
+{"key": "keep/system#4431", "es": "Sí"}
+{"key": "keep/system#4432", "es": "No"}
+{"key": "keep/system#4441", "es": "Sí"}
+{"key": "keep/system#4442", "es": "No"}
+{"key": "keep/system#4461", "es": "Sí"}
+{"key": "keep/system#4462", "es": "No"}
+{"key": "keep/system#4471", "es": "Sí"}
+{"key": "keep/system#4472", "es": "No"}
+{"key": "keep/system#4821", "es": "Sí"}
+{"key": "keep/system#4822", "es": "No"}
+{"key": "keep/system#4831", "es": "Sí"}
+{"key": "keep/system#4832", "es": "No"}
+{"key": "keep/system#4841", "es": "Sí"}
+{"key": "keep/system#4842", "es": "No"}
+{"key": "keep/system#4851", "es": "Sí"}
+{"key": "keep/system#4852", "es": "No"}
+{"key": "keep/system#4861", "es": "Sí"}
+{"key": "keep/system#4862", "es": "No"}
+{"key": "keep/system#4901", "es": "Estadísticas"}
+{"key": "keep/system#5201", "es": "Tipo"}
+{"key": "keep/system#5601", "es": "Tú decides"}
+{"key": "keep/system#5602", "es": "A fondo"}
+{"key": "keep/system#5603", "es": "Con calma"}
+{"key": "keep/system#5604", "es": "Aléjate"}
+{"key": "keep/system#5606", "es": "Huye"}
+{"key": "keep/system#5607", "es": "Moverse"}
+{"key": "keep/system#5608", "es": "Objetivo"}
+{"key": "keep/system#7211", "es": "Sí"}
+{"key": "keep/system#7212", "es": "No"}
+{"key": "keep/system#7226", "es": "Sí"}
+{"key": "keep/system#7227", "es": "No"}
+{"key": "keep/system#7231", "es": "Sí"}
+{"key": "keep/system#7232", "es": "No"}
+{"key": "keep/system#7251", "es": "Sí"}
+{"key": "keep/system#7252", "es": "No"}
+{"key": "keep/system#7503", "es": "Novato"}
+{"key": "keep/system#7504", "es": "Intermedio"}
+{"key": "keep/system#7505", "es": "Avanzado"}
+{"key": "keep/system#7610", "es": "Muestra el mapa completo de la isla File."}
+{"key": "keep/system#7831", "es": "Sí"}
+{"key": "keep/system#7832", "es": "No"}
