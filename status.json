@@ -4,7 +4,7 @@
  "stage": "Piloto",
  "version": null,
  "lines": 52399,
- "done": 6738,
+ "done": 6765,
  "sections": [
   {
    "name": "Interfaz",
@@ -21,7 +21,7 @@
   {
    "name": "Criaturas",
    "lines": 2476,
-   "done": 157,
+   "done": 184,
    "common": true
   },
   {
