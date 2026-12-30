@@ -77,6 +77,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
   - `interfaz-002` a `interfaz-007` y `copias-001` (2026-12-30): 2.497 líneas, 84.900 caracteres, unos 2,0 M de tokens: 24.000 por cada 1.000 caracteres, contra 36.000 del primero, porque el revisor, el corrector y el editor toman dos o tres lotes en un solo encargo. A ese ritmo, lo que falta del juego serían unos 36 M.
   - `interfaz-008` a `interfaz-011` y `copias-002` (2026-12-30): 738 líneas, 45.000 caracteres, unos 634.000 tokens: 14.000 por cada 1.000 caracteres, porque cada agente toma los cuatro lotes en un encargo (dos el traductor). A ese ritmo, lo que falta del juego serían unos 20 M, sin glosario ni fichas.
   - `objetos-001` a `objetos-006`, `copias-003` y `copias-004` (2026-12-30): 1.667 líneas, 78.000 caracteres, unos 1,4 M de tokens: 18.000 por cada 1.000 caracteres. Los nombres, en un lote aparte y primero, costaron 609.000 de esos.
+  - `criaturas-001` (2026-12-30), prueba con fichas que parten del español oficial: 27 líneas, 12.885 caracteres, unos 229.000 tokens: 18.000 por cada 1.000 caracteres, lo mismo que Objetos y equipo, con un solo lote por encargo.
 - [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción

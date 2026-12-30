@@ -174,3 +174,16 @@ Líneas delicadas (E-23): la solución ya está puesta y es provisional.
 - [ ] `keep/skill_texts#102` (delicadas, nombre): «its katana "Dan Kon"» → «su puñal, “Otokodama”». Es la lectura oficial de *Time Stranger* (G-1); la del parche es otra lectura de los mismos signos. Significa «alma de hombre» y se repite en `keep/library_texts#103`, sin traducir: si se aprueba, falta su fila en el glosario. Alternativa, con el sentido: «“Alma de Hombre”».
 - [ ] `keep/skill_texts#104` (delicadas, término): «Throw a single piece of poop which underwent the "Platina" refinement process...» → «Lanza un solo trozo del residuo (popó) que deja el refinado de la “platina”.». *Platina* es la forma oficial de *Time Stranger* («Mina Platina», «refinamiento de "platina"»), y el paréntesis del japonés es el chiste. Se repite en `keep/library_texts#102`, sin traducir. Alternativa: «Lanza un popó que sobró de refinar la “platina”.».
 - [ ] `keep/finisher_texts#44` (delicadas, referencia): «Improve. Adapt. Overcome. Raise all of the user's stats.» → «Mejorar. Adaptarse. Vencer. Aumenta todas sus estadísticas.». El parche cambia una palabra del lema de los marines («Improvise. Adapt. Overcome.») para que calce con el ataque, «Mejora»; en infinitivo suena a lema y no se confunde con lo que hace el ataque. Alternativa, como el japonés, que no trae el lema: «Aumenta todas sus estadísticas.».
+
+### Lote criaturas-001 (2026-12-30)
+
+Fórmulas ya puestas en las 27 fichas, para usarlas en las demás si se aprueban:
+
+- [ ] Nombre del ataque sin artículo y entre comillas: «Su movimiento especial es “Bomba de queso”», no «es la “Bomba de queso”».
+- [ ] `keep/library_texts#28`: *Special Skill* → «movimiento especial», como en las demás fichas; en japonés es la misma palabra (必殺技).
+
+Por decidir:
+
+- [ ] `keep/library_texts#9` (Tokomon): el japonés trae, por error del juego original, la ficha de Dorimon, y el parche la cambió por la de Tokomon. Va la del parche.
+- [ ] Ataques que solo nombran las fichas, sin versión oficial encontrada: *Boom Boom Punch* → «Puñetazo bum bum» (`keep/library_texts#14`), *Slamming Attack* → «Golpe contundente» (`#24`), *Dash Metal* → «Embestida de metal» (`#36`) y *Strong Crunch* → «Mordida feroz» (`#41`).
+- [ ] `keep/library_texts#25`: «Digimon familiar» (使い魔, el sirviente de un hechicero), como el oficial; puede leerse como «de la familia». Alternativa: «Digimon sirviente».
