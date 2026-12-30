@@ -45,3 +45,9 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** Ficha de Tokomon (`keep/library_texts#9`): va la del parche, porque la japonesa trae por error la de Dorimon.
 - **2026-12-30** Ataques sin versión oficial encontrada: «Puñetazo bum bum», «Golpe contundente», «Embestida de metal» y «Mordida feroz». «Digimon familiar» (使い魔) queda como en el oficial.
 - **2026-12-30** Pedido del usuario: seis lotes seguidos (`criaturas-002` a `criaturas-007`), en una rama y un solo pull request.
+- **2026-12-30** Formas de Digimon: en inglés cuando van dentro del nombre («Imperialdramon Fighter Mode»), y en español cuando van solas («modo leopardo», «modo dragón»).
+- **2026-12-30** Juegos de palabras de las fichas: «base aérea confidenmiel», «unidad confidenmiel» y «armas confidenmieles» (`keep/library_texts#229`; igual en `#537`), y “Bulldog” con el sentido de los signos en la explicación (`#254`).
+- **2026-12-30** *Omega inForce*: «Fuerza Omega», porque aquí el Digimon se llama `Omegamon`.
+- **2026-12-30** Ficha de BlackMetalGarurumon (`keep/library_texts#107`): va la del parche, porque la japonesa repite la del MetalGarurumon normal.
+- **2026-12-30** Nombres sin versión oficial encontrada: «Rebanador definitivo», «Doble filo», «hojas péndulo», «Garra de vendaval», «Ráfaga brillante», «Estoque de rosas», «Prisión de Judeca», «Miedo mortal», «Colmillo no muerto», «Mil flechas» y «Tajo Grade».
+- **2026-12-30** Pedido del usuario: seis lotes seguidos (`criaturas-008` a `criaturas-013`), en una rama y un solo pull request.
