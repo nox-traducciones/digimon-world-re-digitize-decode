@@ -1,0 +1,37 @@
+# Yuuya
+
+- **Género:** masculino. Lo marca el japonés: 息子 («hijo»: `map/are_npc460#2.700`, `keep/news_texts#5`), ユウヤ君 (`keep/news_texts#5`) y 彼 en boca de Mirei (`map/for04#10.1200`). Habla de sí mismo siempre con 僕.
+- **Trato:** *tú* con todos y *ustedes* a varios. **Propuesta, pendiente de aprobar** (STYLE E-30).
+  - **Por qué:** en japonés usa です／ます con las personas, pero es una cortesía de superioridad, no de respeto: menos de la mitad de sus líneas la llevan, la mezcla con formas llanas en el mismo parlamento y da órdenes secas (`map/mgm00#301.500`). La distancia va en el vocabulario y el tono, no en el *usted*.
+  - **Alternativa:** *usted* con las personas y *tú* con los Digimon. Marcaría más la distancia, pero sonaría raro entre chicos de su edad y chocaría con las órdenes y los insultos.
+  - **Jugador (`<n1001>`):** *tú*. En japonés alterna あなた y キミ／君 durante todo el juego (`map/gro03#5.100`, `map/sno01#0.200`); en español no cambia. Lo llama por su nombre.
+  - **Niko, Akiho y Mirei:** *tú*. El único honorífico, ミレイさん (`map/tow41#27.500`), es cortesía irónica: *señorita Mirei*. En otras líneas la llama por el nombre solo o «esa mujer» (あの女, `map/are10#13.100`). Furioso, pasa a きさま (`map/for04#13.200`): sigue en *tú*, con más dureza.
+  - **Desconocidos:** *tú*, igual de altivo. Delante de alguien puede preguntar por esa persona como si no estuviera (`map/are60#17.700`, `map/are60#42.700`).
+  - **Black (`<n2018>`):** *tú*. Le habla con おまえ y órdenes llanas (`map/tem01#23.300`, `map/mar03#3.910`), y a ratos con です／ます (`map/mar03#2.130`).
+  - **Otros Digimon y enemigos:** *tú*, con キミ, おまえ o 貴様 (`map/mgm00#332.800`, `map/mgm00#302.300`, `map/mgm00#334.100`).
+  - **Varios a la vez:** *ustedes*, por あなたがた y キミたち (`map/are06#1.400`, `map/can06#2.150`).
+  - **Dr. Petrov:** habla de él como *el doctor* o *el doctor Petrov*; no hay ninguna línea que marque cómo lo trata de frente. Pendiente si aparece.
+- **Registro:** culto, frío y altivo, impropio de su edad. Tiene dos modos y salta de uno a otro en la misma escena:
+  - **Cortés y controlado**, al dirigirse a alguien: frases completas y medidas, vocabulario preciso, palabras de empresa y de deber (responsabilidad, gestión, evaluar, política de la compañía). Suena a ejecutivo en una reunión (`map/tow41#40.110` a `40.160`).
+  - **Llano y cortante**, al pensar en voz alta, dar órdenes, pelear o perder la calma: frases cortas, a veces sin verbo (`map/gro03#0.110`, `map/mgm00#292.300` a `292.500`).
+  - En los correos usa la misma voz, algo más formal (`keep/mail_texts#21`, `#29`, `#241`).
+  - Cuando es amable sigue siendo sobrio: lo dice en pocas palabras y sin efusión (`map/for06#7.100`, `map/are07#8.100`).
+- **Muletillas y tics:**
+  - Resoplido de desdén, フン／ふん: el más frecuente (*Hmph*; `map/mar03#3.400`, `map/tow41#40.530`).
+  - やれやれ, fastidio resignado (*Good grief*, *Oh dear*; `map/can06#2.100`, `map/are90#30.100`), y まあ para zanjar un tema (`map/mgm00#312.300`, `map/tow41#40.510`).
+  - Presenta como favor lo que hace, 〜てあげます (`map/are_npc460#0.400`, `map/tow41#32.450`).
+  - Amenaza sin perder la cortesía (`map/for04#45.300`, `map/sea07#4.100`).
+  - Deja frases en suspenso, con muchos puntos suspensivos, y remata con una sentencia seca (`map/for04#48.600` a `48.900`).
+  - Habla mucho de aburrimiento y pérdida de tiempo (`map/for04#48.2100`, `map/mgm00#291.600`), y de destino y deber (`map/gro01#15.130`).
+  - Ironía y cumplidos con filo (`map/are02#142.100`, `map/for01#4.100`). Alguna vez cita un refrán culto (`map/are50#26.400`).
+  - Dice «mi Black» (僕のブラック) con orgullo de dueño (`map/for04#48.600`).
+  - Risa breve y contenida (ふっ, ククク, フフフ), casi nunca carcajada (`map/mgm00#307.400`).
+- **Groserías:** pocas y suaves. Lo suyo es el desprecio, no la palabrota.
+  - Insultos: ザコ («debilucho», el habitual), クズ («basura», «escoria»), 阿呆, マヌケ面, でくの坊 (`map/for04#0.100`, `map/mgm00#279.500`, `map/for04#1.100`, `map/for04#45.100`, `map/mgm00#300.1000`).
+  - Interjecciones al perder el control: くそ, くっ, ちっ, del nivel de *maldición* o *rayos* (`map/for04#14.900`, `map/tem04#5.700`).
+  - El inglés pone *bitch* en `map/for04#13.200` y `map/for04#14.600`, pero el japonés dice きさま: es agresivo, no un insulto a una mujer.
+- **Ejemplos:**
+  - `map/gro01#15.100` a `15.150`: cortesía fría y orgullo.
+  - `map/for04#45.100` a `45.300`: desprecio y amenaza con buenos modales.
+  - `map/tem05#2.200` a `2.500`: los dos modos en una misma escena.
+- **Fuente:** las 649 líneas suyas sin repetir (`map/`), en inglés y japonés; sus ocho correos, `keep/mail_texts#21`, `#24`, `#29`, `#34`, `#36`, `#208`, `#241` y `#244`; y las 40 líneas que lo nombran. Leídas con su escena, entre otras: `map/tow41#27`, `#32`, `#37` y `#40`, `map/for06#2`, `map/for04#10`, `#13` y `#48`, `map/mar03#2` a `#4`, `map/sea05#16`, `map/tem05#2`, `map/are60#17` y `#42`, y `map/mgm00#279` a `#334`.

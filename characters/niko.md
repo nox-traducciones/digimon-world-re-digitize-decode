@@ -1,0 +1,52 @@
+# Niko (Nikolai Petrov)
+
+Las claves `are`, `fie`, `for`, `tow`, etc. son de `map/`; las demás llevan su archivo.
+
+- **Género:** masculino. Akiho lo cuenta entre los chicos (男の子, `tow04#37.300`) y Jijimon lo llama 少年, «muchacho» (`tow41#26.430`). Habla de sí mismo con オレ.
+- **Trato** (propuesta, por aprobar): *tú* con todos y *ustedes* a varios. En japonés habla siempre en forma llana: no usa です ni ます en ninguna de sus líneas, ni con adultos ni con desconocidos.
+  - **Jugador (`<n1001>`):** *tú*, de amigo de toda la vida. Lo llama por su nombre u お前／おめー (`tow01#8.1120`, `are_npc458#2.900`).
+  - **Akiho, Mirei y Yuuya:** *tú*, por su nombre y sin honorífico (`tow41#40.310`, `are07#0.500`, `can06#1.300`). Cuando se enfurece suelta てめえ a Yuuya (`for06#2.275`, `tow41#32.600`) y una vez a Mirei (`des06#19.500`): sigue en *tú*, con más dureza.
+  - **Desconocidos:** *tú* desde la primera frase, a bocajarro (`tow01#11.400`).
+  - **Su padre:** *tú*. Lo llama siempre 父さん: *papá*, también donde el inglés alterna *dad* y *father* (`fie04#21.1000`, `tow04#40.600`). Le pide y le reprocha las cosas de frente (`tow41#43.800`, `tow41#43.1100`).
+  - **Jijimon:** *tú*, sin ceremonia (`tow41#26.290`). De él dice «el viejo» (ジジイ, `tow41#26.380`): impaciencia, no desprecio.
+  - **Su compañero Digimon:** *tú*. Le dice *Sasha* a diario (`for05#8.110`); el nombre entero, *Sashenka*, sale en momentos solemnes o de felicitación (`for05#55.900`, `tow46#21.300`). Se respeta la forma que trae cada línea: es parte de una broma entre los dos (`tow01#8.600`, `tow01#8.800`).
+  - **Otros Digimon y enemigos:** *tú*, de reto (`fie01#0.300`) o de camaradería (`gro41#21.500`, `gro01#24.800`).
+  - **Varios a la vez** (おまえら, お前ら, おまえたち): *ustedes* (`for06#2.370`, `are60#19.3900`, `for05#55.800`). Cuando se incluye (オレたち), *nosotros* (`are07#0.400`).
+- **Registro:** muy coloquial, de chico impulsivo y peleón. Frases cortas, casi todas con exclamación, verbos de acción y poca reflexión. Contrae todo lo que puede (わかんねー, すげえ, どーすんだ). En español eso va en frases directas, orden suelto y léxico llano, sin jerga de ningún país (E-13) ni faltas de ortografía. Cambia según el momento:
+  - **Fanfarrón (lo habitual):** se declara el más fuerte, se inventa leyendas y se anima solo (`for04#43.100`, `fie05#12.200` a `#12.1000`).
+  - **Pose de héroe:** se presenta con título y nombre completo, como en una serie de superhéroes (`fie01#0.300`, `for05#55.400` a `#55.1200`, `tow02#4.800`). El tono es grandilocuente y cómico; él lo dice en serio.
+  - **Furioso:** grita, exige y amenaza (`are03#2.130` a `#2.230`, `for06#2.305`).
+  - **Serio o dolido:** baja la voz, se llena de puntos suspensivos y deja las frases a medias; sin chistes ni bravatas (`for06#2.100` a `#2.190`, `tow04#40.100` a `#40.600`).
+  - **Avergonzado:** se traba, lo niega y cambia de tema (`tow01#11.900`, `vol05#0.700`, `vol05#0.900`).
+  - **Entusiasta de las máquinas:** se le escapa vocabulario técnico exacto, que se mantiene (`fie05#1.200`).
+- **Muletillas y tics:** según la línea, sin añadirlos donde el original no los trae.
+  - **Palabras en ruso:** ハラショー es su marca, con diez usos: alegría, aprobación, asombro, relleno para cortar una discusión y hasta despedida de un correo (`fie05#0.200`, `tow46#21.300`, `mgm00#214.200`, `tow02#4.600`, `keep/mail_texts#214`). También スパシーバ, «gracias» (`are31#57.100`, `keep/mail_subjects#354`), e イズヴィニーチェ, «perdón» (`fie05#1.400`). El inglés conserva los dos *Spasibo* y un solo *Harasho* (`for05#58.400`); cambia o borra el resto. Propuesta: recuperar el ruso donde lo trae el japonés, con una sola grafía para cada palabra. Falta que el usuario lo apruebe y elija la grafía.
+  - **それじゃ y そんじゃ** (*Alright*, *Well then*): su arranque más repetido, para ponerse en marcha (`are90#13.100`, `for05#58.400`). Conviene variar: *bueno*, *entonces*, *vamos*.
+  - **とにかく** y **ま、いいや** (*Anyway*, *Well, whatever*): corta lo que no entiende o no quiere explicar (`are41#66.1600`, `tow01#14.500`, `gro06#3.400`).
+  - **なんだ y sus variantes** (*What the hell?*, *What's that?*): su reacción a cualquier sorpresa (`are07#14.100`, `are60#30.100`).
+  - **いっちょ:** invita a hacer algo con ganas (`fie05#9.400`, `tow46#14.400`).
+  - **Tono de duda coloquial** (〜じゃね？, 〜っぽくね？): opina preguntando (`fie06#3.101`, `tow41#31.700`).
+  - **へへっ:** risa corta, satisfecha (`fie04#21.1000`, `fie06#16.130`). A carcajadas, muy rara vez (`are_npc458#1.200`).
+  - **Tartamudeo** por susto, rabia o vergüenza (`for04#44.100`, `are60#17.600`): como en E-55.
+  - **Vocales alargadas** al gritar o quejarse (`for05#5.300`, `are07#17.600`).
+  - **Inglés de cartel** en sus lemas (オンリーDo It, メイク、レジェンド: `tow02#4.800`, `fie05#12.1000`). Con el pregón de `for05#55.1100`, son candidatos a E-23.
+  - **Disculpas y gracias:** cortas y sin rodeos (`are06#1.900`, `fie06#5.302`, `tem04#2.1600`, `gro41#21.700`).
+  - **En sus correos:** igual que al hablar, a gritos, con saludo suelto y cita para verse al final (`keep/mail_texts#245`, `#205`, `#201`).
+- **Groserías:** frecuentes, de intensidad leve a media. Es el más malhablado del grupo, pero en japonés no pasa de ahí.
+  - **Interjecciones:** ちくしょう, la suya, y くそ (`are03#2.200`, `for03#12.800`): del nivel de *maldición* o *rayos*.
+  - **Insultos:** バカヤロー, ばか, ヤロー, くそ生意気 (`are03#2.130`, `are60#19.500`, `are90#20.100`, `gro06#3.500`): *idiota*, *imbécil*, *desgraciado*.
+  - **Amenazas:** ぶっとばす, ぶったおす, ぼっこぼこ (`are50#14.500`, `for05#55.300`, `gro06#3.600`): *darle una paliza*, *hacerlo pedazos*.
+  - **Desplantes a las chicas** (`tow04#36.100`, `tow04#37.410`): son machistas en el original y no se suavizan (E-22).
+  - **El inglés sube el tono:** *son of a bitch* (`tem04#0.1100`), *asshole* (`for04#45.500`, `tow41#32.610`), *Holy shit* (`are80#9.100`, `sno05#0.100`), *kick your ass* (`are50#14.500`). Ahí el japonés dice てめえ, «el peor carácter», «¿qué es esto?» o la amenaza de siempre. Propuesta: la intensidad del japonés.
+- **Ejemplos:**
+  - `fie05#8.100` a `#8.700`: fanfarrón que pide un favor a un amigo.
+  - `tow02#4.600` a `#4.900`: pose de héroe y ruso de relleno.
+  - `for06#2.100` a `#2.190`: serio y a media voz.
+  - `tow01#11.600` a `#11.900`: del desdén a la vergüenza.
+- **Al traducir:**
+  - *mate*, *buddy* y *dude* casi siempre son cosa del inglés: el japonés trae el nombre del jugador o nada (`fie05#8.100`, `des01#32.100`, `tow46#16.100`). Con *amigo* o *viejo*, poco y donde suene natural. La excepción es ダチ, «amigo» de verdad (`are_npc458#2.900`).
+  - En `for04#45.600`, el inglés dice *You guys*, pero el japonés habla a uno solo (おまえ).
+  - En `tow04#37.200`, *a man's job* es del inglés: el japonés dice «así hacemos las cosas nosotros».
+  - En `are60#19.3500` y `are60#43.3500` repite con sorna lo que le acaban de decir («los demás humanos»); el inglés no lo entendió.
+  - En `gro06#3.200` y `#3.300`, *the guy* se refiere a un Digimon: el japonés no marca su género.
+- **Fuente:** las 672 líneas distintas de `Niko-lines.jsonl` (inglés y japonés); sus 15 correos según `keep/mail_senders`: `keep/mail_texts#17`, `#18`, `#27`, `#31`, `#201`, `#204`, `#205`, `#206`, `#214`, `#217`, `#245`, `#248`, `#270`, `#354` y `#365`, con sus asuntos en `keep/mail_subjects`; y las 47 menciones de `Niko-mentions.jsonl`. Leídas con su escena, entre otras: `tow01#8`, `#11`, `#12` y `#15`, `tow02#4`, `tow04#36` a `#38`, `tow41#26`, `#31`, `#32` y `#40`, `are41#66`, `are50#18`, `are60#17`, `#19`, `#36` y `#42`, `for03#12`, `for04#45`, `for05#55`, `for06#2`, `fie01#0`, `fie05#1` y `#8`, `fie06#14`, `gro41#20` y `#21`, `des06#19`, `sno05#3`, `tem04#2`, `vol05#0` y `vol06#2`.

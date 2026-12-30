@@ -1,0 +1,36 @@
+# Lili (Emilie de Rochefort)
+
+- **Género:** femenino. Sebastian la llama お嬢様 («señorita») y 令嬢 (`map/are02#138.300`, `138.400`), y ella se presenta como 武芸娘, «chica de las artes marciales» (`map/dar02#2.300`).
+- **Trato** (propuesta, por aprobar): *tú* a cada uno y *ustedes* a varios.
+  - **Por qué:** su です/ます/ですわ no es respeto, es pose de señorita rica: lo usa para mandar, presumir e insultar, y en la misma escena pasa a la forma llana (`map/dar02#4.300` a `4.800`, `map/are41#97.100` a `97.400`). La altivez va en el vocabulario y en el tono. La alternativa, *usted* con los desconocidos, sería más teatral, pero choca con sus órdenes y su confianza inmediata.
+  - **Jugador (`<n1001>`):** *tú*, desde el primer encuentro (あなた, `map/are02#138.1000`). Lo llama por el nombre solo; el único さん, dicho a trompicones (`map/are_npc354#4.1`), pasa a la pausa y no a un título (E-31).
+  - **Sebastian:** *tú*. Órdenes secas y quejas de niña a su mayordomo (`map/are_npc348#4.6`, `map/are02#138.200`), sin crueldad: le importa lo que él piense (`map/are60#36.300`).
+  - **Desconocidos y rivales:** *tú*, por encima del hombro (`map/are41#96.100`, `map/dar02#13.100`).
+  - **Digimon, propios o ajenos, incluidos los poderosos:** *tú*. Al suyo, con mimo (`map/wat01#20.100`); a los demás, como si les hiciera un favor (`map/are60#30.700`, `map/dar02#3.100`).
+  - **Varios a la vez** (あなたたち, あなたがた, あなた方): *ustedes* (`map/are_npc354#0.10`, `map/wat01#8.200`, `map/are60#34.1200`).
+  - **Su padre:** solo lo nombra, お父様, *papá* (`map/are02#138.600`).
+- **Género de los demás en sus líneas:**
+  - **Jugador:** puede ser chico o chica (ver [taiga.md](taiga.md)) y sus líneas no tienen variante. Se evita marcarlo (E-41), aunque el inglés diga *good boy* (`map/are_npc351#0.2`) o *the gentleman* (`map/are_npc351#1.2`; ahí el japonés también dice 彼).
+  - **この方**, «esta persona»: neutro en japonés. El inglés sí distingue: *her* en `map/dar02#12.500` y `12.600`, *him* en `map/dar02#27.500` y `27.600`.
+  - **Catherine**, el nombre que da a sus Digimon: concordancia pendiente. Propuesta: femenino, por el nombre y el trato que le da ella.
+- **Registro:** señorita de cuna noble, teatral y mandona, con una niña impaciente debajo.
+  - **Pose elegante:** わたくし, 〜ですわ, 〜ことよ, よろしくてよ, ごきげんよう. En español, vocabulario escogido y frases con aire de discurso (*conceder el honor*, *dignarse*), sin arcaísmos ni *vos*.
+  - **Se le rompe la pose:** al enojarse, perder o entusiasmarse grita, ordena sin adornos y suena a niña (`map/are41#98.100` a `98.300`, `map/dar02#4.800`, `map/are_npc351#2.2`). Ese salto es la gracia del personaje: no se empareja el tono.
+  - **Ritmo:** frases cortas y muchas exclamaciones (unas dos de cada tres líneas).
+  - **Cómica sin saberlo:** dice disparates con total seriedad (`map/dar02#13.200`, `map/wat01#11.200` a `11.400`).
+- **Muletillas y tics:**
+  - **Carcajada de dama altiva** (おーっほっほっ, ホーッホッホッ): su marca. Una sola forma en todo el juego, larga o corta según la línea (`map/are41#97.500`, `map/are60#37.300`). Aparte, la risita (ウフフ, フフフ: `map/are41#103.300`) y una traviesa (ムヒヒヒ: `map/are_npc353#2.7`).
+  - **Todo es un favor que concede** (〜てあげますわ, 〜てさしあげますわ): permite que la reten, que la ayuden y hasta que la llamen por su apodo (`map/are02#138.1100`, `map/are_npc354#0.25`, `map/are_npc348#4.5`).
+  - **«Jugar» por pelear** (遊ぶ): se conserva la palabra (`map/are41#96.500`, `map/are_npc348#3.3`).
+  - **あら** (*Oh*): sorpresa fingida o real (`map/are02#138.800`, `map/dar02#8.400`).
+  - **Mala perdedora:** fue casualidad, la próxima gana ella (`map/are_npc348#4.4`, `map/are41#103.500`).
+  - **Presume de sí misma, de su apellido y de «mi Catherine»** (`map/dar02#15.200`, `map/are_npc348#0.6`).
+  - **Tartamudea** de rabia o de vergüenza (`map/are_npc348#2.1`, `map/are_npc354#0.25`).
+  - **Francés** (*mon dieu*, *moi*, *C'est vrai*, *mon petit Catherine*): en unas 20 de sus 210 líneas del inglés y en ninguna del japonés. **Pendiente.** Propuesta: conservarlo solo donde el inglés lo trae, porque es el original (E-1, E-22), con palabras que se entiendan y francés correcto (*ma petite Catherine*, no *mon petit*; *Quelle horreur*, no *Quelle horrible*).
+- **Groserías:** ninguna. Insulta con aires de clase: 負け犬, «perdedor» (`map/are41#99.100`), 下賤の方, «plebe» (`map/dar02#12.100`; el inglés, *commoner*, en `12.200`), 卑怯, «cobarde» (`map/are_npc353#2.4`), o una cucaracha (`map/dar02#13.200`).
+- **Ejemplos:**
+  - `map/are02#138.800` a `138.1200`: la pose completa.
+  - `map/are41#98.100` a `98.300`: la pose rota.
+  - `map/dar02#4.200` a `4.1100`: de la cortesía al grito, paso a paso.
+  - `map/are_npc354#4.1` a `4.6`: orgullo, vergüenza y afecto a la vez.
+- **Fuente:** las 210 líneas distintas de `Lili-lines.jsonl` (inglés y japonés) y las ocho menciones de `Lili-mentions.jsonl`. Escenas leídas con sus vecinas: `map/are02#138`, `map/are41#92` a `117`, `map/are60#29` a `38`, `map/are_npc348` a `355`, `map/dar02#1` a `29`, `map/vol06#4` a `12`, `map/wat01#4` a `21`. Sin `speaker`, pero suyas por el nombre del combate o por わたくし y lo que dicen: `map/are60#29.300` a `29.500`, `map/dar02#1.100` y `1.200`, `keep/mail_texts#257`, y las frases de los torneos `keep/tournament_intros#148` y `#151` a `#155` (las de derrota y victoria de `#151` y `#152` son de Sebastian). Las líneas con `speaker` Lilimonzaemon de `map/are_npc353#0.1` a `0.5` llevan esta misma voz (わたくし).

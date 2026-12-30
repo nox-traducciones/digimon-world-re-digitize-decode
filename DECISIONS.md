@@ -14,3 +14,10 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-29** Fichas de criaturas: las 269 que tienen casi el mismo texto japonés en *Time Stranger* parten de su español oficial, ajustado a esta versión y a STYLE.md, y se revisan como cualquier lote.
 - **2026-12-29** Nombres de Digimon: los del parche, aunque el nombre oficial en inglés sea otro (`Omegamon`, `Daemon`, `Goburimon`, `BlackAgumon`).
 - **2026-12-29** Texto dibujado en imágenes: después de los textos, si las imágenes se pueden volver a guardar.
+- **2026-12-29** Glosario aprobado: los términos oficiales y los 11 bloques propuestos (GLOSSARY.md). Además:
+  - Ataques y sets de cartas: mayúscula solo en la primera palabra y en los nombres propios, aunque la fuente oficial varíe.
+  - `Yggdrasill`, `ShineGreymon BM`, `Cherubimon (Evil)` y `Rapidmon (Armor)`, como en el parche.
+  - *Digital Monsters* queda en inglés: es el título de un juego. También el título de este juego y la medalla `keep/medal_names#99`.
+  - Tipo 魔王型: «Digimon Señor Demonio». Reglas de torneo: «Solo Novato», «Solo tipo Fuego». «Agumon Line» y parecidos: «Línea de Agumon». Alimentos con «Digi-»: «Digi» pegado a la palabra en español («Digihongo»).
+  - `keep/system#5611` y `#5612`: el parche cruzó los nombres; van «Habilidades de Naturaleza» y «Habilidades de Aire», según el japonés.
+  - Etiquetas donde no cabe el español: las abreviaturas propuestas, que se miran en el juego ([PENDING.md](PENDING.md)).
