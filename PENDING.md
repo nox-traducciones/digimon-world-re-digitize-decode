@@ -175,15 +175,16 @@ Líneas delicadas (E-23): la solución ya está puesta y es provisional.
 - [ ] `keep/skill_texts#104` (delicadas, término): «Throw a single piece of poop which underwent the "Platina" refinement process...» → «Lanza un solo trozo del residuo (popó) que deja el refinado de la “platina”.». *Platina* es la forma oficial de *Time Stranger* («Mina Platina», «refinamiento de "platina"»), y el paréntesis del japonés es el chiste. Se repite en `keep/library_texts#102`, sin traducir. Alternativa: «Lanza un popó que sobró de refinar la “platina”.».
 - [ ] `keep/finisher_texts#44` (delicadas, referencia): «Improve. Adapt. Overcome. Raise all of the user's stats.» → «Mejorar. Adaptarse. Vencer. Aumenta todas sus estadísticas.». El parche cambia una palabra del lema de los marines («Improvise. Adapt. Overcome.») para que calce con el ataque, «Mejora»; en infinitivo suena a lema y no se confunde con lo que hace el ataque. Alternativa, como el japonés, que no trae el lema: «Aumenta todas sus estadísticas.».
 
-### Lote criaturas-001 (2026-12-30)
+### Lotes criaturas-002 a 007 (2026-12-30)
 
-Fórmulas ya puestas en las 27 fichas, para usarlas en las demás si se aprueban:
+Líneas delicadas (E-23): la solución ya está puesta y es provisional.
 
-- [ ] Nombre del ataque sin artículo y entre comillas: «Su movimiento especial es “Bomba de queso”», no «es la “Bomba de queso”».
-- [ ] `keep/library_texts#28`: *Special Skill* → «movimiento especial», como en las demás fichas; en japonés es la misma palabra (必殺技).
+- [ ] `keep/library_texts#229` (delicadas, juego de palabras): «aerial, covert honey base», «covert honey corps» y «covert honey arms» → «base aérea confidenmiel», «unidad confidenmiel» y «armas confidenmieles». El japonés escribe «secreto» con el signo de «miel» (秘蜜); «confidencial» con «miel» dentro hace lo mismo en una sola palabra, que se repite las tres veces como en el original. *Time Stranger* no juega ni usa siempre la misma forma («base de miel aérea secreta», «fuerzas secretas de la miel»). La «base» sale también en `keep/library_texts#537`, sin traducir: debe quedar igual. Alternativa, sin el juego: «base aérea secreta de miel», «fuerza secreta de miel» y «armas secretas de miel».
+- [ ] `keep/library_texts#254` (delicadas, juego de palabras): «the unique steps of the "Bulldog"» → «el “Bulldog”, un baile marcial cuyos movimientos adaptó a su manera». El japonés suena a «bulldog», pero sus signos (武舞独繰) dicen «marcial», «danza» y «propio»: el nombre se queda como en *Time Stranger* (G-1) y lo que dicen los signos pasa a la explicación. Alternativa, con el juego en el nombre: «“Bulldango”» (*bulldog* y *fandango*), las dos veces que sale. El otro juego, el del ataque 蝶絶喇叭蹴 («superpatada» escrita con «mariposa»), se pierde: «Pisotón estremecedor» es el nombre oficial y no se toca.
 
 Por decidir:
 
-- [ ] `keep/library_texts#9` (Tokomon): el japonés trae, por error del juego original, la ficha de Dorimon, y el parche la cambió por la de Tokomon. Va la del parche.
-- [ ] Ataques que solo nombran las fichas, sin versión oficial encontrada: *Boom Boom Punch* → «Puñetazo bum bum» (`keep/library_texts#14`), *Slamming Attack* → «Golpe contundente» (`#24`), *Dash Metal* → «Embestida de metal» (`#36`) y *Strong Crunch* → «Mordida feroz» (`#41`).
-- [ ] `keep/library_texts#25`: «Digimon familiar» (使い魔, el sirviente de un hechicero), como el oficial; puede leerse como «de la familia». Alternativa: «Digimon sirviente».
+- [ ] Formas de Digimon a media frase: «Dragon Mode» y «Fighter Mode» (`keep/library_texts#169`) quedan en inglés, como parte del nombre (`#171`, `#147`), pero el “modo leopardo” de Leopardmon (`#180`) va en español. El oficial las traduce («Modo Dragón», «Modo Lucha»). Propuesta: en inglés dentro del nombre («Imperialdramon Fighter Mode») y en español cuando van solas.
+- [ ] `keep/library_texts#205`: *Omega inForce* → «Fuerza Omega». El oficial dice «Fuerza Omni», por el nombre *Omnimon*; aquí el Digimon se llama `Omegamon`.
+- [ ] `keep/library_texts#107` (BlackMetalGarurumon): el japonés repite la ficha del MetalGarurumon normal, y el parche la cambió. Va la del parche, como la de Tokomon.
+- [ ] Nombres sin versión oficial encontrada: «Rebanador definitivo» (`#91`), «Doble filo» y «hojas péndulo» (`#79`), «Garra de vendaval» (`#95`), «Ráfaga brillante» (`#98`), «Estoque de rosas» (`#101`), «Prisión de Judeca» (`#112`), «Miedo mortal» (`#226`), «Colmillo no muerto» (`#240`), «Mil flechas» (`#254`) y «Tajo Grade» (`#289`).
