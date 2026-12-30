@@ -10,3 +10,7 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-29** Los acentos y formas de hablar marcadas de los Digimon son parte de la localización, pero cómo resolverlos se decide más adelante ([PENDING.md](PENDING.md)).
 - **2026-12-29** Pruebas en Azahar.
 - **2026-12-29** El repo sigue el mismo orden que los demás: reglas de GitHub comunes y la base de STYLE.md del kit tal como está.
+- **2026-12-29** Acentos de los Digimon: voz propia con vocabulario, ritmo y muletillas, sin imitar acentos de ningún país. Cada voz se define en su ficha.
+- **2026-12-29** Fichas de criaturas: las 269 que tienen casi el mismo texto japonés en *Time Stranger* parten de su español oficial, ajustado a esta versión y a STYLE.md, y se revisan como cualquier lote.
+- **2026-12-29** Nombres de Digimon: los del parche, aunque el nombre oficial en inglés sea otro (`Omegamon`, `Daemon`, `Goburimon`, `BlackAgumon`).
+- **2026-12-29** Texto dibujado en imágenes: después de los textos, si las imágenes se pueden volver a guardar.
