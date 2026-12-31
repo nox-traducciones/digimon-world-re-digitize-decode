@@ -3,8 +3,8 @@
  "status": "translation",
  "stage": "Piloto",
  "version": null,
- "lines": 52399,
- "done": 7079,
+ "lines": 52386,
+ "done": 7159,
  "sections": [
   {
    "name": "Interfaz",
@@ -20,8 +20,8 @@
   },
   {
    "name": "Criaturas",
-   "lines": 2476,
-   "done": 498,
+   "lines": 2463,
+   "done": 578,
    "common": true
   },
   {
@@ -60,7 +60,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "52.399 líneas"
+   "note": "52.386 líneas"
   },
   {
    "n": 3,
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "13,5 %"
+   "note": "13,7 %"
   },
   {
    "n": 7,

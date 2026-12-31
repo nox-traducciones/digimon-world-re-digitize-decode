@@ -38,7 +38,7 @@ Las minúsculas van como en la oficial: los términos comunes, en minúscula a m
 | Tamers | entrenadores | oficial (G-1), 2026-12-29 | plural |
 | Partner | compañero | oficial (G-1), 2026-12-29 | el Digimon que acompaña al jugador. *Partner Digimon*: «Digimon compañero» |
 | Partners | compañeros | oficial (G-1), 2026-12-29 | plural |
-| Digivolution | Digievolución | oficial (G-1), 2026-12-29 |  |
+| Digivolution | Digievolución | oficial (G-1), 2026-12-29 | en minúscula a media frase, también con apellido («digievolución X»), salvo en «Digievolución de ADN» [DECISIONS 2026-12-31] |
 | Digivolutions | Digievoluciones | oficial (G-1), 2026-12-29 | plural |
 | digivolve | digievolucionar | oficial (G-1), 2026-12-29 | verbo; vale para todas sus formas |
 | digivolves | digievolucionar | oficial (G-1), 2026-12-29 | verbo |
