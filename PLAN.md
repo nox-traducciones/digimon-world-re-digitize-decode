@@ -83,6 +83,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
   - `criaturas-014` (2026-12-31): 22 líneas, 13.494 caracteres, unos 240.000 tokens: 18.000 por cada 1.000 caracteres, con un solo lote por encargo. Con él se acaban las 269 fichas con español oficial.
   - `criaturas-015` a `criaturas-018` (2026-12-31): 72 líneas, 50.497 caracteres, unos 712.000 tokens: 14.000 por cada 1.000 caracteres. Son las primeras fichas sin español oficial, y cuestan casi lo mismo que las que lo tenían.
   - `criaturas-019` a `criaturas-022` (2026-12-31): 80 líneas, 49.699 caracteres, unos 686.000 tokens: 14.000 por cada 1.000 caracteres.
+  - `criaturas-023` a `criaturas-026` (2026-12-31): 67 líneas, 49.710 caracteres, unos 607.000 tokens: 12.000 por cada 1.000 caracteres.
 - [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
