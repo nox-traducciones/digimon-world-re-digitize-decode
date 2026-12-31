@@ -179,6 +179,9 @@ La nota es el tipo en japonés. En la oficial, el tipo va detrás y en minúscul
 | Beast Man Digimon | Digimon bestia humanoide | oficial (G-1), 2026-12-29 | 獣人型 |
 | Dragon Digimon | Digimon dragón | oficial (G-1), 2026-12-29 | 竜型 |
 | Dinosaur Digimon | Digimon dinosaurio | oficial (G-1), 2026-12-29 | 恐竜型 |
+| Pterosaur Digimon | Digimon pterosaurio | decidido, 2026-12-31 | 翼竜型 |
+| Sea Dragon Digimon | Digimon dragón marino | decidido, 2026-12-31 | 海竜型 |
+| Stegosaur Digimon | Digimon estegosaurio | decidido, 2026-12-31 | 剣竜型 |
 | Aquatic Digimon | Digimon acuático | oficial (G-1), 2026-12-29 | 水棲型 |
 | Holy Knight Digimon | Digimon caballero sagrado | oficial (G-1), 2026-12-29 | 聖騎士型 |
 | Demon Man Digimon | Digimon hechicero | oficial (G-1), 2026-12-29 | 魔人型 |
