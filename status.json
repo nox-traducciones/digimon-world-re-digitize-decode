@@ -4,7 +4,7 @@
  "stage": "Piloto",
  "version": null,
  "lines": 52399,
- "done": 7007,
+ "done": 7079,
  "sections": [
   {
    "name": "Interfaz",
@@ -21,7 +21,7 @@
   {
    "name": "Criaturas",
    "lines": 2476,
-   "done": 426,
+   "done": 498,
    "common": true
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "13,4 %"
+   "note": "13,5 %"
   },
   {
    "n": 7,
