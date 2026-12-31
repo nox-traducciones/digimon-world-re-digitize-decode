@@ -48,6 +48,7 @@ Las minúsculas van como en la oficial: los términos comunes, en minúscula a m
 | DNA Digivolution | Digievolución de ADN | oficial (G-1), 2026-12-29 |  |
 | DNA Digivolutions | Digievolución de ADN | oficial (G-1), 2026-12-29 | en plural, *Digievoluciones de ADN* |
 | Armor Digivolution | Digievolución blindada | oficial (G-1), 2026-12-29 | la etapa se llama *Armadura* |
+| Digifuse | Digifusión | oficial (G-1), 2026-12-31 | デジクロス; el verbo, «digifusionarse» |
 | Digi-Egg | Digihuevo | oficial (G-1), 2026-12-29 | objeto de la Digievolución blindada. No es *DigiEgg* (デジタマ), que está por decidir |
 | Digi-Eggs | Digihuevos | oficial (G-1), 2026-12-29 | plural |
 | Crest | Emblema | oficial (G-1), 2026-12-29 |  |
@@ -524,7 +525,7 @@ El español sale del nombre japonés, no del inglés del parche: por eso a veces
 | Rosen Blood | Sangre de rosas | decidido, 2026-12-29 |  |
 | Baby Burner | Quemador bebé | decidido, 2026-12-29 |  |
 | Ice Spear | Lanza de hielo | decidido, 2026-12-29 |  |
-| Goma Milk Death | Muerte de leche y sésamo | decidido, 2026-12-29 |  |
+| Goma Milk Death | Muerte leche-sésamo | decidido, 2026-12-31 | forma corta, para que quepa en combate |
 | Giant Crystal | Cristal gigante | decidido, 2026-12-29 |  |
 | Process F | Proceso F | decidido, 2026-12-29 |  |
 | Heartbreak Attack | Ataque rompecorazones | decidido, 2026-12-29 |  |
