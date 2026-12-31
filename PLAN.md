@@ -85,6 +85,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
   - `criaturas-019` a `criaturas-022` (2026-12-31): 80 líneas, 49.699 caracteres, unos 686.000 tokens: 14.000 por cada 1.000 caracteres.
   - `criaturas-023` a `criaturas-026` (2026-12-31): 67 líneas, 49.710 caracteres, unos 607.000 tokens: 12.000 por cada 1.000 caracteres.
   - `criaturas-027` a `criaturas-030` (2026-12-31): 69 líneas, 49.801 caracteres, unos 807.000 tokens: 16.000 por cada 1.000 caracteres, con más agentes de revisión que en la tanda anterior.
+  - `criaturas-031` y `criaturas-032` (2026-12-31): 31 líneas, 19.201 caracteres, unos 370.000 tokens: 19.000 por cada 1.000 caracteres, porque son lotes pequeños. Con ellos se acaban las fichas de Criaturas; quedan los nombres, las pistas de digievolución y los grupos de cartas.
 - [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
