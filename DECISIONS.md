@@ -56,3 +56,6 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** Fichas cruzadas: en `keep/library_texts#523` va la del parche (la japonesa es de otro Digimon) y en `#510`, la japonesa (el parche repite la del Alphamon normal). En `#455`, Shakkoumon nace de «Ankylomon».
 - **2026-12-30** «Popó» es masculino en todo el juego, aunque la forma oficial sea femenina («Popó metálico raro»).
 - **2026-12-30** Líneas delicadas aprobadas: «comadreja kamaitachi» (`keep/library_texts#465`) y «una farsa llena de monerías» (`#515`).
+- **2026-12-31** Nombres sin versión oficial encontrada: «Pacto del ejército oscuro» (`keep/library_texts#532`), «Aliento de tundra» (`#535`), «Llamada 88» (`#537`), «Taladro de agua» (`#550`), «Schwarz Strahl» (`#551`) y «Kote eléctrico» (`#584`).
+- **2026-12-31** *Hothead* (`keep/library_texts#584`): queda el nombre oficial, «Atolondrado».
+- **2026-12-31** Pedido del usuario: cuatro lotes seguidos (`criaturas-015` a `criaturas-018`), en una rama y un solo pull request.
