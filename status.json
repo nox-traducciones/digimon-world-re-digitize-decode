@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "status": "translation",
  "stage": "Piloto",
  "version": null,
  "lines": 52399,
- "done": 6985,
+ "done": 7007,
  "sections": [
   {
    "name": "Interfaz",
@@ -21,7 +21,7 @@
   {
    "name": "Criaturas",
    "lines": 2476,
-   "done": 404,
+   "done": 426,
    "common": true
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "13,3 %"
+   "note": "13,4 %"
   },
   {
    "n": 7,
