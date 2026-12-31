@@ -64,7 +64,7 @@
 {"key": "keep/system#71", "es": "Top"}
 {"key": "keep/system#72", "es": "Pot."}
 {"key": "keep/system#130", "es": "Elige las habilidades que usará tu Digimon compañero."}
-{"key": "keep/system#131", "es": "Muestra las Digievoluciones que tuvo tu Digimon compañero y su historial de Digievolución."}
+{"key": "keep/system#131", "es": "Muestra las digievoluciones que tuvo tu Digimon compañero y su historial de digievolución."}
 {"key": "keep/system#132", "es": "Muestra el mapa completo de la isla File."}
 {"key": "keep/system#133", "es": "Elige los accesorios que usará tu Digimon compañero."}
 {"key": "keep/system#134", "es": "Muestra información diversa de tu ficha de entrenador."}
@@ -653,7 +653,7 @@
 {"key": "keep/system#5705", "es": "Popós en el suelo"}
 {"key": "keep/system#5706", "es": "Veces que se lastimó"}
 {"key": "keep/system#5707", "es": "Veces que se enfermó"}
-{"key": "keep/system#5708", "es": "Total de Digievoluciones"}
+{"key": "keep/system#5708", "es": "Total de digievoluciones"}
 {"key": "keep/system#5709", "es": "Reencarnaciones"}
 {"key": "keep/system#5800", "es": "Total de entrenamientos"}
 {"key": "keep/system#5801", "es": "Entrenar en el Gimnasio"}
@@ -828,7 +828,7 @@
 {"key": "keep/system#7700", "es": "Digievoluciones"}
 {"key": "keep/system#7701", "es": "Historial"}
 {"key": "keep/system#7710", "es": "Muestra los Digimon a los que digievolucionó tu compañero durante tus aventuras."}
-{"key": "keep/system#7711", "es": "Mira el historial de Digievolución de tu Digimon compañero actual."}
+{"key": "keep/system#7711", "es": "Mira el historial de digievolución de tu Digimon compañero actual."}
 {"key": "keep/system#7800", "es": "Viajes Parrot"}
 {"key": "keep/system#7810", "es": "Depósito de Trenes"}
 {"key": "keep/system#7811", "es": "Mirador de Cherry"}

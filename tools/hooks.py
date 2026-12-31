@@ -20,6 +20,7 @@ FILLER = (
     ("keep/tournament_", re.compile(r"Text \d+")),
     ("keep/item_", re.compile(r"DUMMY ?\d+")),
     ("keep/mail_", re.compile(r"Dummy")),
+    ("keep/library_texts#", re.compile(r"Card \d+")),
 )
 
 

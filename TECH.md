@@ -33,7 +33,7 @@ Plantilla del kit: los números quedan; lo de cada regla se completa con lo que 
 
 ## Qué se traduce
 
-- **T-6** Lo que no se traduce ni cuenta (restos sin localizar, textos de prueba) va en `excluded` de `loc.json`. En este juego: las contraseñas (`keep/passwords`), las dos listas de letras permitidas al escribir un nombre (`keep/menus#10` y `#11`; el adaptador agrega a la primera las letras españolas, o el juego rechaza «Iñaki») y los rellenos «Special Move 54», «Comment 58», «Dummy» o «n» (`tools/hooks.py`). *Garbage Data* no es relleno: es del juego.
+- **T-6** Lo que no se traduce ni cuenta (restos sin localizar, textos de prueba) va en `excluded` de `loc.json`. En este juego: las contraseñas (`keep/passwords`), las dos listas de letras permitidas al escribir un nombre (`keep/menus#10` y `#11`; el adaptador agrega a la primera las letras españolas, o el juego rechaza «Iñaki») y los rellenos «Special Move 54», «Comment 58», «Card 589», «Dummy» o «n» (`tools/hooks.py`). *Garbage Data* no es relleno: es del juego.
 - **T-7** Solo se traducen los textos que ve el jugador. Los nombres internos (archivos, etiquetas) no se exportan y no se tocan.
 - **T-8** Toda línea del lote se traduce completa: ninguna queda vacía, igual al original ni con frases del original (o de la versión de apoyo) mezcladas. (`vacia`, `sin_traducir`, `ingles_mezclado`, `japones_mezclado`)
 - **T-9** Copias: el parche usa a veces el mismo inglés para textos distintos en japonés, y `loc.py save` copia la traducción a todos. Al cerrar un lote, `tools/copies.py list` da las copias por revisar; se revisan con `loc.py prepare --review --keys` y se aplican con `tools/copies.py apply`, no con `loc.py edits`, que cambiaría también la línea original.
