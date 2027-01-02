@@ -88,6 +88,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
   - `criaturas-031` y `criaturas-032` (2026-12-31): 31 líneas, 19.201 caracteres, unos 370.000 tokens: 19.000 por cada 1.000 caracteres, porque son lotes pequeños. Con ellos se acaban las fichas de Criaturas; quedan los nombres, las pistas de digievolución y los grupos de cartas.
   - `criaturas-033` a `criaturas-036` (2027-01-01): 357 líneas de texto (pistas de digievolución y sets de cartas), 33.247 caracteres, unos 555.000 tokens: 17.000 por cada 1.000 caracteres. `criaturas-036` son los 584 nombres de Digimon, que se copian con un script y no gastan agentes. Con ellos se termina Criaturas.
   - `torneos-001` a `torneos-004` y `copias-torneos` (2027-01-01): 759 líneas, 48.023 caracteres, unos 905.000 tokens: 19.000 por cada 1.000 caracteres, porque son frases cortas, de unos 250 personajes distintos. Son todas las frases de los combates; cada lote junta las tres de cada rival. Faltan las de los torneos y los comentarios.
+  - `torneos-005` a `torneos-008` y `copias-torneos-2` (2027-01-01): 1.066 líneas, 55.698 caracteres, unos 958.000 tokens: 17.000 por cada 1.000 caracteres. Son las frases de los torneos y los comentarios. Con ellos se termina Torneos y combates.
 - [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
@@ -96,7 +97,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 - [x] Criaturas
 - [ ] Historia
 - [ ] Secundarias
-- [ ] Torneos y combates
+- [x] Torneos y combates
 
 ### Fase 7. Prueba en el juego
 
