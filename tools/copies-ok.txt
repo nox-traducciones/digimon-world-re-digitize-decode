@@ -189,3 +189,14 @@ map/sea07#27.300
 map/sno01#9.700
 map/tow41#32.2030
 map/tow47#100.49
+keep/mail_subjects#85
+keep/mail_subjects#190
+keep/mail_subjects#191
+keep/tournament_titles#127
+map/Apartment#100.61
+map/Apartment#101.32
+map/are41#98.200
+map/are_npc465#1.700
+map/are_npc529#2.1000
+map/can06#1.210
+map/sno06#11.500

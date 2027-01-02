@@ -4,7 +4,7 @@
  "stage": "Piloto",
  "version": null,
  "lines": 52386,
- "done": 10164,
+ "done": 11394,
  "sections": [
   {
    "name": "Interfaz",
@@ -27,19 +27,19 @@
   {
    "name": "Historia",
    "lines": 39874,
-   "done": 446,
+   "done": 457,
    "common": true
   },
   {
    "name": "Secundarias",
    "lines": 1965,
-   "done": 383,
+   "done": 390,
    "common": true
   },
   {
    "name": "Torneos y combates",
    "lines": 2186,
-   "done": 974,
+   "done": 2186,
    "common": false
   }
  ],
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "19,4 %"
+   "note": "21,8 %"
   },
   {
    "n": 7,
