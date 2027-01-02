@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "status": "translation",
  "stage": "Piloto",
  "version": null,
  "lines": 52386,
- "done": 7326,
+ "done": 9149,
  "sections": [
   {
    "name": "Interfaz",
@@ -21,19 +21,19 @@
   {
    "name": "Criaturas",
    "lines": 2463,
-   "done": 745,
+   "done": 2463,
    "common": true
   },
   {
    "name": "Historia",
    "lines": 39874,
-   "done": 419,
+   "done": 420,
    "common": true
   },
   {
    "name": "Secundarias",
    "lines": 1965,
-   "done": 258,
+   "done": 362,
    "common": true
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "14,0 %"
+   "note": "17,5 %"
   },
   {
    "n": 7,
