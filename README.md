@@ -17,9 +17,9 @@ Todavía no hay una versión para descargar.
 |---|---:|---:|---:|
 | Interfaz | 4.040 | 4.040 | 100,0 % |
 | Objetos y equipo | 1.858 | 1.858 | 100,0 % |
-| Criaturas | 2.463 | 745 | 30,2 % |
-| Historia | 39.874 | 419 | 1,1 % |
-| Secundarias | 1.965 | 258 | 13,1 % |
+| Criaturas | 2.463 | 2.463 | 100,0 % |
+| Historia | 39.874 | 420 | 1,1 % |
+| Secundarias | 1.965 | 362 | 18,4 % |
 
 **Propio de este juego**
 
