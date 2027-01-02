@@ -21,7 +21,6 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 - [ ] Nombres de Objetos y equipo: están en `translation/keep/*_names.jsonl`, pero no tienen fila en el glosario, así que `loc.py` no los pone en los lotes de correos y diálogos. Propuesta: agregar los que se repiten en otros textos, antes de Secundarias e Historia.
 - [ ] Estadísticas a media frase: las descripciones de objetos escriben «Ataque» y «Defensa», como el glosario; los emblemas (`keep/key_item_texts#57` a `#63`) y los ataques, en minúscula (E-59). Propuesta: mayúscula solo cuando se nombra el valor de la ficha («sube 10 la Defensa»).
-- [ ] `GranKuwagamon` (`keep/library_names#279`) y `GrandKuwagamon` (`keep/digimon_names#231`): el parche usa los dos. Se fija al traducir Criaturas.
 - [ ] Datos que solo trae el japonés y que se quitaron por E-1: que un objeto se usa solo en combate o que sube «mucho» (`keep/item_texts#11`, `#16` a `#22`, `#94`, `#163`, `#165`, `#166`, `#243` a `#249`, `#263` a `#265`, `#418`, `#419`). Propuesta: volver a ponerlos, porque ayudan a jugar.
 - [ ] `keep/messages#1032`: «¡Ya puedes pagar la cuenta de la mercancía que compraste!»; no está claro a qué función del juego se refiere 精算.
 - [ ] `keep/messages#1042`: ハヤブサ → «salto doble cruzado», de cuerda; el parche dice «somersault» (voltereta).
@@ -175,19 +174,28 @@ Líneas delicadas (E-23): la solución ya está puesta y es provisional.
 - [ ] `keep/skill_texts#104` (delicadas, término): «Throw a single piece of poop which underwent the "Platina" refinement process...» → «Lanza un solo trozo del residuo (popó) que deja el refinado de la “platina”.». *Platina* es la forma oficial de *Time Stranger* («Mina Platina», «refinamiento de "platina"»), y el paréntesis del japonés es el chiste. Se repite en `keep/library_texts#102`, sin traducir. Alternativa: «Lanza un popó que sobró de refinar la “platina”.».
 - [ ] `keep/finisher_texts#44` (delicadas, referencia): «Improve. Adapt. Overcome. Raise all of the user's stats.» → «Mejorar. Adaptarse. Vencer. Aumenta todas sus estadísticas.». El parche cambia una palabra del lema de los marines («Improvise. Adapt. Overcome.») para que calce con el ataque, «Mejora»; en infinitivo suena a lema y no se confunde con lo que hace el ataque. Alternativa, como el japonés, que no trae el lema: «Aumenta todas sus estadísticas.».
 
-### Lotes criaturas-031 y 032 (2026-12-31)
+### Lote criaturas-036 (2027-01-01)
+
+- [ ] Aclaraciones entre paréntesis de los nombres: quedan como en el parche, igual que `Cherubimon (Evil)` y `Rapidmon (Armor)`. Son `(Orange)`, `(Virus)`, `(Green)`, `(White)`, `(Black)`, `(Boss)`, `(Alternate Color)`, `(Blitz Arm)` y `Fake ProfessorAgumon`. Alternativa: pasarlas al español, «Growlmon (naranja)».
+- [ ] `keep/digimon_names#160`, `Monzaemon (Alternate Color)`: ocupa 216 píxeles y el máximo medido es 212. Parece un nombre interno; se mira en el juego.
+
+### Lotes criaturas-033 a 035 (2027-01-01)
 
 Líneas delicadas (E-23): la solución ya está puesta y es provisional.
 
-- [ ] `keep/library_texts#545` (delicadas, juego de palabras): «"Mad Viking", in which they instinctively prey upon things with the multi-layered teeth portions of their mouths» → «“Vikingo voraz”, en la que devora a su antojo con las múltiples hileras de dientes de su boca». En japonés *baikingu* es «vikingo» y también «bufé libre», y el ataque consiste en comerse lo que le da la gana; «voraz» junta la furia de *mad* con el hambre, y la explicación completa la idea. No se confunde con “Bufé vikingo”, que ya es de Olegmon (`#136`). Alternativa, con el bufé, pero sin el vikingo: “Bufé loco”.
-- [ ] `keep/library_texts#567` (delicadas, juego de palabras): «that behavior seems to have been attached to Nyaromon as a result of its being like a "cat"» → «al parecer, el “nya” de Nyaromon viene de que se porta como un “gato”». Manda el japonés: le pusieron ese nombre por portarse como un gato, y *nya* es «miau». Al señalar la sílaba junto a «gato» se oye el maullido, sin explicarlo. Alternativa, sin señalarla: «al parecer le pusieron el nombre de Nyaromon porque se porta como un “gato”».
+- [ ] `keep/digivolution_hints#68` (delicadas, juego de palabras): «Also make sure to fill the fields with poop.» → «Y luego, ¡que sea lo que el popó quiera!». Manda el japonés, que cambia una palabra de un dicho («lo demás, que sea campo o que sea monte»: pase lo que pase) por «caca»; el parche lo tomó al pie de la letra. «Que sea lo que Dios quiera» significa lo mismo y admite el mismo cambio; «popó», como en el resto del juego. Alternativa: «Y después, ¡el diluvio... de popó!».
+- [ ] `keep/card_set_names#69` (delicadas, juego de palabras): «Mamemon's» → «Un Mamemontón». El japonés esconde el nombre en una palabra común (*mame*, «aplicado»: «unos tipos muy *mame*»); aquí se esconde en «montón», y la descripción dice que hay muchas clases de Mamemon. Alternativa, sin el chiste: «Los Mamemon».
+- [ ] `keep/card_set_names#85` (delicadas, referencia): «Monkey Pack» → «Parque de monos». Es lo que dice el japonés (*Monkey Park*); puede ser un guiño al parque de diversiones japonés Monkey Park, sin comprobar. Aunque no se reconozca, se entiende: son los Etemon y arman alboroto. Alternativa: «Isla de los monos».
+- [ ] `keep/card_set_names#94` (delicadas, juego de palabras): «Jiji-Baba Set» → «Abuelitos Jiji y Baba». En japonés, *jijibaba* es «los viejos», dicho con confianza, y de ahí salen los nombres Jijimon y Babamon; «Jiji y Baba» solo no dice nada en español, y «abuelitos» le devuelve el sentido. Alternativa, más cerca del parche: «Set Jiji y Baba».
 
 Por decidir:
 
-- [ ] «Digimon aprendiz de tipo minidragón» (`keep/library_texts#570`, 幼竜型): el tipo no está en el glosario ni en el oficial. «Minidragón» es la forma oficial de otro, 小竜型 (`#462`). Alternativa: «Digimon dragón aprendiz».
-- [ ] “Piña” (`#576`, *Pinecone*): sola puede leerse como la fruta; la ficha lo aclara («con forma de piña de pino»). Alternativa: “Piña de pino”.
-- [ ] «Digientelequia» y «DigiGnomos» (`#587`): sin forma oficial encontrada.
-- [ ] Nombres de ataque sin versión oficial encontrada: «Paliza demoníaca» y «Sombra letal» (`#545`, `#549`), «Cabezazo risueño» (`#544`; «Cabezazo sonriente» ya es *Smiley Warhead*), «Derringer negra» (`#546`), «Hilo eléctrico» (`#554`), «Fuego pétreo» (`#558`), «Lanzamiento de shuriken de la escuela Iga» (`#560`), «Bomba letal» (`#562`), «Petardo de semillas» (`#563`), «Ataque a saltos» (`#570`), «Brisa Pororo» (`#572`), «Grito de impacto» (`#574`), «Burbuja doble» (`#578`, `#582`), «Piedra asesina» (`#580`), «Ducha de espuma» (`#585`) y «Disparo ígneo» (`#586`).
+- [ ] Datos útiles que solo trae el japonés y que no se agregaron por E-1. El más práctico, `keep/digivolution_hints#153`: «Digievoluciona más fácilmente desde Gomamon». También `keep/card_set_texts#4` (una frase sobre los tres cuernos y los nombres de los Devas). Propuesta: agregar el de `#153`, porque ayuda a jugar.
+- [ ] `keep/card_set_names#55` y `#56`: «Dios del Sol del Olimpo» y «Dios de la Luna del Olimpo». Ningún texto del juego marca el género del segundo, Dianamon, que parece una diosa. Alternativa neutra para los dos: «Deidad solar del Olimpo» y «Deidad lunar del Olimpo».
+- [ ] Nombres de set acortados para que quepan (T-3): «Diez Guerreros» (`#6`), «Digihuevo (Conocimiento)» (`#29`), «Digihuevo (Confiabilidad)» (`#31`), «Digihuevo (Amabilidad)» (`#34`), «Caballeros Reales: origen» (`#0`) y «Séquito de Ebonwumon» y parecidos (`#10` a `#13`, por *Seguidores*).
+- [ ] `keep/card_set_names#48`: «Cuatro modos explosivos», por el «Modo Explosivo» oficial; sin forma oficial del grupo.
+- [ ] `keep/card_set_texts#30`: atributo “Planta”, como en las fichas; el japonés dice «naturaleza» (自然).
+- [ ] `keep/card_set_texts#87`: el japonés dice que llevan «(negro)» detrás del nombre, pero en el parche es «Black» delante, y así quedó; `#88` dice lo mismo.
 
 ### Lotes torneos-001 a 004 (2027-01-01)
 
