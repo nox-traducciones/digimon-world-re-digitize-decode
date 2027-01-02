@@ -18,14 +18,14 @@ Todavía no hay una versión para descargar.
 | Interfaz | 4.040 | 4.040 | 100,0 % |
 | Objetos y equipo | 1.858 | 1.858 | 100,0 % |
 | Criaturas | 2.463 | 745 | 30,2 % |
-| Historia | 39.874 | 419 | 1,1 % |
-| Secundarias | 1.965 | 258 | 13,1 % |
+| Historia | 39.874 | 445 | 1,1 % |
+| Secundarias | 1.965 | 279 | 14,2 % |
 
 **Propio de este juego**
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Torneos y combates | 2.186 | 6 | 0,3 % |
+| Torneos y combates | 2.186 | 974 | 44,6 % |
 <!-- /loc:progress -->
 
 ## Documentación

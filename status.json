@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "status": "translation",
  "stage": "Piloto",
  "version": null,
  "lines": 52386,
- "done": 7326,
+ "done": 8341,
  "sections": [
   {
    "name": "Interfaz",
@@ -27,19 +27,19 @@
   {
    "name": "Historia",
    "lines": 39874,
-   "done": 419,
+   "done": 445,
    "common": true
   },
   {
    "name": "Secundarias",
    "lines": 1965,
-   "done": 258,
+   "done": 279,
    "common": true
   },
   {
    "name": "Torneos y combates",
    "lines": 2186,
-   "done": 6,
+   "done": 974,
    "common": false
   }
  ],
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "14,0 %"
+   "note": "15,9 %"
   },
   {
    "n": 7,
